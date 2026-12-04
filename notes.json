@@ -2,6 +2,27 @@
  "version": 1,
  "builds": [
   {
+   "build": 1305,
+   "commit": "96ab225e6f5a7a2f5f372c96dec09709056f8271",
+   "date": "2026-12-04T14:54:52Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "The notifications' empty message fades in once the panel has settled, without stuttering",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Brave uses its GTK theme, so its title buttons match Wild OS",
+     "packages": [
+      "wildos-desktop"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1303,
    "commit": "dbe495be54b3ea6daf77819a4e660c29007c3b43",
    "date": "2026-12-04T14:33:02Z",
@@ -1181,34 +1202,6 @@
      "packages": [
       "wildos-desktop",
       "wildos-settings"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1172,
-   "commit": "a0c37feae13eba7de9e9377477a5122ccff8e34d",
-   "date": "2026-12-02T08:19:46Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Headphones take over again when plugged in, even after picking the speakers",
-     "packages": [
-      "wildos-desktop"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Sound turned back on from the taskbar stays on after signing in again",
-     "packages": [
-      "wildos-branding"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "A taskbar on the left or right no longer freezes with Windows mode's chip on it",
-     "packages": [
-      "wildos-shell"
      ]
     }
    ]
