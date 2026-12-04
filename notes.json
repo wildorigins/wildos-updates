@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 1251,
+   "commit": "4bc0eec3160ce17a31808def217a5e022ce828cb",
+   "date": "2026-12-04T10:59:14Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Store pages open with their pictures in place, even the first time",
+     "packages": [
+      "wildos-store"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1250,
    "commit": "11dfa74ce1686bf61ab97a42b9eec4faa2bf5d76",
    "date": "2026-12-04T10:38:00Z",
@@ -1099,20 +1113,6 @@
       "wildos-settings",
       "wildos-shell",
       "wildos-ui"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1146,
-   "commit": "39c6fabddd7b3d96c3b5392fa22326759b086a2a",
-   "date": "2026-12-01T15:47:43Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Edge widgets stay on the main display when another sits to its left",
-     "packages": [
-      "wildos-edgewidgets"
      ]
     }
    ]
