@@ -908,18 +908,18 @@ Description: Misc usability improvements
 
 Package: wildos-base
 Architecture: all
-Version: 0.1.28+r1242
+Version: 0.1.31+r1250
 Priority: optional
 Section: metapackages
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 174
+Installed-Size: 177
 Depends: kicksecure-baremetal-cli, security-misc-desktop, network-manager, sudo, polkitd, locales, systemd-zram-generator, systemd-oomd, systemd-timesyncd, wildos-zlib-ng
-Filename: pool/stable/wildos-base_0.1.28+r1242_all.deb
-Size: 35160
-MD5sum: f78ea7ff4d7e7ca4f30c941a8158daec
-SHA1: a2fb0dde2da4601420214c600171a3cd5971f495
-SHA256: d1e509672fa0dd58f3da3b8c31b72be53a795655162bc904b83c8efb89b2199b
-SHA512: 3f9b75bd015e137b0ef0e22441ecdeb90fbb4e763b3a50b2edb690d84e3fa20ffc30bb3daddef6bf1ee814fe52745cbcf5c027314867a5302739944c6957b01c
+Filename: pool/stable/wildos-base_0.1.31+r1250_all.deb
+Size: 36040
+MD5sum: f1738582381cd053a4a61e1beed0df7f
+SHA1: c22dfeab93ed2031ecf93dc4e7d76498fba40a55
+SHA256: 001903f3212f22cda40dc237cd9d1a11a60c1166a631eb8e77718c2b22df6e9f
+SHA512: e1e9f806869c2210cc4455f9ffbb7cdf1c46e6410f063c9912c78adff3fb3ce386fff1a66a93711959e28dce72e04bad4c977fefa3b03e9a4c0a971ca36bfff3
 Description: Wild OS base system
  Identity and security layer of Wild OS. Pulls in the Kicksecure hardening
  packages (kernel and sysctl hardening, AppArmor profiles, secure time sync,
@@ -927,20 +927,20 @@ Description: Wild OS base system
 
 Package: wildos-branding
 Architecture: all
-Version: 0.1.165+r1209
+Version: 0.1.168+r1287
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 92552
-Depends: wildos-fonts, wildos-ui (>= 0.1.41), wildos-shell (>= 0.1.62), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.5), wildos-desktop-view, kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth, plymouth-label, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools
+Installed-Size: 92815
+Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.44), wildos-shell (>= 0.1.69), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.5), wildos-desktop-view, kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth, plymouth-label, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
 Conflicts: plasma-welcome
-Filename: pool/stable/wildos-branding_0.1.165+r1209_all.deb
-Size: 42859784
-MD5sum: cac741e505e129219d7aa05b8b6b32b9
-SHA1: fc42d639988ac79ed427bc2f5a85a2521fa411a4
-SHA256: a29e2680a15a63065073f50f4c6234fa20a706d4c214c47b1fe398c670a593d1
-SHA512: 34cdedb96f616e1c5a0a7eecf10c0f8472c4a0ed0ebaea07075e0430e7db7e6e6bc49eb105c346eb125c4382cffe3aac4dad96841a68ef840823067f2dfcee99
+Filename: pool/stable/wildos-branding_0.1.168+r1287_all.deb
+Size: 42882804
+MD5sum: 0c1c300102a039a8e978a2d8f35b7748
+SHA1: 1253908b988e128e9595bf4cc3e5bb1e2711273e
+SHA256: 164a894d9c72a337fbf208b2eb968618fbd022089348c0baf38d043dd1d8dca3
+SHA512: 54a730a58fe12ae3c4eac89bb99e2571113e8bb73d66005e5000901189b91692fd6b054ef0e6327cb2f2db58b45c67fd64dda5000b17233aeb4016b0d60310b4
 Description: Wild OS look and feel
  The Wild OS desktop as drawn in the Wild OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -973,19 +973,19 @@ Description: Wild OS desktop
 
 Package: wildos-fluent-icons
 Architecture: all
-Version: 0.1.3+r1096
+Version: 0.1.4+r1252
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 69070
+Installed-Size: 68990
 Depends: hicolor-icon-theme
-Filename: pool/stable/wildos-fluent-icons_0.1.3+r1096_all.deb
-Size: 5718504
-MD5sum: d406cefb2d9a6d1f4eae055e0b0cb8fe
-SHA1: 5cf989bc519e18aaa50b41bb9331bd7f8be77d56
-SHA256: 9b5b294feaf364dbe947e18244270281648495cf8ec023987be9beeb4fac4e62
-SHA512: 8158ac20c48c472ea12d02ceb025f2e707a0d4c6c9def09ea4829fc03a15e4e4020f6b28fb6de800d28cbdabcb2710f807965842bc7af01866192ee5102080f9
+Filename: pool/stable/wildos-fluent-icons_0.1.4+r1252_all.deb
+Size: 5711580
+MD5sum: e58e59d9e9014510c5e1980f921bd1ee
+SHA1: fb5871077eb9d94563909d1a0bfe3ec1d5397fd6
+SHA256: 37f17c5d22df68762d4a7ea6b645d36dee7c2c7a24ab60c95b13cb90bb3b5325
+SHA512: fd373dcc3049ac2081046ddef275e6a6730adaca2c4afc805bd0b95460f656040f9c44bfbbfe3ba7645932a5aef210d3ce756db78e79277c274a45778111e075
 Description: Fluent icon theme, yellow, for Wild OS
  The Fluent icon theme by vinceliuice, built from its source at commit
  c8a244f571ef8fb47812bdc9dbce76546cedce69 with the yellow folder colour:
@@ -995,20 +995,20 @@ Description: Fluent icon theme, yellow, for Wild OS
 
 Package: wildos-fonts
 Architecture: all
-Version: 0.1.165+r1209
+Version: 0.1.168+r1287
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Source: wildos-branding
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 292
+Installed-Size: 293
 Depends: fontconfig
-Filename: pool/stable/wildos-fonts_0.1.165+r1209_all.deb
-Size: 112248
-MD5sum: 546ed6a6b4d064d289d156084caaaf60
-SHA1: 6e8e461757a06ff18690d7217a837eb2d2d798f4
-SHA256: 40d8a0a899f38870a8ff277394d7d722dafd83eafaf0475fad8f571719e8ab3b
-SHA512: fe2af3beca08adc8c312f897072ed5a832fb5ef876d3d00878661b0b270276a7c5e77e2e6cf5654e048a7f7fdfe3b9d7c2e289d7b6f1ac22445537eaf51151ea
+Filename: pool/stable/wildos-fonts_0.1.168+r1287_all.deb
+Size: 113460
+MD5sum: 3e24a86ba022a9579f5abe77c2876bcc
+SHA1: 94a8b174e33efe48f5c9bf53c566ff3338230ce4
+SHA256: 0e07917836c3a113e79f5015e71b59efafa2230154481613632f89c534502fa1
+SHA512: 04c5d610f0236a52b1646c7ab200f2dbe18b86a359634367004e54fda4f21b950ffc319626c0de83254e64e21449806fe4237631c68c615862f22096b927b570
 Description: Albert Sans, the Wild OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Wild OS app, the
@@ -1064,18 +1064,18 @@ Description: Protect this PC: disk unlock, lockdown and cold sleep for Wild OS
 
 Package: wildos-proton
 Architecture: all
-Version: 0.1.3+r1239
+Version: 0.1.4+r1285
 Priority: optional
 Section: games
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 66
+Installed-Size: 67
 Depends: init-system-helpers (>= 1.52), python3, python3-gi, power-profiles-daemon, ntfs-3g, util-linux, policykit-1 | polkitd
-Filename: pool/stable/wildos-proton_0.1.3+r1239_all.deb
-Size: 16084
-MD5sum: 4865a229e73797736c1b8e93f1090f09
-SHA1: f4bbf3ad6618f0dfda3507f85659a63fc9bbabd2
-SHA256: b674359842d9702e40d9c4c14dc519b072fa2cfd796f7481141058bc353e6b33
-SHA512: 2bed5cb07c740dd65083b648a23b02834c005ed35b38538c53f31ed6222360e1cd2a975f04417870d10a0ee57c2ca76d598b2f808e4f766cf6c600da09c1fe49
+Filename: pool/stable/wildos-proton_0.1.4+r1285_all.deb
+Size: 16412
+MD5sum: c3708918deb559375bc03cafcebba88f
+SHA1: bbb688a2f65c75bc617b66a5b12f376afd1d88c9
+SHA256: e8ce694ae961dc0d994b38d3688bfb76bc223e9da32d4941c9cfd250d24981ba
+SHA512: 000ab4e7ab7e8712f37c5f1053b567503806c72db09ea6944624ed3a365bd0655516512a0f7bf12733029f83349843bc7846071575dd0028a5cec523bcf8905d
 Description: Wild OS Proton: Windows games in Steam, set up the way they run on Windows
  A Steam compatibility tool built on GE-Proton, downloaded at a pinned and
  checked version when it is first turned on in Settings > Gaming. Before
