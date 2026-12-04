@@ -4836,19 +4836,19 @@ Description: Wild OS Cooler
 
 Package: wildos-desktop-view
 Architecture: amd64
-Version: 0.1.27+r1285
+Version: 0.1.28+r1306
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 2047
+Installed-Size: 2067
 Depends: kio6, libc6 (>= 2.35), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), wildos-ui (>= 0.1.44), plasma-workspace (>= 4:6.3), qml6-module-qtquick, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qt6-svg-plugins, plasma-widgets-addons
 Recommends: wildos-files, wildos-settings, wildos-terminal, kio-extras
-Filename: pool/beta/wildos-desktop-view_0.1.27+r1285_amd64.deb
-Size: 411916
-MD5sum: 45afe7870b4b3c60942d6c10f2f21d4c
-SHA1: 68cf3f549c9fb96d35bb22be1b88d86529007240
-SHA256: f18d9e7d32f7c10ef130c6dbcfa0fb80a5cce94cae79d19600b08bc880a700d2
-SHA512: 03e7c936de6ac8be5b609a1c0397c66601a057c8da685cc597f9e56f035b95ef55c024b60f844c589d4c5b8895e8cce95c0392bd7233f36305cbe9d9e578736c
+Filename: pool/beta/wildos-desktop-view_0.1.28+r1306_amd64.deb
+Size: 417896
+MD5sum: 688f38e79aae6cdb6aa74ece65898e4b
+SHA1: 2c58f4ddff7208cda3fa5f71a2d25d6b3cf78793
+SHA256: 03909002407221a8105cd010cde7ff561f60748082ba7ca641ea7a97afb86dd1
+SHA512: eafe207326187b78e590448a231ee49c9cacdf67efe06a8b5a7f424c28322784fa0c34293072674741040c4cf02ed775d1cbd25473937d1a33d87ef14f7b6b53
 Description: Wild OS desktop icons and right-click menu
  The Wild OS desktop: This computer, the Home folder, the Recycle Bin and
  everything in the Desktop folder as icons down the left of the screen,
@@ -4912,19 +4912,19 @@ Description: Wild OS widgets along the screen edges
 
 Package: wildos-files
 Architecture: amd64
-Version: 0.1.38+r1285
+Version: 0.1.39+r1306
 Priority: optional
 Section: utils
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 5606
+Installed-Size: 5618
 Depends: kio6, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6archive6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6kiocore6 (>= 6.6.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6purpose-bin, libkf6purpose6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libseccomp2 (>= 1.0.1), libstdc++6 (>= 14), bubblewrap, dosfstools, e2fsprogs, exfatprogs, fonts-jetbrains-mono, kio-admin, libimage-exiftool-perl, ntfs-3g, python3, python3-mutagen, qml6-module-qtcore, qml6-module-qtmultimedia, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-pdf, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, qt6-image-formats-plugins, qt6-svg-plugins, qpdf, udisks2, wildos-ui (>= 0.1.44)
 Recommends: kio-extras, xdg-utils, wildos-branding
-Filename: pool/beta/wildos-files_0.1.38+r1285_amd64.deb
-Size: 1127896
-MD5sum: 33a51a278c9369bba79ff2e7b2cec27e
-SHA1: 4bb528568227a8201d0b09f8a13eef6dcb96dac2
-SHA256: 78d7f01cc36f32ce6b1201c90e8023aa8fdfdd58cf3d31f755bfc8ab4b3dab52
-SHA512: eca577600aa296a680b73b01429191d289db10d37ebb9a4517485320ffe5275e75b3cbeb810e2dcb76aca8d6ea4394a5240e76dafea820d817f5f85e56dd1125
+Filename: pool/beta/wildos-files_0.1.39+r1306_amd64.deb
+Size: 1133348
+MD5sum: 94d976d498c593f116544717dcab775e
+SHA1: 8f2f7d47efff937ce092377b3dd0924f228f6ef5
+SHA256: 911a94a625d3ee0a5353b1e856b70a612841610e1236b2adec81d8df6b5f2b1f
+SHA512: f0fb6896bc34551fd80f10d300e4606f02977b2d7ea6837df1ed3428a92fd535d3e3f9c557a3e890d1cad82fe22cf509dfeb444895e023795e9b6badc4e15a05
 Description: Wild OS Files, the file manager
  Files is the Wild OS file manager, laid out like File Explorer on
  Windows 11: tabs in the title bar, a breadcrumb address bar, a command
