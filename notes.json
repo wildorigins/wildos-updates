@@ -8,7 +8,7 @@
    "items": [
     {
      "category": "improved",
-     "text": "The notifications' empty message fades in once the panel has settled, without stuttering",
+     "text": "The notifications' empty message fades in once the panel has settled",
      "packages": [
       "wildos-branding"
      ]
