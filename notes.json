@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 1303,
+   "commit": "dbe495be54b3ea6daf77819a4e660c29007c3b43",
+   "date": "2026-12-04T14:33:02Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Any app can be set to start when you sign in",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1302,
    "commit": "0315dd88cfd6ce4612efd53d84ae40819dcda123",
    "date": "2026-12-04T13:57:34Z",
@@ -1195,27 +1209,6 @@
      "text": "A taskbar on the left or right no longer freezes with Windows mode's chip on it",
      "packages": [
       "wildos-shell"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1169,
-   "commit": "e1b733cf723d62b2f157049df23360a8a46a7cb3",
-   "date": "2026-12-01T22:06:48Z",
-   "items": [
-    {
-     "category": "improved",
-     "text": "Game controllers show the battery as a percentage and say when it's charging",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The calendar slides in from the side with the notifications, without a stutter",
-     "packages": [
-      "wildos-branding"
      ]
     }
    ]
