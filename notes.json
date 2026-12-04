@@ -2,6 +2,187 @@
  "version": 1,
  "builds": [
   {
+   "build": 1285,
+   "commit": "927567abe1277b13d81a823a001f99520013ed44",
+   "date": "2026-12-04T12:23:57Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Notifications can be swiped away, have a right-click menu, show an unread count by the clock, and do not disturb turns on by itself in games and full screen apps",
+     "packages": [
+      "wildos-branding",
+      "wildos-proton",
+      "wildos-settings",
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Media keys show what is playing, camera privacy keys show Camera on or off, and the lock screen has media controls",
+     "packages": [
+      "wildos-branding",
+      "wildos-overlays",
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "AutoPlay asks what to do with drives, memory cards and phones, new devices say when they're ready, and the battery warns at 10% and 7%",
+     "packages": [
+      "wildos-settings",
+      "wildos-system-dialogs"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Windows key shortcuts work as on Windows 11: Win+Up, Win+Down, Win+Home, Win+M, Win+X, Win+A, Win+Alt+D and Win+Print Screen",
+     "packages": [
+      "wildos-branding",
+      "wildos-capture",
+      "wildos-settings",
+      "wildos-shell",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Sound has an input volume slider for the microphone, and Left channel and Right channel sliders to balance speakers and headphones",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Power and battery chooses when battery saver turns on by itself, never, at 10 to 50% or always on battery",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Updates can be paused for up to five weeks, can install Wild OS updates by themselves, and keep restarts out of active hours",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings",
+      "wildos-system-dialogs"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Files opens on Home with Quick access, Favourites and Recent, and adds Redo, Group by, more columns and item check boxes",
+     "packages": [
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Choosing a search result in Settings scrolls to the matching setting and lights it for a moment",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Settings opens where it was last closed",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Flyouts open smoothly the first time after signing in, and animations across the taskbar, Start, snapping, Alt+Tab, sign-in, lock, notifications, Mail and Files share one pace and easing",
+     "packages": [
+      "wildos-branding",
+      "wildos-files",
+      "wildos-installer",
+      "wildos-mail",
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "One changelog entry per package for the polish work",
+     "packages": [
+      "wildos-branding",
+      "wildos-capture",
+      "wildos-files",
+      "wildos-installer",
+      "wildos-mail",
+      "wildos-overlays",
+      "wildos-proton",
+      "wildos-settings",
+      "wildos-shell",
+      "wildos-system-dialogs",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Dialogs put the main button first and Cancel last as on Windows 11, buttons take Alt access keys, errors can be copied, and menus, lists and controls move like Windows 11",
+     "packages": [
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Every app's dialogs and prompts put the main button first and Cancel last, as Windows 11 does",
+     "packages": [
+      "wildos-appbridge",
+      "wildos-archive",
+      "wildos-backup",
+      "wildos-branding",
+      "wildos-desktop-view",
+      "wildos-files",
+      "wildos-mail",
+      "wildos-pdf",
+      "wildos-portal",
+      "wildos-remote",
+      "wildos-report",
+      "wildos-settings",
+      "wildos-system-dialogs"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Mail, Store, Music, Task Manager, PDF, Backup, Remote, Report a problem and Settings fit half a small screen",
+     "packages": [
+      "wildos-backup",
+      "wildos-mail",
+      "wildos-music",
+      "wildos-pdf",
+      "wildos-remote",
+      "wildos-report",
+      "wildos-settings",
+      "wildos-store",
+      "wildos-taskmanager"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "The wait after signing in shows the Updates ring above Welcome, and the calendar slides in at its own pace again",
+     "packages": [
+      "wildos-branding",
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "GTK apps and browsers on their GTK look match Wild OS instead of Breeze",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The calendar and notifications slide in from the side again, and Win+A opens quick settings on existing accounts",
+     "packages": [
+      "wildos-branding",
+      "wildos-shell"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1254,
    "commit": "0dd79834308df59191e63cf1ffd6362f4d222cd8",
    "date": "2026-12-04T12:14:08Z",
@@ -1061,27 +1242,6 @@
      "text": "Tidying restore points after an update no longer fills memory",
      "packages": [
       "wildos-recovery"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1155,
-   "commit": "8ec8ffcc0251b3394f0bb72de48a2cad4d374b49",
-   "date": "2026-12-01T17:12:08Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Phone link (experimental) comes with every Wild OS PC",
-     "packages": [
-      "wildos-desktop"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Phone link no longer asks for the wallet password after a fingerprint sign-in",
-     "packages": [
-      "wildos-link"
      ]
     }
    ]
