@@ -41,19 +41,6 @@
     },
     {
      "category": "improved",
-     "text": "One changelog entry per package for install progress",
-     "packages": [
-      "wildos-branding",
-      "wildos-desktop",
-      "wildos-launch",
-      "wildos-settings",
-      "wildos-shell",
-      "wildos-system-dialogs",
-      "wildos-terminal"
-     ]
-    },
-    {
-     "category": "improved",
      "text": "Dismissing notifications slides them away, and Clear all sends them off one after another",
      "packages": [
       "wildos-branding"
