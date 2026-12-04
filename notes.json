@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 1287,
+   "commit": "81e411402b02eba8450a5213fddb43f2593d1406",
+   "date": "2026-12-04T13:03:13Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Windows no longer open partly off the screen",
+     "packages": [
+      "wildos-branding"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1286,
    "commit": "368fdecb1a95a7f12e4e17ffdeb11283bddb8f8a",
    "date": "2026-12-04T12:35:01Z",
@@ -1183,20 +1197,6 @@
      "text": "The firmware update service no longer stays in memory all session",
      "packages": [
       "wildos-base"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1161,
-   "commit": "16319c88c21224ccafa164229bb1eddf55d30483",
-   "date": "2026-12-01T17:21:04Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Laptop speakers stay in the sound list when a monitor is plugged in over HDMI",
-     "packages": [
-      "wildos-desktop"
      ]
     }
    ]
