@@ -101,23 +101,6 @@
     },
     {
      "category": "improved",
-     "text": "One changelog entry per package for the polish work",
-     "packages": [
-      "wildos-branding",
-      "wildos-capture",
-      "wildos-files",
-      "wildos-installer",
-      "wildos-mail",
-      "wildos-overlays",
-      "wildos-proton",
-      "wildos-settings",
-      "wildos-shell",
-      "wildos-system-dialogs",
-      "wildos-ui"
-     ]
-    },
-    {
-     "category": "improved",
      "text": "Dialogs put the main button first and Cancel last as on Windows 11, buttons take Alt access keys, errors can be copied, and menus, lists and controls move like Windows 11",
      "packages": [
       "wildos-ui"
