@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 1288,
+   "commit": "81f2615390c289fb69f291b1e000557474274daf",
+   "date": "2026-12-04T13:23:26Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Mail opens with your mail already showing, before it syncs",
+     "packages": [
+      "wildos-mail"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1287,
    "commit": "81e411402b02eba8450a5213fddb43f2593d1406",
    "date": "2026-12-04T13:03:13Z",
@@ -1183,20 +1197,6 @@
      "text": "Anti-cheat signing keeps the working graphics driver if a rebuild fails",
      "packages": [
       "wildos-settings"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1162,
-   "commit": "d087979fd4991ab6e9515b074c57443277ac603e",
-   "date": "2026-12-01T17:32:05Z",
-   "items": [
-    {
-     "category": "improved",
-     "text": "The firmware update service no longer stays in memory all session",
-     "packages": [
-      "wildos-base"
      ]
     }
    ]

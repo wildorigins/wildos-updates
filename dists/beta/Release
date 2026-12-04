@@ -1,37 +1,37 @@
 Architectures: amd64 i386
 Codename: beta
 Components: main
-Date: Fri, 04 Dec 2026 13:12:05 +0000
-Valid-Until: Fri, 18 Dec 2026 13:12:05 +0000
+Date: Fri, 04 Dec 2026 13:31:39 +0000
+Valid-Until: Fri, 18 Dec 2026 13:31:39 +0000
 Description: Wild OS updates (beta)
 Label: Wild OS
 Origin: Wild OS
 Suite: beta
 MD5Sum:
- f9e0cb1b7f4867cef330eb73a30ae4ae           348316 main/binary-amd64/Packages
- 5995a9607d9b90e15bb3ecc356baa863            94016 main/binary-amd64/Packages.gz
- 039b0bb2b1ba6ccdb379447b47bc8204            77032 main/binary-amd64/Packages.xz
+ ef1c13de5b2a896f7df289658e67a5c0           348316 main/binary-amd64/Packages
+ d15144a4ccbe5c906473af24596b326a            94022 main/binary-amd64/Packages.gz
+ cefbf5cbf26e79b077d430ff08de1825            77020 main/binary-amd64/Packages.xz
  7063bdc6b066668636b8b89bc1d4a9d2            57493 main/binary-i386/Packages
  3575fbada6961f77b82a58f215a25a27            19801 main/binary-i386/Packages.gz
  2df7656053db36b77b0e825f9c1c7795            17796 main/binary-i386/Packages.xz
 SHA1:
- 8b0eff84b8c8250ec9f3493881cc80fb3c084c47           348316 main/binary-amd64/Packages
- 642dfffb5c3e20d75a8c401ede8efc6fc277e53f            94016 main/binary-amd64/Packages.gz
- 1648a6d78dab775e9c20d2c53209f5c01181eecd            77032 main/binary-amd64/Packages.xz
+ bb6ec5645cd7d831020de3a5cea4917ee2a93c92           348316 main/binary-amd64/Packages
+ d1bf2585cb36bdb306f139b55c84ba023ea48faf            94022 main/binary-amd64/Packages.gz
+ a38a2394918171d8a7abf519aa275f17cea13813            77020 main/binary-amd64/Packages.xz
  82e574eb77b3e6446bf7b7b30e846cdf3e689f96            57493 main/binary-i386/Packages
  b00ddec17bcecc500fccf78ac85cad74220c7fb4            19801 main/binary-i386/Packages.gz
  75079d8573ef0ad3798ef617531c7696c9648cec            17796 main/binary-i386/Packages.xz
 SHA256:
- 711d56514168a79f38e00c8ddbc53d92847174a1dccd2b1848f1df582eafabe0           348316 main/binary-amd64/Packages
- d8fe8d199235e7b914fc860f549cdb1d21b103c626f93365244373cd43f59378            94016 main/binary-amd64/Packages.gz
- 4542a4c6cfb9e048d4690807edebb2ae8e9ae5fa856c40ffb03b231688f8dce7            77032 main/binary-amd64/Packages.xz
+ fc8b01b41716d9321ce9a9f916f88b7b4ecb84eb3776ab9bc7c729d6d58f2338           348316 main/binary-amd64/Packages
+ 724c2ea0c4feb8cb0147e46e16e7baa6c2bbe2658d3c4f3e34ff43eed6276fc2            94022 main/binary-amd64/Packages.gz
+ f65b3c27be335780aae19c78222ab433b29fa1b31fbbca0a7e8f98de8a5d118c            77020 main/binary-amd64/Packages.xz
  c616566ce6d217a6f69f8481da4763ad888feb90391b8155eb734b6dbabd2cbc            57493 main/binary-i386/Packages
  96bf2b094fee44d75c9cfc4bd6b14ca61cfa36162e3edbbf9711eccb3ddaef13            19801 main/binary-i386/Packages.gz
  637f166418717076f459a07cfcfacdd83232b54e6e59ba7b9a29bd68dbcd211b            17796 main/binary-i386/Packages.xz
 SHA512:
- 678e35848736169d8c415e8624b749f29b8274ac60891ad1e1163e1cf3c270f509cf207c53d0c4285232ee8dacd255e01df0e96607aa2e4c76837673d7319876           348316 main/binary-amd64/Packages
- ce8a4e3a38f9700d2932ee3bb88555cbb007c87815178d34c8c40174bccffb32b8d5f2d66665ea4abb593e3bc08e5fc55ec5525c69150b0645e2f67dbc1f94aa            94016 main/binary-amd64/Packages.gz
- 35634d39949fcc8fcd36c6018612422deb56a07a0c301c1cccafd75720138dcbc0feeb1450e116c5ca90232bc478f989a3377bbb6dc94657e3cbf21d552be693            77032 main/binary-amd64/Packages.xz
+ 4f19ddbfe4f48340f434516cb07aa04a51d1aaac1f385138ecbeb7da7942a79a1bb0d1ae19ce07560bf8836790e3c5b5491c47b6ee1fca17c1f28c6d380dcac3           348316 main/binary-amd64/Packages
+ 8e2a813895fa991547d2109283ab7c1876f0e9d738b5a7a246dc068717e5d141245eb584fcaadbfb6ef372d6143d2a54ae4831b95aab1ce34425b50d54506da2            94022 main/binary-amd64/Packages.gz
+ c2a805304a9b75f481cc5bd5d566e4eaca73056760bebbbc3193245fc99717505eeec75dbc610078c8acfad7a7d39f66a3fb2c9562707cf8264a4a7ad9358c1e            77020 main/binary-amd64/Packages.xz
  1a6d89aa9dea9c240eb14ec2c38cd2c82147508843efa048846094551c2919a993f0bc4a34d9cba29a06ef5f817e3f5a7457dc2ac7607708cae7904098e385c6            57493 main/binary-i386/Packages
  7c0697bb069402086e1b92c3376719a32748efe6e66a28d32fc16da601db4ab10fea0bc9e51cd7c9a73ad52c97143044d4aaabc68e4713cd709f1672bd8cbbfe            19801 main/binary-i386/Packages.gz
  9b27beee8c779ab75031ae27f0f7ba0ec3dc9fc9572d59917b200f0d3c7f206852763c733e4a41a880223d28858ee8ca39a2e463baa9cccf507a0ec177ba5393            17796 main/binary-i386/Packages.xz

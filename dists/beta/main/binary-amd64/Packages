@@ -5129,18 +5129,18 @@ Description: Wild OS live session
 
 Package: wildos-mail
 Architecture: amd64
-Version: 0.2.29+r1285
+Version: 0.2.30+r1288
 Priority: optional
 Section: mail
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 14437
+Installed-Size: 14441
 Depends: libc6 (>= 2.34), libcamel-1.2-64t64 (>= 3.41.3), libebook-1.2-21t64 (>= 3.17), libebook-contacts-1.2-4t64 (>= 3.16.2), libecal-2.0-3 (>= 3.33.4), libedataserver-1.2-27t64 (>= 3.45.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libical3t64 (>= 3.0.0), libkf6sonnetcore6 (>= 6.0.0), liblitehtml0t64 (>= 0.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.7.2), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 13), evolution-data-server-camel-providers, evolution-data-server-core, evolution-ews-core (>= 3.56.1-1+wildos2), pst-utils, wildos-ui (>= 0.1.44), evolution-data-server-common, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, sonnet6-plugins, fonts-noto-core
-Filename: pool/beta/wildos-mail_0.2.29+r1285_amd64.deb
-Size: 2560620
-MD5sum: 16cadeb88d395076dde6fda253275759
-SHA1: 0fcd5659cae5fe04996ee1c968d49ba93371836d
-SHA256: c5bf5a596ee8836175f0a6451b12d5c62fd5d1f99e8cf01fe592cae798096c61
-SHA512: 5ec842d2080f3de1faab646695b5ba30f513ea673e77866e090aa83098113c0fca040febca3e134f0a8318e549ea1134a025339da52e10b8f8de328ec9e4ad4d
+Filename: pool/beta/wildos-mail_0.2.30+r1288_amd64.deb
+Size: 2563728
+MD5sum: 4e739409c952ba87e781d61dab99d790
+SHA1: 4d55c74fc6b9497189a733fa9b488bbb3afd35d1
+SHA256: 13bc7052edc83a8ce8b1acf7169c4ad59b5d75135e76e4fc11f5a0d7ac82c305
+SHA512: bf28df971e2c8481633d7fb2e4b07441d7a0ad60aba5b826e748c76fcc9517f78a98159a4f38a80bcb80e45fb394ec3775e2017959fa18657cc37d0aa731b43e
 Description: Wild OS Mail
  Email for Wild OS on evolution-data-server's mail engine: IMAP and SMTP
  accounts kept on the PC for offline reading, messages drawn without
