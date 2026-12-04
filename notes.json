@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 1253,
+   "commit": "4feb9ad87af52eb16f515b6a3e9d7a9ebdd8c289",
+   "date": "2026-12-04T11:13:32Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "About shows more of this PC and where to get help",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1252,
    "commit": "6346dfac60b0328c922291b82694c0b151ca7553",
    "date": "2026-12-04T11:01:58Z",
@@ -1066,49 +1080,6 @@
     {
      "category": "new",
      "text": "Files can map a network drive",
-     "packages": [
-      "wildos-files"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1152,
-   "commit": "d7a62a6b04b250d3c428372a1dc0c3c39665a092",
-   "date": "2026-12-01T16:42:14Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Phone link (experimental): pair a Wild OS Mobile phone without a cable",
-     "packages": [
-      "wildos-link",
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Phone widget: your linked phone's battery, newest text and missed calls",
-     "packages": [
-      "wildos-edgewidgets"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Cooler gets ten bold faces, ring colours and your own pictures on the screen",
-     "packages": [
-      "wildos-cooler"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The phone icon sits beside the shield on taskbars set up before it existed",
-     "packages": [
-      "wildos-branding"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Network drives in Files show their share's name instead of their size",
      "packages": [
       "wildos-files"
      ]
