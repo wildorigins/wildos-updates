@@ -1,0 +1,1121 @@
+{
+ "version": 1,
+ "builds": [
+  {
+   "build": 1250,
+   "commit": "11dfa74ce1686bf61ab97a42b9eec4faa2bf5d76",
+   "date": "2026-12-04T10:38:00Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Starting the PC goes straight from the maker's logo to the boot screen",
+     "packages": [
+      "wildos-base"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1249,
+   "commit": "495b12b4723f2bc12eb4bb1cf9e142bc7fe7b67b",
+   "date": "2026-12-04T09:44:27Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "PCs with 8 GB of memory or less swap to the disk later",
+     "packages": [
+      "wildos-base"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1248,
+   "commit": "5d6cc491796b6788fdb560c60e427bfe39f0a82d",
+   "date": "2026-12-04T09:41:22Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Bullets and numbering in Mail go on the line or lines chosen, not the whole message",
+     "packages": [
+      "wildos-mail"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1247,
+   "commit": "55b357ef7b87b10b6054d386f000f37c5d99be73",
+   "date": "2026-12-04T09:34:21Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Intel graphics run faster at the Standard protection level",
+     "packages": [
+      "wildos-base"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1245,
+   "commit": "ec85da2cabe4991d26ab9fb7d51a09006df71bf1",
+   "date": "2026-12-04T08:43:08Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "The volume pop-up stays above the taskbar after a monitor sleeps",
+     "packages": [
+      "wildos-overlays"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1244,
+   "commit": "b6e585b8845cd163370815f9a6aa35f0fe779681",
+   "date": "2026-12-04T08:34:48Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Windows programs and AppImages show their own icon on the desktop and in Files",
+     "packages": [
+      "wildos-desktop-view",
+      "wildos-files"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1243,
+   "commit": "933771d61e99050c0cafc73a5e770d753645e2f3",
+   "date": "2026-12-04T08:11:01Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Mouse pointer speed shows on laptops with a plugged-in mouse and applies to every mouse",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1242,
+   "commit": "3343cee30058a0ab48d9fca5473f4edf0406edbf",
+   "date": "2026-12-03T22:19:33Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "The update repository serves 32-bit packages, starting with MangoHud",
+     "packages": [
+      "wildos-base"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Game overlay corners keep their spacing and the bar fits in every corner",
+     "packages": [
+      "mangohud"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1240,
+   "commit": "ef092146c8e072289bfb911ed6a17b3104e08aae",
+   "date": "2026-12-03T21:52:11Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "The game overlay keeps the design's colours in HDR games",
+     "packages": [
+      "mangohud",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1239,
+   "commit": "8c2659098f4bbcf8ce4a1ae09111a3fd94d26006",
+   "date": "2026-12-03T21:27:16Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Desktop widgets stop moving while a game runs",
+     "packages": [
+      "wildos-edgewidgets"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The performance overlay works with Valve's Steam package",
+     "packages": [
+      "wildos-proton",
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The performance overlay reaches every game Valve's Steam starts",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1236,
+   "commit": "e3aeaccb2a65a0df04e9ce73b59cf973bc711c80",
+   "date": "2026-12-03T20:38:08Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Mail's reply and message windows no longer vanish while you type",
+     "packages": [
+      "wildos-mail"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1235,
+   "commit": "2570950d8f3326ac64cc577b86a26e0df09f343f",
+   "date": "2026-12-03T20:22:48Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Mail writes across the full width and stops leaving empty drafts",
+     "packages": [
+      "wildos-mail"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1234,
+   "commit": "5d3fe1e63a367ffb63be0d431953b9c7eb16ee2d",
+   "date": "2026-12-03T20:01:55Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Terminal's page in the Store has a description and screenshots",
+     "packages": [
+      "wildos-terminal"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1233,
+   "commit": "c4225e25eb601ed90a39263234f9aaea7e66d377",
+   "date": "2026-12-03T19:51:20Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Gamescope can be turned on in Settings for Steam games",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1232,
+   "commit": "f6f51088ad056ac9ddb3d38d56ccc76d093cf8c4",
+   "date": "2026-12-03T19:44:48Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "The Store's pages for Wild OS apps show screenshots",
+     "packages": [
+      "wildos-archive",
+      "wildos-backup",
+      "wildos-capture",
+      "wildos-cooler",
+      "wildos-mail",
+      "wildos-music",
+      "wildos-notes",
+      "wildos-office",
+      "wildos-pdf",
+      "wildos-remote",
+      "wildos-videos",
+      "wildos-voice"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1231,
+   "commit": "a7021ca4b5202f23beebbc692fbb36b4aecf468a",
+   "date": "2026-12-03T19:30:48Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Mail can pop out a reply into its own window",
+     "packages": [
+      "wildos-mail"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1230,
+   "commit": "2ac88a9df11001e82b1e69f6895136bd5ef3a7b4",
+   "date": "2026-12-03T18:16:48Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "New installs choose Save memory by how much memory the PC has, and existing PCs are offered it once",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1229,
+   "commit": "175768ff06f8d227f36d78a27b36334326a204c7",
+   "date": "2026-12-03T18:12:38Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Settings > Power can save memory by compressing what hasn't been used for a while",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1228,
+   "commit": "2951c2447d676100b33b4f7424fdb5f084c1ff87",
+   "date": "2026-12-03T17:19:50Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Widget cards have their original shadows back",
+     "packages": [
+      "wildos-edgewidgets"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1227,
+   "commit": "f8ce9919ccf5ffc87dea65a7d12e0e7e59146181",
+   "date": "2026-12-03T16:16:37Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Widget cards use less memory for their shadows",
+     "packages": [
+      "wildos-edgewidgets"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Clipboard history and the edge widgets run in one Wild OS helper process, using less memory",
+     "packages": [
+      "wildos-edgewidgets",
+      "wildos-overlays",
+      "wildos-session"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Widget card shadows no longer show lines across the cards",
+     "packages": [
+      "wildos-edgewidgets"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1224,
+   "commit": "c512dd6e31a39cb3297e87dd5d7c50065a23d313",
+   "date": "2026-12-03T15:32:54Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Mail opens again after the last update",
+     "packages": [
+      "wildos-mail"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1223,
+   "commit": "4b59bffa118d1fe354910f2a28bae162153b36aa",
+   "date": "2026-12-03T15:02:03Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "The rule editor fits its contents instead of spilling past the window's edge",
+     "packages": [
+      "wildos-mail"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1222,
+   "commit": "7d6d960441078cf11b4a1b065511cc12300b491a",
+   "date": "2026-12-03T15:01:00Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Search finds words inside messages, marks them in the list, and can be narrowed by sender, date, folder, attachments, unread and flagged",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Calendar events take a meeting link with a Join button, a category, their own time zone and attachments; an Agenda view, printing, a second time zone, Propose new time and Forward on invitations; People can email a group, set a contact's photo and link duplicate contacts",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Mail organises like Outlook: Sweep, blocked and safe senders, dated flags, quick steps, favourite folders and subfolders",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Mail sorts each folder your way, shows quick actions and categories on messages, and can put the reading pane at the bottom",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "New messages suggest people as you type, have a full formatting bar and templates, and can be scheduled or undone after sending",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Mail chooses when messages count as read and what opens after deleting, as Outlook does",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "The performance overlay for games has its own settings: detail, corner, transparency, frame rate cap and its keys",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Mail's Outlook additions work together: date and time card for snooze and flags, folders can be moved, one category list for mail and calendar, and a light or dark theme for Mail",
+     "packages": [
+      "wildos-mail",
+      "wildos-ui"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1210,
+   "commit": "9601cddc5234669e3f537ce3099654d4aede33fc",
+   "date": "2026-12-03T13:59:52Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Mail kept on this PC shows straight away, and each account has an Outlook-style slider for how much to keep",
+     "packages": [
+      "wildos-mail"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1209,
+   "commit": "e738555612ee438ea2aefc133b61208f5eaf0935",
+   "date": "2026-12-03T12:03:59Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "The resize arrows at window edges match the mouse pointer",
+     "packages": [
+      "wildos-branding"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1208,
+   "commit": "570298c698b78f04b453a437406e17e6fec75598",
+   "date": "2026-12-03T10:08:17Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Weather finds Vietnam's provinces, districts and wards, old and new",
+     "packages": [
+      "wildos-branding",
+      "wildos-edgewidgets"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1207,
+   "commit": "b7f011588a1489b7a1368d346e69e9ed9c567684",
+   "date": "2026-12-03T10:01:58Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Mail no longer crashes shortly after opening while a large mailbox syncs",
+     "packages": [
+      "wildos-mail"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1206,
+   "commit": "ca42106bc621d30d4f57d0bc6293134930bf57cf",
+   "date": "2026-12-03T09:46:19Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "The calendar and notifications slide in without flickering on slower PCs",
+     "packages": [
+      "wildos-shell"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1205,
+   "commit": "294ddc0815915c51a322fe9430e86429a52a561b",
+   "date": "2026-12-03T09:14:17Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Touchpad scrolling speed can be set in Settings",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "The Bluetooth tile shows the name of the connected device",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "CAD, drawing and 3D apps keep the middle mouse button for panning",
+     "packages": [
+      "wildos-shell"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1202,
+   "commit": "be3d5ff15b9691ecd9fd8ae15ad901b3ad69b1f1",
+   "date": "2026-12-03T08:52:57Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Taskbar window previews no longer crash the taskbar after a screen is unplugged",
+     "packages": [
+      "wildos-branding"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1200,
+   "commit": "c1b31b68299dfc50f71e07c07d1d4e9d03920121",
+   "date": "2026-12-02T21:08:26Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Sound turned back on stays on after signing in again, whichever way it was turned on",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The Up and Down arrow keys move through files again after renaming one",
+     "packages": [
+      "wildos-files"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1198,
+   "commit": "edc977aa70fc3d4ad9925fbccf2c54bf7753ac79",
+   "date": "2026-12-02T19:46:23Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Cooler: choose what runs in games",
+     "packages": [
+      "wildos-cooler"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1197,
+   "commit": "3239b26158b54b43500904b82bde404fce7592e7",
+   "date": "2026-12-02T19:25:23Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Game mode: no pop-ups or notifications over a game",
+     "packages": [
+      "wildos-overlays",
+      "wildos-proton",
+      "wildos-shell"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1196,
+   "commit": "b0f635c714df129422eef1339cc94a0afcf8e959",
+   "date": "2026-12-02T19:16:05Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "The processor runs on Performance while a Steam game is open",
+     "packages": [
+      "wildos-proton"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1195,
+   "commit": "a3924c2fcbed4e4cf26eb5582f5b339732511431",
+   "date": "2026-12-02T18:38:16Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Pressing the mouse wheel down in Brave scrolls the page, as on Windows",
+     "packages": [
+      "wildos-desktop"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Pressing the mouse wheel down scrolls any app, as on Windows",
+     "packages": [
+      "wildos-shell"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1193,
+   "commit": "26e3a3e3e6c267313bcbd5d20506d01bfb5afd0b",
+   "date": "2026-12-02T18:31:00Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Plugging in a Wild OS phone no longer shows \"Wired connection 2\" as unavailable",
+     "packages": [
+      "wildos-link"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Turning an app's microphone off no longer silences the app",
+     "packages": [
+      "wildos-desktop",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1191,
+   "commit": "9b60c9352eaa31e594b901f02218f877aaa20ae9",
+   "date": "2026-12-02T17:04:47Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Saved passwords open after signing in with a fingerprint, and after every automatic sign-in",
+     "packages": [
+      "wildos-desktop",
+      "wildos-settings",
+      "wildos-setup",
+      "wildos-system-dialogs"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1190,
+   "commit": "10995963116bba793cf66d735677f56218204dc6",
+   "date": "2026-12-02T16:51:44Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "The phone icon on the taskbar is spaced evenly with Wi-Fi, sound and battery",
+     "packages": [
+      "wildos-branding"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1189,
+   "commit": "d374e79f7f93a2ad16d7d910f3faddeeea73a46b",
+   "date": "2026-12-02T16:40:57Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "In the Phone widget, \"You're all caught up\" sits centred below the name, signal and battery",
+     "packages": [
+      "wildos-edgewidgets"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1188,
+   "commit": "130ea45e377a68e9d343f884e23a987cb663f2fb",
+   "date": "2026-12-02T16:23:55Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "The Phone widget's name, signal and battery line up with the top of the phone's picture",
+     "packages": [
+      "wildos-edgewidgets"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1187,
+   "commit": "453a612d7509339e583e5cc0d72c18b1105c5e63",
+   "date": "2026-12-02T16:01:12Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "The Phone widget keeps the picture of the phone's home screen it sends when it connects, and \"You're all caught up\" stands on its own",
+     "packages": [
+      "wildos-edgewidgets"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "The phone icon on the taskbar sits beside Wi-Fi, sound and battery",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "The primary mouse button is always in Settings and applies to every mouse and touchpad, including ones plugged in later, and the Mouse page has a double-click speed",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1184,
+   "commit": "ef5296eca3ec13e911faa97c99b87dbaa71a8f9f",
+   "date": "2026-12-02T15:40:50Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Edge widgets match the design more closely: Graphics works with Intel's built-in graphics, no gap where a widget can't show, Disks and Battery icons",
+     "packages": [
+      "wildos-edgewidgets"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1183,
+   "commit": "8887f3c6afdc4f5f402ee508ba62e41c4b881a56",
+   "date": "2026-12-02T15:39:27Z",
+   "items": []
+  },
+  {
+   "build": 1179,
+   "commit": "56687d324487f718810219ff9edd8f71853f9038",
+   "date": "2026-12-02T15:28:35Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "The resize arrows at window edges and corners look like Windows 11's",
+     "packages": [
+      "wildos-branding"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1178,
+   "commit": "9767715e7770c63eb4f83bfcad671a85351d0cda",
+   "date": "2026-12-02T14:45:31Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Docked windows glide into place, and only the windows you dock are docked",
+     "packages": [
+      "wildos-settings",
+      "wildos-shell"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1177,
+   "commit": "b28191aff2a4f1534766548e7c738bb34de7ca05",
+   "date": "2026-12-02T14:31:33Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Minimising shrinks a window into its taskbar button and maximising glides, as on Windows 11",
+     "packages": [
+      "wildos-branding",
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Every window resizes from just outside each edge and corner, the top included, the same for every app, as on Windows",
+     "packages": [
+      "wildos-shell"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1175,
+   "commit": "0b07d918d5b711f224e775de855abddea7df5de2",
+   "date": "2026-12-02T14:13:05Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Notification pop-ups offer Dismiss and Open, the cross sits in the top right corner, and the calendar slides in without jumping",
+     "packages": [
+      "wildos-branding",
+      "wildos-shell"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1174,
+   "commit": "84de0d3528bf0b3330bedff1eb3a5937252214f6",
+   "date": "2026-12-02T08:35:55Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Renaming a file with extensions shown selects only its name, as in Explorer",
+     "packages": [
+      "wildos-desktop-view",
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The on-screen keyboard and the screen reader are back on new installs and come with this update",
+     "packages": [
+      "wildos-desktop",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1172,
+   "commit": "a0c37feae13eba7de9e9377477a5122ccff8e34d",
+   "date": "2026-12-02T08:19:46Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Headphones take over again when plugged in, even after picking the speakers",
+     "packages": [
+      "wildos-desktop"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Sound turned back on from the taskbar stays on after signing in again",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "A taskbar on the left or right no longer freezes with Windows mode's chip on it",
+     "packages": [
+      "wildos-shell"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1169,
+   "commit": "e1b733cf723d62b2f157049df23360a8a46a7cb3",
+   "date": "2026-12-01T22:06:48Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Game controllers show the battery as a percentage and say when it's charging",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The calendar slides in from the side with the notifications, without a stutter",
+     "packages": [
+      "wildos-branding"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1167,
+   "commit": "6b30f4ac1af42485d36d92992c9cba75740768a6",
+   "date": "2026-12-01T20:21:16Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Calendar and notifications slide in from the side of the screen",
+     "packages": [
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Game sound no longer crackles",
+     "packages": [
+      "wildos-desktop"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1165,
+   "commit": "aa8697ee9bdd9f17742a8a0d6fc3bd75048d3435",
+   "date": "2026-12-01T19:56:51Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Capture's Save button asks where to save the screenshot",
+     "packages": [
+      "wildos-capture"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Updates shows the installed build while updates are waiting",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Anti-cheat signing keeps the working graphics driver if a rebuild fails",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1162,
+   "commit": "d087979fd4991ab6e9515b074c57443277ac603e",
+   "date": "2026-12-01T17:32:05Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "The firmware update service no longer stays in memory all session",
+     "packages": [
+      "wildos-base"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1161,
+   "commit": "16319c88c21224ccafa164229bb1eddf55d30483",
+   "date": "2026-12-01T17:21:04Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Laptop speakers stay in the sound list when a monitor is plugged in over HDMI",
+     "packages": [
+      "wildos-desktop"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1160,
+   "commit": "898b8421ee9e05246f5df6556e038f646602a15d",
+   "date": "2026-12-01T17:16:54Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Task Manager shows what the memory is made of",
+     "packages": [
+      "wildos-taskmanager"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "The Ctrl+Alt+Del screen gives back its graphics memory after it closes",
+     "packages": [
+      "wildos-system-dialogs"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Start, quick settings and other popups free their memory after they close",
+     "packages": [
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Export as PDF saves a real PDF",
+     "packages": [
+      "libreoffice"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Tidying restore points after an update no longer fills memory",
+     "packages": [
+      "wildos-recovery"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1155,
+   "commit": "8ec8ffcc0251b3394f0bb72de48a2cad4d374b49",
+   "date": "2026-12-01T17:12:08Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Phone link (experimental) comes with every Wild OS PC",
+     "packages": [
+      "wildos-desktop"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Phone link no longer asks for the wallet password after a fingerprint sign-in",
+     "packages": [
+      "wildos-link"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1153,
+   "commit": "5376557115432c9ee9a1bcfaa520789b07186ff2",
+   "date": "2026-12-01T16:56:17Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Files can map a network drive",
+     "packages": [
+      "wildos-files"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1152,
+   "commit": "d7a62a6b04b250d3c428372a1dc0c3c39665a092",
+   "date": "2026-12-01T16:42:14Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Phone link (experimental): pair a Wild OS Mobile phone without a cable",
+     "packages": [
+      "wildos-link",
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Phone widget: your linked phone's battery, newest text and missed calls",
+     "packages": [
+      "wildos-edgewidgets"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Cooler gets ten bold faces, ring colours and your own pictures on the screen",
+     "packages": [
+      "wildos-cooler"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The phone icon sits beside the shield on taskbars set up before it existed",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Network drives in Files show their share's name instead of their size",
+     "packages": [
+      "wildos-files"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1147,
+   "commit": "15bf4e8cbf5fb9ebbac3054778bfd6263e23f761",
+   "date": "2026-12-01T16:28:33Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Docked windows: windows side by side in tabs and groups you can step into",
+     "packages": [
+      "wildos-settings",
+      "wildos-shell",
+      "wildos-ui"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1146,
+   "commit": "39c6fabddd7b3d96c3b5392fa22326759b086a2a",
+   "date": "2026-12-01T15:47:43Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Edge widgets stay on the main display when another sits to its left",
+     "packages": [
+      "wildos-edgewidgets"
+     ]
+    }
+   ]
+  }
+ ]
+}
