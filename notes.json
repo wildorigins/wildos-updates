@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 1252,
+   "commit": "6346dfac60b0328c922291b82694c0b151ca7553",
+   "date": "2026-12-04T11:01:58Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Steam and Steam games show their own icons",
+     "packages": [
+      "wildos-fluent-icons"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1251,
    "commit": "4bc0eec3160ce17a31808def217a5e022ce828cb",
    "date": "2026-12-04T10:59:14Z",
@@ -1097,22 +1111,6 @@
      "text": "Network drives in Files show their share's name instead of their size",
      "packages": [
       "wildos-files"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1147,
-   "commit": "15bf4e8cbf5fb9ebbac3054778bfd6263e23f761",
-   "date": "2026-12-01T16:28:33Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Docked windows: windows side by side in tabs and groups you can step into",
-     "packages": [
-      "wildos-settings",
-      "wildos-shell",
-      "wildos-ui"
      ]
     }
    ]

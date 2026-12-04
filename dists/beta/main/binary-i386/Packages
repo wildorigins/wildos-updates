@@ -973,19 +973,19 @@ Description: Wild OS desktop
 
 Package: wildos-fluent-icons
 Architecture: all
-Version: 0.1.3+r1096
+Version: 0.1.4+r1252
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 69070
+Installed-Size: 68990
 Depends: hicolor-icon-theme
-Filename: pool/beta/wildos-fluent-icons_0.1.3+r1096_all.deb
-Size: 5718504
-MD5sum: d406cefb2d9a6d1f4eae055e0b0cb8fe
-SHA1: 5cf989bc519e18aaa50b41bb9331bd7f8be77d56
-SHA256: 9b5b294feaf364dbe947e18244270281648495cf8ec023987be9beeb4fac4e62
-SHA512: 8158ac20c48c472ea12d02ceb025f2e707a0d4c6c9def09ea4829fc03a15e4e4020f6b28fb6de800d28cbdabcb2710f807965842bc7af01866192ee5102080f9
+Filename: pool/beta/wildos-fluent-icons_0.1.4+r1252_all.deb
+Size: 5711580
+MD5sum: e58e59d9e9014510c5e1980f921bd1ee
+SHA1: fb5871077eb9d94563909d1a0bfe3ec1d5397fd6
+SHA256: 37f17c5d22df68762d4a7ea6b645d36dee7c2c7a24ab60c95b13cb90bb3b5325
+SHA512: fd373dcc3049ac2081046ddef275e6a6730adaca2c4afc805bd0b95460f656040f9c44bfbbfe3ba7645932a5aef210d3ce756db78e79277c274a45778111e075
 Description: Fluent icon theme, yellow, for Wild OS
  The Fluent icon theme by vinceliuice, built from its source at commit
  c8a244f571ef8fb47812bdc9dbce76546cedce69 with the yellow folder colour:
