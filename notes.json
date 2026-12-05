@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 1316,
+   "commit": "fc07fb7f6d38b2dad479f6b6aba814168c0e609b",
+   "date": "2026-12-05T13:43:16Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Switching user from the lock screen no longer freezes the PC",
+     "packages": [
+      "sddm"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1315,
    "commit": "de1d311123595ccf7c8b26619ce9fcecba4a47f8",
    "date": "2026-12-05T13:30:29Z",
@@ -1167,20 +1181,6 @@
       "wildos-settings",
       "wildos-setup",
       "wildos-system-dialogs"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1190,
-   "commit": "10995963116bba793cf66d735677f56218204dc6",
-   "date": "2026-12-02T16:51:44Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "The phone icon on the taskbar is spaced evenly with Wi-Fi, sound and battery",
-     "packages": [
-      "wildos-branding"
      ]
     }
    ]

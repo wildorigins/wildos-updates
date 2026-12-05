@@ -831,6 +831,140 @@ Description: Terminal emulator widget for Qt 6 (data files)
  This package provides data files like translations, keyboard layouts
  and color schemes.
 
+Package: sddm-theme-debian-elarun
+Architecture: all
+Version: 0.21.0+git20250502.4fe234b-2+wildos1
+Priority: optional
+Section: kde
+Source: sddm
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1692
+Provides: sddm-theme
+Depends: desktop-base, qml6-module-qtquick
+Recommends: sddm
+Breaks: sddm (<< 0.21.0+git20250502.4fe234b-2+wildos1)
+Filename: pool/beta/sddm-theme-debian-elarun_0.21.0+git20250502.4fe234b-2+wildos1_all.deb
+Size: 1622308
+MD5sum: ad30078b6fa55a0e907df7b1432de9dd
+SHA1: 7caf81f04f06955af0ad7e3d9bb5250993d21325
+SHA256: f4eaf3812664a7b7527e5b68b5c8c1512ee7f33bd6498bb82d585b516c0b48ca
+SHA512: 0620900a7c0ff3f4870e6701678543dc3cc800f6b489810f4e1590352160b491c20212953d3c21275b5ed3097dbffcd2c4b47d9be82e952182286c132ce10b0c
+Homepage: https://github.com/sddm/sddm
+Description: 'Debian Elarun' Theme for SDDM X11 display manager
+ Elarun theme for SDDM, using the active desktop-base theme for the
+ background.
+
+Package: sddm-theme-debian-maui
+Architecture: all
+Version: 0.21.0+git20250502.4fe234b-2+wildos1
+Priority: optional
+Section: kde
+Source: sddm
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 375
+Provides: sddm-theme
+Depends: desktop-base, qml6-module-qtquick
+Recommends: sddm
+Breaks: sddm (<< 0.21.0+git20250502.4fe234b-2+wildos1)
+Filename: pool/beta/sddm-theme-debian-maui_0.21.0+git20250502.4fe234b-2+wildos1_all.deb
+Size: 296020
+MD5sum: 088cbb1fa01d1335b1c12b27869cfcce
+SHA1: dc1fccead149a9427354ad90d4c73773e957a02f
+SHA256: 0f830d8fbe47258b922b65dae951daa2953e5ce0b91b0433e704e8b63c1e8712
+SHA512: be0ec0a625bd9200cc7319adc729dfd8b820a4c610e065477da43b0966c88ff710fc653c140596d0d7aa810e27b9d2def859c3fd1f72dda828177a4ab8bde27b
+Homepage: https://github.com/sddm/sddm
+Description: 'Debian Maui' theme for SDDM X11 display manager
+ Maui theme for SDDM, using the active desktop-base theme for the
+ background
+
+Package: sddm-theme-elarun
+Architecture: all
+Version: 0.21.0+git20250502.4fe234b-2+wildos1
+Priority: optional
+Section: kde
+Source: sddm
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1692
+Provides: sddm-theme
+Depends: qml6-module-qtquick
+Recommends: sddm
+Breaks: sddm (<< 0.21.0+git20250502.4fe234b-2+wildos1)
+Filename: pool/beta/sddm-theme-elarun_0.21.0+git20250502.4fe234b-2+wildos1_all.deb
+Size: 1622288
+MD5sum: b57024d6d47f65b9098c54284125586c
+SHA1: acbb1f825f3d2cbafa3dcdd767be75da50139ad5
+SHA256: 6a3614aba6e175158da6a4dd80bf7efcd0fd2992355591988533cb69d522f346
+SHA512: b9dd9f6b2e7c578eda1e345f70d4bc1223456fd30633361c805ee1357171d2ab8701bf44085c6b5e98cdacd71849dd6ee35d4056c9088624eec42744420632be
+Homepage: https://github.com/sddm/sddm
+Description: 'Elarun' Theme for SDDM X11 display manager
+ Elarun theme for SDDM
+
+Package: sddm-theme-maldives
+Architecture: all
+Version: 0.21.0+git20250502.4fe234b-2+wildos1
+Priority: optional
+Section: kde
+Source: sddm
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1325
+Provides: sddm-theme
+Depends: qml6-module-qtquick
+Recommends: sddm
+Breaks: sddm (<< 0.21.0+git20250502.4fe234b-2+wildos1)
+Filename: pool/beta/sddm-theme-maldives_0.21.0+git20250502.4fe234b-2+wildos1_all.deb
+Size: 1250964
+MD5sum: a9fcbc010feba9c9a15579e38588219d
+SHA1: 258f7a3f6282bd8a6a59fc60cd9e60ca833cd9b5
+SHA256: 3b923e623b9b6efaa4607bfe0738caf0b1229a202fda301a3b367b5628200d1f
+SHA512: bce1188f9d9312349358d2eb729eaab342f984ed5498bc9d5b818e0476f75ee1c40ae71810f8bbdeea1e2cffe0a29b32cd507c369d7556b82af322e91ebb0dab
+Homepage: https://github.com/sddm/sddm
+Description: 'Maldives' theme for SDDM X11 display manager
+ Maldives theme for SDDM
+
+Package: sddm-theme-maui
+Architecture: all
+Version: 0.21.0+git20250502.4fe234b-2+wildos1
+Priority: optional
+Section: kde
+Source: sddm
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 482
+Provides: sddm-theme
+Depends: qml6-module-qtquick
+Recommends: sddm
+Breaks: sddm (<< 0.21.0+git20250502.4fe234b-2+wildos1)
+Filename: pool/beta/sddm-theme-maui_0.21.0+git20250502.4fe234b-2+wildos1_all.deb
+Size: 386024
+MD5sum: ae51ae5938145fb7f9e3facb873ae127
+SHA1: d0d8a80e076c94b14533a74bcf59038e606b5b00
+SHA256: 7f5704248421c2683dd3200aef63d3277fc812b98d8e8cd9f714f93dcdbeeced
+SHA512: ee0bf9cb2b1670b1dc3c818533c08101159f0f3a3e3bd7db2c6b05aa817edc610b00ec871d6f679af9baffafbf3b353cd2b646fb2a9ea19aac59efcdfb902ea9
+Homepage: https://github.com/sddm/sddm
+Description: 'Maui' theme for SDDM X11 display manager
+ Maui theme for SDDM
+
+Package: sddm-theme-maya
+Architecture: all
+Version: 0.21.0+git20250502.4fe234b-2+wildos1
+Priority: optional
+Section: kde
+Source: sddm
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 367
+Provides: sddm-theme
+Depends: qml6-module-qtquick
+Recommends: sddm
+Breaks: sddm (<< 0.21.0+git20250502.4fe234b-2+wildos1)
+Filename: pool/beta/sddm-theme-maya_0.21.0+git20250502.4fe234b-2+wildos1_all.deb
+Size: 119360
+MD5sum: 59e5ef8bdf0290f6aea31b48b08f0dfe
+SHA1: cd5b54754e06f82cd5fcf65303207b4e76c55592
+SHA256: 9f9d1aebf13470816889282715c3d11ddaf1a9d8d0fe8ceb671a2e5fcc30dc12
+SHA512: 98618aad182f239c38df3e1924677dcfe213b85f37d1527e6bde015e0ad022da6d58896a99c6f03ab8d87916ded1c9951b23d08ae568ea2ead824b4f5186fb1f
+Homepage: https://github.com/sddm/sddm
+Description: 'Maya' theme for SDDM X11 display manager
+ Maya theme for SDDM
+
 Package: usability-misc
 Architecture: all
 Version: 3:41.9-1+wildos1
