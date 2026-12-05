@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 1310,
+   "commit": "264efbf10e32b03ccac11b208bd4888baf88aaaa",
+   "date": "2026-12-05T11:11:02Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Anti-cheat sets up the start-up settings Epic asks for on Debian",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1309,
    "commit": "00fc48030e620b386402c7ff1f12bd188159e004",
    "date": "2026-12-05T09:48:00Z",
@@ -1175,20 +1189,6 @@
    "commit": "8887f3c6afdc4f5f402ee508ba62e41c4b881a56",
    "date": "2026-12-02T15:39:27Z",
    "items": []
-  },
-  {
-   "build": 1179,
-   "commit": "56687d324487f718810219ff9edd8f71853f9038",
-   "date": "2026-12-02T15:28:35Z",
-   "items": [
-    {
-     "category": "improved",
-     "text": "The resize arrows at window edges and corners look like Windows 11's",
-     "packages": [
-      "wildos-branding"
-     ]
-    }
-   ]
   }
  ]
 }
