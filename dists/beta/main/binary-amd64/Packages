@@ -4836,19 +4836,19 @@ Description: Wild OS Cooler
 
 Package: wildos-desktop-view
 Architecture: amd64
-Version: 0.1.28+r1306
+Version: 0.1.29+r1307
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 2067
+Installed-Size: 2072
 Depends: kio6, libc6 (>= 2.35), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), wildos-ui (>= 0.1.44), plasma-workspace (>= 4:6.3), qml6-module-qtquick, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qt6-svg-plugins, plasma-widgets-addons
 Recommends: wildos-files, wildos-settings, wildos-terminal, kio-extras
-Filename: pool/beta/wildos-desktop-view_0.1.28+r1306_amd64.deb
-Size: 417896
-MD5sum: 688f38e79aae6cdb6aa74ece65898e4b
-SHA1: 2c58f4ddff7208cda3fa5f71a2d25d6b3cf78793
-SHA256: 03909002407221a8105cd010cde7ff561f60748082ba7ca641ea7a97afb86dd1
-SHA512: eafe207326187b78e590448a231ee49c9cacdf67efe06a8b5a7f424c28322784fa0c34293072674741040c4cf02ed775d1cbd25473937d1a33d87ef14f7b6b53
+Filename: pool/beta/wildos-desktop-view_0.1.29+r1307_amd64.deb
+Size: 419912
+MD5sum: ac9b3218418e713a248c68ef7429e7b9
+SHA1: c6bb88f05afe4b8502da5cc6e1f4576562a461f9
+SHA256: 4982cca8dec81c2cce8607feee8dd7035a71f55b24021c45c7bbac0c23a5c36d
+SHA512: 22a72ac53546629054d16b84ec9d742cbd54e287b9f357b95d2dbe1d686412dcafd17c64a31fd2897c0a682c7c06a6f691cd1944ce673dbf9d1e6f2cbc8fb5e5
 Description: Wild OS desktop icons and right-click menu
  The Wild OS desktop: This computer, the Home folder, the Recycle Bin and
  everything in the Desktop folder as icons down the left of the screen,
