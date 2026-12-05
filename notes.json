@@ -2,6 +2,22 @@
  "version": 1,
  "builds": [
   {
+   "build": 1308,
+   "commit": "e5f8727c32ec14210261c636345c6e38ebc80b36",
+   "date": "2026-12-05T09:47:33Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "The media card above the volume bar can be turned off",
+     "packages": [
+      "wildos-branding",
+      "wildos-overlays",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1307,
    "commit": "7ebce16b243a3cabda71603ce70c0982d76a397e",
    "date": "2026-12-05T08:28:45Z",
@@ -1170,28 +1186,6 @@
      "text": "Docked windows glide into place, and only the windows you dock are docked",
      "packages": [
       "wildos-settings",
-      "wildos-shell"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1177,
-   "commit": "b28191aff2a4f1534766548e7c738bb34de7ca05",
-   "date": "2026-12-02T14:31:33Z",
-   "items": [
-    {
-     "category": "improved",
-     "text": "Minimising shrinks a window into its taskbar button and maximising glides, as on Windows 11",
-     "packages": [
-      "wildos-branding",
-      "wildos-shell"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Every window resizes from just outside each edge and corner, the top included, the same for every app, as on Windows",
-     "packages": [
       "wildos-shell"
      ]
     }
