@@ -5685,7 +5685,7 @@ Description: Wild OS start-up manager
 
 Package: wildos-store
 Architecture: amd64
-Version: 0.1.30+r1289
+Version: 0.1.31+r1311
 Priority: optional
 Protected: yes
 Section: admin
@@ -5694,12 +5694,12 @@ Installed-Size: 5521
 Depends: libappstreamqt3 (>= 1.0.5), libc6 (>= 2.34), libflatpak0 (>= 1.10), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libpackagekitqt6-1 (>= 1.1.1), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.3.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 14), init-system-helpers (>= 1.52), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, wildos-ui (>= 0.1.41), packagekit, appstream, flatpak, polkitd
 Recommends: wildos-settings, plasma-integration
 Replaces: ganger (<< 0.16.0~beta.2+r1)
-Filename: pool/beta/wildos-store_0.1.30+r1289_amd64.deb
-Size: 1778788
-MD5sum: ef8425c6c795c4501131a3bafa7a1ca8
-SHA1: 05ce6b5768f5b3eaa2cf474401c64d9f4198ad0a
-SHA256: d8cd60a427ca8b97b4a77d8c7169c48f3822a4235f40aeea4e4592e4c531208d
-SHA512: 16ad9ab7d466d80a7f9181c2750d9de72f84a81be8ccb5a2e70434511f31538ae6964e8f21674f68f6fb611371fc50f1045cbb9e48a8d77cacd2a5988c95024b
+Filename: pool/beta/wildos-store_0.1.31+r1311_amd64.deb
+Size: 1779724
+MD5sum: b0e2b1223a556244de2db34388df0df8
+SHA1: 74fcb2e485a5931de161933b75d57051f41e2d53
+SHA256: 479a5d18f92c9c06ae294ad653e577c54e6240b14002cf1cbf4d7f79d00afd49
+SHA512: def07d29429d7443a2aeb96a4d9848c9673a9b3a7b026ac3bb230bbdabf8e674682f76b7e6ed71b08f792a62d7bdc65ff6a88e0f88653daeaabb0f800d21d962
 Description: Wild OS Store
  The app store of Wild OS, laid out the way the Microsoft Store is: a home
  page of free apps that replace the ones people used on Windows, browsing by
