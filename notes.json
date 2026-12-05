@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 1317,
+   "commit": "13d04b19f46546b51531571235a8ac7d39499625",
+   "date": "2026-12-05T14:24:02Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Anti-cheat lets Easy Anti-Cheat look at the game it protects",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1316,
    "commit": "fc07fb7f6d38b2dad479f6b6aba814168c0e609b",
    "date": "2026-12-05T13:43:16Z",
@@ -1164,23 +1178,6 @@
      "packages": [
       "wildos-desktop",
       "wildos-settings"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1191,
-   "commit": "9b60c9352eaa31e594b901f02218f877aaa20ae9",
-   "date": "2026-12-02T17:04:47Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Saved passwords open after signing in with a fingerprint, and after every automatic sign-in",
-     "packages": [
-      "wildos-desktop",
-      "wildos-settings",
-      "wildos-setup",
-      "wildos-system-dialogs"
      ]
     }
    ]
