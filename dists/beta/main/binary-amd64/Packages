@@ -5685,21 +5685,21 @@ Description: Wild OS start-up manager
 
 Package: wildos-store
 Architecture: amd64
-Version: 0.1.31+r1311
+Version: 0.1.32+r1312
 Priority: optional
 Protected: yes
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 5521
+Installed-Size: 5522
 Depends: libappstreamqt3 (>= 1.0.5), libc6 (>= 2.34), libflatpak0 (>= 1.10), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libpackagekitqt6-1 (>= 1.1.1), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.3.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 14), init-system-helpers (>= 1.52), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, wildos-ui (>= 0.1.41), packagekit, appstream, flatpak, polkitd
 Recommends: wildos-settings, plasma-integration
 Replaces: ganger (<< 0.16.0~beta.2+r1)
-Filename: pool/beta/wildos-store_0.1.31+r1311_amd64.deb
-Size: 1779724
-MD5sum: b0e2b1223a556244de2db34388df0df8
-SHA1: 74fcb2e485a5931de161933b75d57051f41e2d53
-SHA256: 479a5d18f92c9c06ae294ad653e577c54e6240b14002cf1cbf4d7f79d00afd49
-SHA512: def07d29429d7443a2aeb96a4d9848c9673a9b3a7b026ac3bb230bbdabf8e674682f76b7e6ed71b08f792a62d7bdc65ff6a88e0f88653daeaabb0f800d21d962
+Filename: pool/beta/wildos-store_0.1.32+r1312_amd64.deb
+Size: 1780732
+MD5sum: 3c5532e3cf0e33907ab170dc78a2afbc
+SHA1: 31211fa9a9e8868bd38b5f809487293e00dcbfbf
+SHA256: 1bef3898499844d73a1819763af9ee078e654e3009cdd00b136f914c4e1f44fa
+SHA512: 7a184d0ed11fe86e853044be1bf8c3961089b183dc0b2617a8b98f81254f2edc1bb2066ee594fa1ef41bb382d50e0134da362ec4cc5b9984eac868e3e988cc39
 Description: Wild OS Store
  The app store of Wild OS, laid out the way the Microsoft Store is: a home
  page of free apps that replace the ones people used on Windows, browsing by
