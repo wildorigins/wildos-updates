@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 1314,
+   "commit": "345dfa56df80f687af2ab0348aac5821ca5f2108",
+   "date": "2026-12-05T13:17:29Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Drives mounted under /mnt show in Files again",
+     "packages": [
+      "wildos-files"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1313,
    "commit": "1fdaacd355dbcc1b718084789d7394b22dfc8a5a",
    "date": "2026-12-05T13:06:37Z",
@@ -1164,20 +1178,6 @@
     {
      "category": "fixed",
      "text": "In the Phone widget, \"You're all caught up\" sits centred below the name, signal and battery",
-     "packages": [
-      "wildos-edgewidgets"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1188,
-   "commit": "130ea45e377a68e9d343f884e23a987cb663f2fb",
-   "date": "2026-12-02T16:23:55Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "The Phone widget's name, signal and battery line up with the top of the phone's picture",
      "packages": [
       "wildos-edgewidgets"
      ]
