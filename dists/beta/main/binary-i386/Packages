@@ -908,18 +908,18 @@ Description: Misc usability improvements
 
 Package: wildos-base
 Architecture: all
-Version: 0.1.31+r1250
+Version: 0.1.32+r1315
 Priority: optional
 Section: metapackages
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 177
+Installed-Size: 178
 Depends: kicksecure-baremetal-cli, security-misc-desktop, network-manager, sudo, polkitd, locales, systemd-zram-generator, systemd-oomd, systemd-timesyncd, wildos-zlib-ng
-Filename: pool/beta/wildos-base_0.1.31+r1250_all.deb
-Size: 36040
-MD5sum: f1738582381cd053a4a61e1beed0df7f
-SHA1: c22dfeab93ed2031ecf93dc4e7d76498fba40a55
-SHA256: 001903f3212f22cda40dc237cd9d1a11a60c1166a631eb8e77718c2b22df6e9f
-SHA512: e1e9f806869c2210cc4455f9ffbb7cdf1c46e6410f063c9912c78adff3fb3ce386fff1a66a93711959e28dce72e04bad4c977fefa3b03e9a4c0a971ca36bfff3
+Filename: pool/beta/wildos-base_0.1.32+r1315_all.deb
+Size: 36288
+MD5sum: d9a5b677de348d5932d13869c7156452
+SHA1: 1dae166064662a79b91368186db175aa405df5cc
+SHA256: f05dc824167cd9fbcedd53bf76b95020442e5a39d878b19d58ed2e266448e10d
+SHA512: b92d5c8660b7209615e684f5ba4d9e606b4e0084573141ba035b4b2e4ea0de5ec388ddd81022f7496ff40e51bf3604a8f34add9ea25c2474cb5de7841526b9b3
 Description: Wild OS base system
  Identity and security layer of Wild OS. Pulls in the Kicksecure hardening
  packages (kernel and sysctl hardening, AppArmor profiles, secure time sync,
