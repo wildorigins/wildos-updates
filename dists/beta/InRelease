@@ -4,8 +4,8 @@ Hash: SHA512
 Architectures: amd64 i386
 Codename: beta
 Components: main
-Date: Thu, 10 Dec 2026 18:08:02 +0000
-Valid-Until: Thu, 24 Dec 2026 18:08:02 +0000
+Date: Fri, 11 Dec 2026 19:31:00 +0000
+Valid-Until: Fri, 25 Dec 2026 19:31:00 +0000
 Description: Wild OS updates (beta)
 Label: Wild OS
 Origin: Wild OS
@@ -40,8 +40,8 @@ SHA512:
  70cc079104ca652c12da4413d771add97a6b46afd40ac7e2ab79cb976d86552c06949ac7de23223985279e262f238643d38d149aa81cd1339208939ee51dd47e            19256 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTyF1Mkz7cW+FTMw5Dx2QHERAcNzgUCaxrqggAKCRDx2QHERAcN
-zg9MAQChTGiMBMQ+Wst+j+4X7OmIzgAxs65qvpahpgHqpQ+gHQEAo3JIv09BTvps
-FAFuW0nQqwFxEzcUB54ehbS+LsTY+QA=
-=wNtn
+iHUEARYKAB0WIQTyF1Mkz7cW+FTMw5Dx2QHERAcNzgUCaxxPdAAKCRDx2QHERAcN
+zgQPAP9SPrghy+ecCYlIIlMKE13fvGn/H1mJiikqly/IeO06WQD9HXbXy8Yx5btu
+M0EgGkcQHECB/b8Col0igxCYjKsWBAE=
+=A0KB
 -----END PGP SIGNATURE-----
