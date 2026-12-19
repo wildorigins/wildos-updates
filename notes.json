@@ -2,6 +2,21 @@
  "version": 1,
  "builds": [
   {
+   "build": 1809,
+   "commit": "58ad4a79794f7abf038512f379bc2debf2d87c53",
+   "date": "2026-12-19T18:51:18Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "A skipped Secure Boot key screen no longer freezes start-up on the boot animation (#339)",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1808,
    "commit": "0af8a046169b89ea227eab07d80ee057df82948d",
    "date": "2026-12-19T17:28:34Z",
@@ -1576,21 +1591,6 @@
      "text": "Pointing anywhere on a notification pop-up shows its close button",
      "packages": [
       "wildos-branding"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1658,
-   "commit": "2c36fe2ae3cf3a5737ad458bf2cce47a1da37b53",
-   "date": "2026-12-17T17:28:01Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "A maximised app no longer shows resize arrows along the edges of the screen",
-     "packages": [
-      "wildos-shell",
-      "wildos-ui"
      ]
     }
    ]
