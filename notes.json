@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 1801,
+   "commit": "1745029f93c608abf1082f2dfcc9cdce1b8e4c18",
+   "date": "2026-12-19T13:58:08Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Text console sign-in (Ctrl+Alt+F3) asks for the password and signs you in",
+     "packages": [
+      "wildos-base"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1800,
    "commit": "b60e733c8dab3ba4b83bacf00cd2b2490b34f8d3",
    "date": "2026-12-19T13:49:28Z",
@@ -1569,21 +1583,6 @@
      "text": "Mail, Calendar, People and Tasks share one look in light mode",
      "packages": [
       "wildos-mail"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1651,
-   "commit": "450c5fe8b589c9cdd7f3a507cb4edc242392d8b5",
-   "date": "2026-12-17T15:42:02Z",
-   "items": [
-    {
-     "category": "improved",
-     "text": "Night light can stay a little warmer during the day, and follow sunset without location services",
-     "packages": [
-      "wildos-branding",
-      "wildos-settings"
      ]
     }
    ]
