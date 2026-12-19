@@ -145,19 +145,19 @@ Description: architecture independent files for Evolution Data Server
 
 Package: freerdp3-proxy-modules
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 101
 Depends: freerdp-proxy-modules
-Filename: pool/stable/freerdp3-proxy-modules_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 82840
-MD5sum: 7b190b69810524ce36188131bda73a33
-SHA1: 6c45d6bfd5d5293fc844f97ab0dfcdb270eb1403
-SHA256: a224fa9c4121a2a2668a4bda0ec68dcc649777989cd397b50356fd7d9b07826d
-SHA512: 4aee37468dae359b7611d071ffde6dc7b24c02a6c2baf17b2aa14209dfecadd9d28fbe13abdb6324976cd8d1ff4a2be85f67c3bdf3cff90e30b0fbf975734530
+Filename: pool/stable/freerdp3-proxy-modules_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82824
+MD5sum: 17dfd117eca053cfa5fb3d345636c410
+SHA1: 52dcecc67b2fc6b299ed69c883de355528efc630
+SHA256: 56615dd1d5740ec6b431a22f55dbcffe3ce2fcbacec14ce2c11c356b7a2ee6d5
+SHA512: c1735c144ba161cc75d1c96ddc4350e1124b2c61bea3dc1271fcee776b7829eeaaf0b3c62964f98e4b4bd2346da7800512a934a8fbd4e150121c9e92fccd4250
 Homepage: https://www.freerdp.com/
 Description: FreeRDP Remote Desktop Protocol proxy module libraries (transitional package)
  FreeRDP is a libre client/server implementation of the Remote
@@ -168,19 +168,19 @@ Description: FreeRDP Remote Desktop Protocol proxy module libraries (transitiona
 
 Package: freerdp3-proxy
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 106
 Depends: freerdp-proxy
-Filename: pool/stable/freerdp3-proxy_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 82968
-MD5sum: e4d4ec696e60e1d3e9838cc5b759cdd4
-SHA1: 5f0a51530f1ed1e7d2cb517871905fb89c24ef57
-SHA256: 2afbf4fa209252edb467a036e5db291e9357fb63604d216fa1df70935e8e7de7
-SHA512: 6735180483826d5f3a816b7ed844cf720cc6dee53b0d2ae780e14408c0cc66f62d0867be10998b9a68f40fc45281d1d6aaec8a5f45f696ed6f34f6828d91007f
+Filename: pool/stable/freerdp3-proxy_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82964
+MD5sum: 6981a43882e7cb51f118573dbd442ca7
+SHA1: 7b7d9301237d1ec6972da3ef06d340d0acff7452
+SHA256: e5dda5b5710167c5d3767de7c163ff9f3189a5d8720eef306c01deb4d07f69b7
+SHA512: 5ab52a567fbecf2d2fa2d446e6eb340d8e7c9b7215d74b7b9ac7582ec82e16806e932f8b107d1a178b0f60c00fcfa018c682193be19e7f186ed1cac0dba49b8d
 Homepage: https://www.freerdp.com/
 Description: FreeRDP proxy server (transitional package)
  FreeRDP is a libre client/server implementation of the Remote
@@ -191,19 +191,19 @@ Description: FreeRDP proxy server (transitional package)
 
 Package: freerdp3-sdl
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 106
-Depends: freerdp-sdl (>> 3.34.1+dfsg-2~bpo13+1+wildos1~)
-Filename: pool/stable/freerdp3-sdl_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 83000
-MD5sum: 4a6f582c6aa798b42bff2feaa1bac309
-SHA1: 2ada36b601203c257ae86276fc88c52db622df13
-SHA256: 4c4357e790e0392c726f75eb35b3e71e7db466670b5c09e87858d3638dc51814
-SHA512: 78a8b06a96e525d0a1a5c5007b8e89a55bcfafc4429f2b6e0e83eaf5437cfd278f431e3bf8c46f54151c24ecd84c63a55fe1450e65c7a8060c8f3d2cca3b8d5e
+Depends: freerdp-sdl (>> 3.34.1+dfsg-2~bpo13+1+wildos3~)
+Filename: pool/stable/freerdp3-sdl_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82992
+MD5sum: 46b56e2313aa3ec8ed7488d4ffc2078c
+SHA1: 132d8ddd9192f7b6d29e0bffd4d206637ce98b9f
+SHA256: fb51b8e319da6e995f37ed452d9413abc36a3b5853c581418ea773aaf6763672
+SHA512: 736f2669f046d06b267d544d88b5b21b39ef4c15f3c5892e07628e75143e6c3600b6ba3beb1236342383f666b69581395ffb505e1521910544962ccf5a4bfaa2
 Homepage: https://www.freerdp.com/
 Description: RDP client for Windows Terminal Services (SDL client transitional package)
  FreeRDP is a libre client/server implementation of the Remote
@@ -214,19 +214,19 @@ Description: RDP client for Windows Terminal Services (SDL client transitional p
 
 Package: freerdp3-shadow-x11
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 106
-Depends: freerdp-shadow-x11 (>> 3.34.1+dfsg-2~bpo13+1+wildos1~)
-Filename: pool/stable/freerdp3-shadow-x11_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 83012
-MD5sum: 7fd8377eba4216d300ff0bc3c7d509bb
-SHA1: cc7989d0a2c7414b93f5984fafd5d4765d3976c3
-SHA256: 5d561ac99827097b7b4bd8841aec36ea7f8db5c5f2ec325aa342c69e274261ee
-SHA512: 1ec9b6aa55b251f8456cdd54060d735b0c05e09e4b1849c6890f4ba9a5c84e747bc541da70bb541fe06e1ab681ccd88df7a8e779a32a6ec6f88bc7c6b50af782
+Depends: freerdp-shadow-x11 (>> 3.34.1+dfsg-2~bpo13+1+wildos3~)
+Filename: pool/stable/freerdp3-shadow-x11_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 83008
+MD5sum: 7c215f5ce1ccef298eac39158b3c3059
+SHA1: ea8a7bbbd6b52124455f21d614042ad666c19b1d
+SHA256: d2df14c216c9f720f6af09d80156ec886535073b14adfeb7b62c5e0229fd1922
+SHA512: 73fe86d347914a853c624ff7ee8ffa8601bded3a31ffbbb3666cce6a59d137ee7af165247cc14a3a9d6e867545057ebbdb0a3c4606e2eb2ef2bbd7766413757d
 Homepage: https://www.freerdp.com/
 Description: FreeRDP x11 shadowing server (transitional package)
  FreeRDP is a libre client/server implementation of the Remote
@@ -238,19 +238,19 @@ Description: FreeRDP x11 shadowing server (transitional package)
 
 Package: freerdp3-wayland
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 106
-Depends: freerdp-wayland (>> 3.34.1+dfsg-2~bpo13+1+wildos1~)
-Filename: pool/stable/freerdp3-wayland_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 83020
-MD5sum: de60f10aeb3c7ea378ada81c2c705c06
-SHA1: caccb5e4e68b8230c1f961b4beef77620b1b6721
-SHA256: 22d3ce4f918e63ebd36d308ae003aa318b59b1c36fe717f034b23852d1d219f1
-SHA512: 1998f9926f09fe090ea0b4cc8a37567b4c208f1a7c276396033855db328bd13fd9b7240ea17b4b69257a14f4800c0c75e37e8a978eb91c05adf16a2611f3f570
+Depends: freerdp-wayland (>> 3.34.1+dfsg-2~bpo13+1+wildos3~)
+Filename: pool/stable/freerdp3-wayland_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 83016
+MD5sum: f05fb23cffad470322c3612334e91ec7
+SHA1: f5bb527afb47dcf054254dba3f556b90926e2ec3
+SHA256: 91a2d40e3d46bcafd7b6f03c6bfce83d4ae8f0282fd5ec2b146ed073f646c1df
+SHA512: ad5a19bf0c5853de8082b8bae6aef55ac29c8935dcd32b49af3d8b207619f2fc2fd31aa1311bc1c4c565e9f4bbc73bd98cd0aa3bd1094329788e09a46a592135
 Homepage: https://www.freerdp.com/
 Description: RDP client for Windows Terminal Services (wayland client transitional package)
  FreeRDP is a libre client/server implementation of the Remote
@@ -261,19 +261,19 @@ Description: RDP client for Windows Terminal Services (wayland client transition
 
 Package: freerdp3-x11
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 106
-Depends: freerdp-x11 (>> 3.34.1+dfsg-2~bpo13+1+wildos1~)
-Filename: pool/stable/freerdp3-x11_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 83004
-MD5sum: 3b7a962fb4de29978987470b7f7c0331
-SHA1: 7ec246c2f2c676cce9b9806a5e13c031927e29b3
-SHA256: 54783685f324fae2c658a74938d2f33571c6acb45390185cd4d8882ae1d4e04b
-SHA512: aea65dbb066a992f414c2f59adfaddc76e939dffcc047b738cad23c9707e4f7b28a8a6b9681811870e0de306039e08dfd570f506a1a95997b7716a120203d009
+Depends: freerdp-x11 (>> 3.34.1+dfsg-2~bpo13+1+wildos3~)
+Filename: pool/stable/freerdp3-x11_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82996
+MD5sum: 2a60d627b8357c6a0b1accc7dace1bc8
+SHA1: 4185a12a9a1b85aee748d7589e8ad009cc7a4895
+SHA256: 9009c2d9279d16c1042396fb94822d171fac9e64689489303f132f05cd9db98d
+SHA512: 7157f95c6b61ae38199bc0f7a542342e7617078356cda1e32dc6355946323dcac1ab5bc1b210022eaca85ba194d4febceebd502eae2347681769a6f7522629f5
 Homepage: https://www.freerdp.com/
 Description: RDP client for Windows Terminal Services (X11 client tramsitional package)
  FreeRDP is a libre client/server implementation of the Remote
@@ -832,6 +832,73 @@ Description: Kvantum style engine (transitional package)
  This is a dummy transitional package to transition to qt-style-kvantum.
  It can be safely removed.
 
+Package: qt6-base-doc-dev
+Architecture: all
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: libdevel
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 9800
+Filename: pool/stable/qt6-base-doc-dev_6.8.2+dfsg-9+deb13u2+wildos1_all.deb
+Size: 413328
+MD5sum: 16bf1727499d56ecae290121203b3696
+SHA1: 08cfabff18f643d5a65ffb0535aa10ee5a9e1d09
+SHA256: da01631ff5fe1caf495fb4559e2fdddfbf0007a7bb1eb7e6f88e9eb2b83fdf7a
+SHA512: 27d2d7fcc9f7afb05f8fc2ebee3db5ed2560c9b6752d9a1481b5f3ddfe1248d5a6e4a8bbf5f33745ceea60ebef71f8e8c338d8952e4bd2cc47ac950db66cbe41
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 base tags files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the doxygen tags files for the qtbase documentation.
+
+Package: qt6-base-doc-html
+Architecture: all
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 87773
+Filename: pool/stable/qt6-base-doc-html_6.8.2+dfsg-9+deb13u2+wildos1_all.deb
+Size: 17323184
+MD5sum: 4340f39244889a24aba1279cbbdd204d
+SHA1: 799ec1ecce3f9c7d0c1fd42fe70ee1b30aeabb68
+SHA256: 3ee3ee31ea3a65d293e52870073a3ca229818fd67323edbc9f538a3a0f859b6b
+SHA512: 37c06507cbc6d63eb68b111f0c8680b21a04f96661be800251e718824446e544a9a7a09babf6edd08141df381a6949ef42b43f5dfc2c0366d37106cc9b729d78
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 base HTML documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the HTML documentation for the Qt 6 base
+ libraries.
+
+Package: qt6-base-doc
+Architecture: all
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 27477
+Filename: pool/stable/qt6-base-doc_6.8.2+dfsg-9+deb13u2+wildos1_all.deb
+Size: 22668796
+MD5sum: 136c159556f81140566e9914d3519b96
+SHA1: 2ba8eec26c6f952f47daa54b927531099a8792cf
+SHA256: ed41aa6f86d1e008385f88788a0e7866fde8c53b295890b11ac36b6949c862db
+SHA512: 001d47c96a7511d7657b4c965ea786b82ee9aab9c02a1f004c4b4756ee076f2249c2f248b80f4e75418b7c8079ff7236cfc5957e15b5ed359f4bd7957203b120
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 base documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the documentation for the Qt 6 base libraries.
+
 Package: qt6-style-kvantum
 Architecture: all
 Version: 1.1.4-3+wildos4
@@ -1134,18 +1201,18 @@ Description: Misc usability improvements
 
 Package: wildos-base
 Architecture: all
-Version: 0.1.34+r1617
+Version: 0.1.36+r1804
 Priority: optional
 Section: metapackages
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 187
-Depends: kicksecure-baremetal-cli, security-misc-desktop, network-manager, sudo, polkitd, locales, systemd-zram-generator, systemd-oomd, systemd-timesyncd, wildos-zlib-ng
-Filename: pool/stable/wildos-base_0.1.34+r1617_all.deb
-Size: 38264
-MD5sum: 3b44d2c2c4e6dc8aee0866b36a47fea1
-SHA1: 541a87cb45be9b760019e12107ac3891e6098966
-SHA256: e267b8ddf6cb088c2cfa2e392d13b7bb3ee7bf0aa83a92d8ab42bac776317381
-SHA512: a207130e8891edf94cad651d49c6a855cb87c5868e40adf112ea9d24d653a1ba8437e7b48312c553019b7c4b127f8acf24779115d5306bf36c1eafae6b1dea78
+Installed-Size: 189
+Depends: kicksecure-baremetal-cli, security-misc-desktop, network-manager, sudo, login, polkitd, locales, systemd-zram-generator, systemd-oomd, systemd-timesyncd, wildos-zlib-ng
+Filename: pool/stable/wildos-base_0.1.36+r1804_all.deb
+Size: 38996
+MD5sum: 73f7636ac611190fa1b2d7401de6543e
+SHA1: 7053665b99248c477db5fc1f5bf9570d2659076c
+SHA256: 8fa64c3e6327c8d5b3b0723e35ae0cba44da9c7cada967b80c82303569b693da
+SHA512: 7250b95c6ef65bca434e4f8f07cff3486389afca017d1d9a490cdb3e63badc4795ba8eb455bc7e7ac93e05f3ae717f1473eaa648301a25b4ea183d4b79f07974
 Description: Wild OS base system
  Identity and security layer of Wild OS. Pulls in the Kicksecure hardening
  packages (kernel and sysctl hardening, AppArmor profiles, secure time sync,
@@ -1153,20 +1220,20 @@ Description: Wild OS base system
 
 Package: wildos-branding
 Architecture: all
-Version: 0.1.237+r1733
+Version: 0.1.251+r1805
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 93466
-Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.71), wildos-shell (>= 0.1.105), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.5), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth, plymouth-label, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
+Installed-Size: 93564
+Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.74), wildos-shell (>= 0.1.115), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.5), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth, plymouth-label, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
 Conflicts: plasma-welcome
-Filename: pool/stable/wildos-branding_0.1.237+r1733_all.deb
-Size: 42988944
-MD5sum: 157b93e51e6c56f54fc6841b5a7912bd
-SHA1: 9b4b7045410cf6a6952b2c467e641b0a819115cc
-SHA256: ed8349bcb046747bda8ad4100f2485f4ea67dc204e22f76336c0d7423a4843c9
-SHA512: ee31a5820994d367ce6f570b68551fece40d389b650cb637f005c5cfbc8dd5c470e32b1214641c3b6cbd527fd1e5ba3610ce0100d44ea6b718b8dc1683ebedde
+Filename: pool/stable/wildos-branding_0.1.251+r1805_all.deb
+Size: 42996596
+MD5sum: 9eac34bdbaafe2d846894bee6d7e8795
+SHA1: 1999ff8b9560c6c4430d46feb3784079693821ef
+SHA256: 0d13ad74ef7a02c2fd78a6c8ba35f6a83fb313a0fee8f2df48c0fc4352cb7f8b
+SHA512: aff75ed23ed3585608dd65c00f65eb853b73837f522297e412584ab873dbe45ce1304ede5999c64d8581e6f424dbd43b9b6d9915763d5891372489efc1e182b6
 Description: Wild OS look and feel
  The Wild OS desktop as drawn in the Wild OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -1178,20 +1245,20 @@ Description: Wild OS look and feel
 
 Package: wildos-desktop
 Architecture: all
-Version: 0.1.72+r1714
+Version: 0.1.74+r1799
 Priority: optional
 Section: metapackages
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 264
-Depends: init-system-helpers (>= 1.52), wildos-base, wildos-branding, wildos-shell, wildos-ui, wildos-desktop-view, wildos-system-dialogs (>= 0.1.42), libpam-u2f, wildos-settings (>= 0.1.54), wildos-protect, wildos-edgewidgets, wildos-link (>= 0.1.1), wildos-files (>= 0.1.13), wildos-store, wildos-welcome, wildos-appbridge, wildos-winmode, wildos-launch, wildos-lighting, wildos-setup (>= 0.1.11), wildos-portal, wildos-taskmanager, wildos-recovery, wildos-startup, wildos-report, wildos-overlays (>= 0.1.3), wildos-speech, wildos-installs, kde-plasma-desktop, plasma-workspace, kwin-wayland, sddm, sddm-theme-breeze, kde-config-sddm, xdg-desktop-portal-kde, plasma-nm, plasma-pa, bluedevil, powerdevil, kscreen, systemsettings, kinfocenter, kde-config-gtk-style, breeze-gtk-theme, pipewire-audio, pipewire-pulse, libcanberra-pulse, wireplumber, fonts-noto-core, fonts-noto-color-emoji, usbguard-notifier, libfuse2t64, python3, python3-dbus, python3-gi, geoclue-2.0, xdg-user-dirs, fastfetch, libqca-qt6-plugins, fprintd, libpam-fprintd
+Installed-Size: 266
+Depends: init-system-helpers (>= 1.52), wildos-base, wildos-branding, wildos-shell, wildos-ui, wildos-desktop-view, wildos-system-dialogs (>= 0.1.42), libpam-u2f, wildos-settings (>= 0.1.54), wildos-protect, wildos-edgewidgets, wildos-link (>= 0.1.1), wildos-files (>= 0.1.13), wildos-store, wildos-welcome, wildos-appbridge, wildos-winmode, wildos-launch, wildos-lighting, wildos-setup (>= 0.1.11), wildos-portal, wildos-taskmanager, wildos-recovery, wildos-startup, wildos-report, wildos-overlays (>= 0.1.3), wildos-speech, wildos-installs, kde-plasma-desktop, plasma-workspace, kwin-wayland, sddm, sddm-theme-breeze, kde-config-sddm, xdg-desktop-portal-kde, plasma-nm, plasma-pa, bluedevil, powerdevil, kscreen, systemsettings, kinfocenter, kde-config-gtk-style, breeze-gtk-theme, pipewire-audio, pipewire-pulse, libcanberra-pulse, wireplumber, fonts-noto-core, fonts-noto-color-emoji, usbguard-notifier, libfuse2t64, python3, python3-dbus, python3-gi, geoclue-2.0, xdg-user-dirs, fastfetch, libqca-qt6-plugins, fprintd, libpam-fprintd, wildos-validity-data
 Recommends: maliit-keyboard, orca, speech-dispatcher-espeak-ng, wildos-mail, wildos-write, wildos-tables, wildos-slides, wildos-remote, wildos-pdf, wildos-capture, wildos-notes, wildos-music, wildos-videos, wildos-archive, wildos-voice, wildos-backup, wildos-terminal, dolphin, kwrite, okular, gwenview, kde-spectacle, kcalc, kpat, plasma-systemmonitor, partitionmanager, ffmpegthumbs, kwalletmanager, kde-config-flatpak, flatpak, brave-browser, keepassxc, print-manager, cups, system-config-printer-udev
 Conflicts: desktop-base, konqueror, kup-backup, lxqt-notificationd, sddm-theme-debian-breeze, xwaylandvideobridge
-Filename: pool/stable/wildos-desktop_0.1.72+r1714_all.deb
-Size: 54892
-MD5sum: 37e1a6dd0d429d19d87f31d99f287e51
-SHA1: 01b1ed77d3522917ff546e60e90f20b2657784ef
-SHA256: 0694a5ffe537d063e66dedbfd6b5ff5ea5bdfd0d2ab836d708428524ce9ae978
-SHA512: 059aa5702c4634e823f07ac445bb86a11bf298eb0c04d542a1a6c05aa657cb07e332cd2f2166eaf560e786d8351966bb19d0a78f60732c97936f97f26b4e9068
+Filename: pool/stable/wildos-desktop_0.1.74+r1799_all.deb
+Size: 55624
+MD5sum: e44023f48e62ac625b039651f6d87a4c
+SHA1: d20d43272014aee07ff2602917f4a8b42e81b1c8
+SHA256: ba6330c8402d6e291e3a60d8af860579948099f7ec177af40c87b31fd1b2d6b5
+SHA512: d0bb7186c265ebf46fba172dee7241023712524ac6d9e1dae45a790680643b8e68cbf157258ab4a967409269a9b7874190d8675e441963de589888f3e58f4531
 Description: Wild OS desktop
  KDE Plasma 6 on Wayland with the Wild OS default application set: file
  manager, terminal, document and image viewers, the Wild OS Store with Flathub,
@@ -1242,20 +1309,20 @@ Description: Fluent icon theme, yellow, for Wild OS
 
 Package: wildos-fonts
 Architecture: all
-Version: 0.1.237+r1733
+Version: 0.1.251+r1805
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Source: wildos-branding
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 299
+Installed-Size: 301
 Depends: fontconfig
-Filename: pool/stable/wildos-fonts_0.1.237+r1733_all.deb
-Size: 119244
-MD5sum: 8104b65dfde7efbc0d9b81336c629f30
-SHA1: 1b0988a5d42f5123a50b3c786d2f3edc410db37d
-SHA256: cf4bb4fe03946bff8c484b13f917daed53d05b73d81c952453a84c8f4ba1491e
-SHA512: dd40ef332205f1634abc99a7841cd9e1f165c30a40341d1896b3f84b7f205561c62e78df3e5d88b558eed7b78641328160753cf08d2f566ca0f5cb5cd48ac022
+Filename: pool/stable/wildos-fonts_0.1.251+r1805_all.deb
+Size: 121112
+MD5sum: 7d5be260124fb9675c7cbe688cc1729f
+SHA1: 3573794947ed3d630c2baccdcd534b985163cc1b
+SHA256: eeb67cd4a1645ab1a06eaeaa59451de276966c205baf4ad264965d8880e715ef
+SHA512: 083be5a65beb61045f8daee73249d35a87f5ae0fb73380d2f4e71d4addea1b171b96f65d2210f39fc5776f153cdc97d05702372f7b828a82aee985087b7b3beb
 Description: Albert Sans, the Wild OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Wild OS app, the
@@ -1336,20 +1403,20 @@ Description: Wild OS Proton: Windows games in Steam, set up the way they run on 
 
 Package: wildos-run
 Architecture: all
-Version: 0.3.59+r1724
+Version: 0.3.68+r1796
 Priority: optional
 Section: misc
 Source: wildos-winmode
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 61
+Installed-Size: 62
 Depends: python3, python3-gi, gir1.2-glib-2.0
 Recommends: osslsigncode, ca-certificates
-Filename: pool/stable/wildos-run_0.3.59+r1724_all.deb
-Size: 22168
-MD5sum: e602dd9ed7018b59212a08347c76bf9c
-SHA1: 121fd59b1ac37891bc995dafc261e094f47c8f79
-SHA256: 8dcff3da2a33dce87cbf41a12ae9a84533b03a9119b3c4b2fea159a3048bc5ad
-SHA512: 01e271236f216f119b5c9b51ef12d8851719e96e528d54a48498e0fbd03c22fb2bcd1bf55da839eed0e8088277bf4ce17e06f67dcffc87985cbf7677854dd6c0
+Filename: pool/stable/wildos-run_0.3.68+r1796_all.deb
+Size: 23384
+MD5sum: ad4169410b2864b2cc49e51f0b2f127a
+SHA1: 528c5a77101a697a60a745f411ef58106687679f
+SHA256: 59ed6fa8077d215c7a5a20cda2169b3a574f701764f01cc924909d7ca1631117
+SHA512: 0c5db7a99f93e2eb9179a8592efb0c1521d7867467e518db3d66d455f4b00608d15f96b47d4e721935f332286f8fd046aaa50816c44a942c49f1aa319da7ecd3
 Description: Wild OS handler for Windows programs
  Decides where a Windows program or installer runs: as its Wild OS
  version, in Windows mode, or not at all with the reason why, using Wild
@@ -1396,21 +1463,45 @@ Description: Wild OS Tables
  Spreadsheets for Wild OS: LibreOffice Calc with the Wild OS start screen,
  ribbon and defaults. Excel files open with it and save back as .xlsx.
 
+Package: wildos-validity-data
+Architecture: all
+Version: 0.1.0+r1799
+Priority: optional
+Section: misc
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 56
+Enhances: libfprint-2-2
+Filename: pool/stable/wildos-validity-data_0.1.0+r1799_all.deb
+Size: 21884
+MD5sum: 82d8ccd377f0b6aae2c457fe7efbf8ce
+SHA1: 429def418020f35979ce928a26a462772aacd42e
+SHA256: 41901400b97ec6c2e2b82a60f1220ac5bf3a5548a36a18110686d8f443d65dde
+SHA512: 730db899fd72bbe80165f52cf7830fa59bfe8471affd6858ea875ac4706b2df922c3fa77bfb845f3313d997f4b888fff026756d154e74b078a0c1befbe9282d2
+Description: Data for the Synaptics/Validity fingerprint readers in ThinkPads
+ The validity driver in Wild OS's libfprint drives the Synaptics 06cb:009a
+ reader found in ThinkPads such as the T480, T480s, T580, X280 and X1 Carbon
+ 6th generation, and the 138a:00ab reader in some HP laptops. These readers
+ talk to the PC over an encrypted, paired link, and the driver needs the
+ sensor's command payloads and the public keys it pairs with, which are here.
+ .
+ They are inert on a PC without one of those readers. Nothing is downloaded
+ and no firmware is written to the reader.
+
 Package: wildos-winmode-runtime
 Architecture: all
-Version: 0.3.59+r1724
+Version: 0.3.68+r1796
 Priority: optional
 Section: misc
 Source: wildos-winmode
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 19
-Depends: libvirt-daemon-system, libvirt-clients, qemu-system-x86, qemu-utils, ovmf, swtpm, swtpm-tools, wildos-rdp (>= 0.1.44), python3-virt-firmware, xorriso
-Filename: pool/stable/wildos-winmode-runtime_0.3.59+r1724_all.deb
-Size: 13900
-MD5sum: 86514a754c86ce58b23722b598d26eaf
-SHA1: 2316dd7718e43d667fe00661fbf58b75983b8a92
-SHA256: fabfd46edcea8b4cfebedbbee8ffe63aa3f30534049a8407a91e8710fca7cb66
-SHA512: 5319b2bc57016a9a2562e0ec24aba6c5746e83f110e12d115daf57a4e57e7a180cbc3faf6232a31927f0ab0dc169d1a6ea7631f57f436d54f0248a002eea70ac
+Installed-Size: 20
+Depends: libvirt-daemon-system, libvirt-clients, qemu-system-x86, qemu-utils, ovmf, swtpm, swtpm-tools, wildos-rdp (>= 0.1.46), python3-virt-firmware, xorriso
+Filename: pool/stable/wildos-winmode-runtime_0.3.68+r1796_all.deb
+Size: 15116
+MD5sum: ce13fb493ccd95ecb43cb9821f5f8fd8
+SHA1: e3dc7e3bd8d6505ba80b0ce98807b53245c7f371
+SHA256: 1bb902156826445eba5c77e31d4352ea16d4584cc8f0d0adbe3818221cbe2057
+SHA512: e0d6db39ccbc858d3723355aabc11860a521b6ed1049625b190609461836f40bff8b6f0bc0a3934bde170b08a537b3f81d1169aab699ddb127a3b74a84014b04
 Description: Wild OS Windows mode, the virtual PC it runs on
  QEMU, libvirt and wildos-rdp, which Windows mode needs only once it is set
  up. Setting up Windows mode installs this package, so the Wild OS image
@@ -1462,19 +1553,19 @@ Description: Driver for the Xbox Wireless Adapter (xone)
 
 Package: winpr3-utils
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 108
 Depends: winpr-utils
-Filename: pool/stable/winpr3-utils_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 82976
-MD5sum: ee4316f9421b631631b0a45db9584f31
-SHA1: 9318f8e674c819e3570ff2699490dbcf4fa56b06
-SHA256: fa4e0f673f539cf8c27b33ac4ceb53bf5b9db9043266fe2a5a30349ce1c8f870
-SHA512: 0fcd3fe8a5d6a16a2b5391ba1ea6955b2db45c490a4fafe88f835eb5816fe3d997772ecefc58ea0d0d68c10a20ce353cc1cdb80d9965bc614c9c34c7d497b764
+Filename: pool/stable/winpr3-utils_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82964
+MD5sum: 55e65181ead35212740d8af1dc2de2c5
+SHA1: c83d5a008290d7837f4e630f6f0e4da0c9ca5502
+SHA256: eea3c0d3412b5d5e76a2a0ebb0e487e9f94067ff338f28462fe047574e4c035d
+SHA512: 6b51dd19e2ca4513c5f043f24227d2fb981a7583621f01faa40dfe6511db86bb47e4ac3d234f1d4ae96e469573f81e2a76fe26488a21085e5153ed515db73676
 Homepage: https://www.freerdp.com/
 Description: Windows Portable Runtime library command line utilities (transitional package)
  This package provides compatibility links for transition from winpr3-utils

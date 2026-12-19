@@ -323,19 +323,19 @@ Description: OpenBangla Keyboard for Fcitx 5 (Bangla, Avro Phonetic)
 
 Package: freerdp-proxy-modules
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: x11
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 216
-Depends: libc6 (>= 2.32), libfreerdp-server-proxy3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp3-3 (>= 3.0.0), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libwinpr3-3 (>= 3.17.0)
-Filename: pool/stable/freerdp-proxy-modules_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 62604
-MD5sum: 17e852590d96452855ce6cf0aa7c3940
-SHA1: 2c2a1df7cbe2f223ade440b813a3b6c6b6f58acc
-SHA256: af03f17453f97b0e8a8f0c1de20e1137e8c39c6a16d5293b716be515f300586b
-SHA512: e619bc8955893e3166f6b05dfe548ec8df5d42fe6f6b4bb9e6b9e10af9a89481884d064072d86b0251b51df16d9510f40d9b05ab9cdb7450557320d139405f16
+Depends: libc6 (>= 2.32), libfreerdp-server-proxy3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp3-3 (>= 3.0.0), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libwinpr3-3 (>= 3.17.0)
+Filename: pool/stable/freerdp-proxy-modules_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 62548
+MD5sum: 498ca40f033ac4ba8d12efeff645833c
+SHA1: 8ab11b67913f5e9341f0028abf1e8085125761b8
+SHA256: be25bd7fbf9d15ecb936ad148f8bd022d79f22b2a412d0d976a7645b8fea92d0
+SHA512: 290365d843b3d9ee89c131f92487829ea65f60159764c1713d1d89c83f264b1ce327b53ab8c310773ec0ea34ba11bc950389cde314a750c6fe6e9d1e6a480b2c
 Homepage: https://www.freerdp.com/
 Description: FreeRDP Remote Desktop Protocol proxy module libraries
  FreeRDP is a libre client/server implementation of the Remote
@@ -345,20 +345,20 @@ Description: FreeRDP Remote Desktop Protocol proxy module libraries
 
 Package: freerdp-proxy
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: x11
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 30
-Depends: libc6 (>= 2.34), libfreerdp-server-proxy3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1)
+Depends: libc6 (>= 2.34), libfreerdp-server-proxy3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3)
 Suggests: freerdp-proxy-modules
-Filename: pool/stable/freerdp-proxy_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 6040
-MD5sum: 2f6dd64941599d77ccadbf52b3799e16
-SHA1: cabce3b98b6e3a0e71772165b3f07aa489e15f6f
-SHA256: de35438dd418e30b56ee5427ccaae78826d31f2b9556c194f12a95c1fd5c2c9e
-SHA512: 3ed62a22736b03cc30e12f442d56b4aa1ec75f10e107ada802620646b9ff8d8d05081553898d380367cf5deae3ca06dea1549a951ddcfde81b7114b4d5165ab1
+Filename: pool/stable/freerdp-proxy_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 6048
+MD5sum: 705a377b6042954b71aa6bf314641b08
+SHA1: 1cb166d598efc5e15d5f3b6cae9c249cd0690002
+SHA256: 6f91d11b4dc04635c901312ef0ae00f140dd20a08ba7cae858fe99e5b2da0556
+SHA512: 51c900c2bb75f6a008332b0ade9199f5bb1c56fde725bd5f54bdb59217eef7f898d547b56889eacc08aec021ee1e3f7f275623c734f301342bcc863e034506d7
 Homepage: https://www.freerdp.com/
 Description: FreeRDP proxy server
  FreeRDP is a libre client/server implementation of the Remote
@@ -369,19 +369,19 @@ Description: FreeRDP proxy server
 
 Package: freerdp-sdl
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: x11
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 1630
-Depends: libc6 (>= 2.34), libfreerdp-client3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp3-3 (>= 3.34.0), libgcc-s1 (>= 3.3.1), libsdl3-0 (>= 3.2.0), libsdl3-image0 (>= 3.2.0), libsdl3-ttf0 (>= 3.2.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libwinpr3-3 (>= 3.17.0), libx11-6
-Filename: pool/stable/freerdp-sdl_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 511340
-MD5sum: aac7fcb6fbba0e7e4689e8db0a9cea5a
-SHA1: 572c561793161592c31dfbfafdbcc2feae6faf77
-SHA256: 566cc7f697d604ae4b2c5d9c126dda9c143339cb31c1c3f481db38bf238def4c
-SHA512: 068077511ecd0164b43fa185c9e0e953fc1189a050b8aa62d4a5cde4c7cc80bf8aabda5befa55701fe80a967961988d240165a1743f29bf97b2fd144cbc0a5ae
+Depends: libc6 (>= 2.34), libfreerdp-client3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp3-3 (>= 3.34.0), libgcc-s1 (>= 3.3.1), libsdl3-0 (>= 3.2.0), libsdl3-image0 (>= 3.2.0), libsdl3-ttf0 (>= 3.2.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libwinpr3-3 (>= 3.17.0), libx11-6
+Filename: pool/stable/freerdp-sdl_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 511196
+MD5sum: 320ddc9222be40c89e0eb7a7874a6357
+SHA1: ad0036711054ddb9bdf6ca9a2a097c273cedf64a
+SHA256: a6f2850b54d52f2e74942fc2912d826e56e9f07dd070defd83a10a0c1cf206a2
+SHA512: 6e7763b775959c1fc995405e6e98f06179434a249cec557e4704f56f0fcb1eaff9dc6937a9e9928ccf8f614ff9b9dea92ebdafac52d3319e1d8620cc2e9a3e9c
 Homepage: https://www.freerdp.com/
 Description: RDP client for Windows Terminal Services (SDL client)
  FreeRDP is a libre client/server implementation of the Remote
@@ -391,20 +391,20 @@ Description: RDP client for Windows Terminal Services (SDL client)
 
 Package: freerdp-shadow-x11
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: x11
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 36
 Provides: freerdp
-Depends: libc6 (>= 2.34), libfreerdp-shadow-subsystem3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp-shadow3-3 (>= 3.0.0), libfreerdp3-3 (>= 3.0.0), libwinpr3-3 (>= 3.17.0)
-Filename: pool/stable/freerdp-shadow-x11_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 7412
-MD5sum: 9c6860f935ca890efd3702df6a68fe97
-SHA1: b0477b6135a342dd7882186277cd25d73a78da5b
-SHA256: fd6937f0cfd38655e391b5ec4efa85b7ec5469f7c6c89f0a941fb219c8634029
-SHA512: 76088d5fcb7f1a08d5cb6fc9dd1c04a1e21d583e1404144d326a938f273db221b7ca3a85faba22446fdab471f0241256f951fd29b6c423e1eb1cc3c06712d3b2
+Depends: libc6 (>= 2.34), libfreerdp-shadow-subsystem3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp-shadow3-3 (>= 3.0.0), libfreerdp3-3 (>= 3.0.0), libwinpr3-3 (>= 3.17.0)
+Filename: pool/stable/freerdp-shadow-x11_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 7436
+MD5sum: effe44a0d58f3938e2963b9b8d779510
+SHA1: 8000d1e130c36d5846d6c03761687071cd27fc5e
+SHA256: 2a626dd5c3ddb022b77d68a32e3e6fcb81fc04bba0396fe987f468bb45a5f635
+SHA512: 83507ec84382d5f80a5ae299b73bf8b75f35a1b4dff53b52f709821678015ed0299600841d08ebd6c246b9289bf63364695cab5909376233e0b2461bb590e3a4
 Homepage: https://www.freerdp.com/
 Description: FreeRDP x11 shadowing server
  FreeRDP is a libre client/server implementation of the Remote
@@ -415,19 +415,19 @@ Description: FreeRDP x11 shadowing server
 
 Package: freerdp-wayland
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: x11
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 109
-Depends: libc6 (>= 2.34), libfreerdp-client3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp3-3 (>= 3.16.0), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.0.2), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libxkbcommon0 (>= 0.5.0)
-Filename: pool/stable/freerdp-wayland_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 32388
-MD5sum: 238403e0ba8dfa856ac6ee9ac7796521
-SHA1: aa19be69db9e2c857be90f5dcc87ed3496a0a4b2
-SHA256: 031180275e5a5380a941972ad4c18eba8d14665b1e85ffeeea466f8b48970c8a
-SHA512: 34dd06afa59ae973d6653fc4cb4dc1dc4e4aa842a1485495d146b8669345dc54a469c2b775744d156f27fd396f647a480b25c62b0e2c13b69d85b3761bcd30a0
+Depends: libc6 (>= 2.34), libfreerdp-client3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp3-3 (>= 3.16.0), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.0.2), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libxkbcommon0 (>= 0.5.0)
+Filename: pool/stable/freerdp-wayland_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 32512
+MD5sum: c55669e261b4b65d0bb04c1b6170e0c3
+SHA1: 396e1831b1392be61f5db81fd976a633e4fa0d2d
+SHA256: 14c8d1ffc7848007407e24e1abadb2c684b8c7c1cc465f92acaf3a56d1fc132b
+SHA512: 8ded7e60b0abe1a24e7339da906f7e8f042afe82d89f71eca1dd1320008ad39624c17a376ff3ab210ef73797350fc16ea62053834163205f6a1c2ce7f41c0dd6
 Homepage: https://www.freerdp.com/
 Description: RDP client for Windows Terminal Services (wayland client)
  FreeRDP is a libre client/server implementation of the Remote
@@ -437,20 +437,20 @@ Description: RDP client for Windows Terminal Services (wayland client)
 
 Package: freerdp-x11
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: x11
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 798
 Provides: freerdp
-Depends: libc6 (>= 2.34), libfreerdp-client3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp3-3 (>= 3.29.0), libwinpr3-3 (>= 3.17.0), libx11-6 (>= 2:1.2.99.901), libxcursor1 (>> 1.1.2), libxext6, libxfixes3, libxi6 (>= 2:1.2.99.4), libxinerama1 (>= 2:1.1.4), libxrandr2 (>= 2:1.5.0), libxrender1 (>= 1:0.9.12)
-Filename: pool/stable/freerdp-x11_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 108468
-MD5sum: 33b39aad5fee8db62cb6e7a02b103756
-SHA1: d47b655b9004f2b4d889a79aaecb5fd672c50ad0
-SHA256: 81e2eca0c9ff90d5d4bfedb451a009219037dd7f79fad573611e26d356c1b6da
-SHA512: b66c11682836694658ba3706f213f17c74c5422dfc79c07249c76733efecdd8aee941ad6bc51db8518c41cda010139d2b0143121aaad4144a9213f459f4d0511
+Depends: libc6 (>= 2.34), libfreerdp-client3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp3-3 (>= 3.29.0), libwinpr3-3 (>= 3.17.0), libx11-6 (>= 2:1.2.99.901), libxcursor1 (>> 1.1.2), libxext6, libxfixes3, libxi6 (>= 2:1.2.99.4), libxinerama1 (>= 2:1.1.4), libxrandr2 (>= 2:1.5.0), libxrender1 (>= 1:0.9.12)
+Filename: pool/stable/freerdp-x11_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 108532
+MD5sum: 63c51663faff28cdcb7354f9f997332c
+SHA1: bba28e023b488640bda965c00d3e9f4905d701b8
+SHA256: f0e97419aaba445d9ad7421d20eafe568a29240f983871789b5967f5b67125a8
+SHA512: 269cee7d9ca248c2668f2ad077df508701afb780c97dfa7b82f37562219ae8a2be0096c59fd7ed47065d46934b9287b96cc717dffc2e4dae46d803847c0897c3
 Homepage: https://www.freerdp.com/
 Description: RDP client for Windows Terminal Services (X11 client)
  FreeRDP is a libre client/server implementation of the Remote
@@ -460,19 +460,19 @@ Description: RDP client for Windows Terminal Services (X11 client)
 
 Package: freerdp3-dev
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: devel
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 1389
-Depends: libfreerdp-server-proxy3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp-client3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp-server3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp-shadow-subsystem3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp-shadow3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libwinpr3-dev (= 3.34.1+dfsg-2~bpo13+1+wildos1), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfuse3-dev, winpr-utils (= 3.34.1+dfsg-2~bpo13+1+wildos1)
-Filename: pool/stable/freerdp3-dev_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 174976
-MD5sum: 2db930a198fc11906b13bb989bf70ff8
-SHA1: b2d7ec7ab7da959677e3a17f1cb1afdf97b8eb0a
-SHA256: 5d1fa500e6163ef3a46a6d9269e135aebf1417e88b3048c946ebcb431e657b50
-SHA512: b370ff27d5017000d41fda65eb6697cbc23abf5978a1eab517f511e099ee6f2cf2151812b579ef3a14a5dc1b875ee805d2991525bb29332b20e71c70f24860db
+Depends: libfreerdp-server-proxy3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp-client3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp-server3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp-shadow-subsystem3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp-shadow3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libwinpr3-dev (= 3.34.1+dfsg-2~bpo13+1+wildos3), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfuse3-dev, winpr-utils (= 3.34.1+dfsg-2~bpo13+1+wildos3)
+Filename: pool/stable/freerdp3-dev_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 174960
+MD5sum: e0e48205c371e5624739241b8e7f26e7
+SHA1: 445ef56441a5e59e070f3b7a7884dd7d34de359f
+SHA256: 437cdf08fe060f2ccf24545b2c789624413ed4fff2fd04b18cb8535480a17808
+SHA512: 70042f1c094cf1e6a29ec59d6961b439924fe16467e42dd947c665d2d99a57ae2977e18947affbcd3bcf26f3ef8255b33fb2ae41e38636a526d3bc908d5ecc4e
 Homepage: https://www.freerdp.com/
 Description: Free Remote Desktop Protocol library (development files)
  FreeRDP is a libre client/server implementation of the Remote
@@ -482,19 +482,19 @@ Description: Free Remote Desktop Protocol library (development files)
 
 Package: freerdp3-proxy-modules
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 101
 Depends: freerdp-proxy-modules
-Filename: pool/stable/freerdp3-proxy-modules_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 82840
-MD5sum: 7b190b69810524ce36188131bda73a33
-SHA1: 6c45d6bfd5d5293fc844f97ab0dfcdb270eb1403
-SHA256: a224fa9c4121a2a2668a4bda0ec68dcc649777989cd397b50356fd7d9b07826d
-SHA512: 4aee37468dae359b7611d071ffde6dc7b24c02a6c2baf17b2aa14209dfecadd9d28fbe13abdb6324976cd8d1ff4a2be85f67c3bdf3cff90e30b0fbf975734530
+Filename: pool/stable/freerdp3-proxy-modules_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82824
+MD5sum: 17dfd117eca053cfa5fb3d345636c410
+SHA1: 52dcecc67b2fc6b299ed69c883de355528efc630
+SHA256: 56615dd1d5740ec6b431a22f55dbcffe3ce2fcbacec14ce2c11c356b7a2ee6d5
+SHA512: c1735c144ba161cc75d1c96ddc4350e1124b2c61bea3dc1271fcee776b7829eeaaf0b3c62964f98e4b4bd2346da7800512a934a8fbd4e150121c9e92fccd4250
 Homepage: https://www.freerdp.com/
 Description: FreeRDP Remote Desktop Protocol proxy module libraries (transitional package)
  FreeRDP is a libre client/server implementation of the Remote
@@ -505,19 +505,19 @@ Description: FreeRDP Remote Desktop Protocol proxy module libraries (transitiona
 
 Package: freerdp3-proxy
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 106
 Depends: freerdp-proxy
-Filename: pool/stable/freerdp3-proxy_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 82968
-MD5sum: e4d4ec696e60e1d3e9838cc5b759cdd4
-SHA1: 5f0a51530f1ed1e7d2cb517871905fb89c24ef57
-SHA256: 2afbf4fa209252edb467a036e5db291e9357fb63604d216fa1df70935e8e7de7
-SHA512: 6735180483826d5f3a816b7ed844cf720cc6dee53b0d2ae780e14408c0cc66f62d0867be10998b9a68f40fc45281d1d6aaec8a5f45f696ed6f34f6828d91007f
+Filename: pool/stable/freerdp3-proxy_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82964
+MD5sum: 6981a43882e7cb51f118573dbd442ca7
+SHA1: 7b7d9301237d1ec6972da3ef06d340d0acff7452
+SHA256: e5dda5b5710167c5d3767de7c163ff9f3189a5d8720eef306c01deb4d07f69b7
+SHA512: 5ab52a567fbecf2d2fa2d446e6eb340d8e7c9b7215d74b7b9ac7582ec82e16806e932f8b107d1a178b0f60c00fcfa018c682193be19e7f186ed1cac0dba49b8d
 Homepage: https://www.freerdp.com/
 Description: FreeRDP proxy server (transitional package)
  FreeRDP is a libre client/server implementation of the Remote
@@ -528,19 +528,19 @@ Description: FreeRDP proxy server (transitional package)
 
 Package: freerdp3-sdl
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 106
-Depends: freerdp-sdl (>> 3.34.1+dfsg-2~bpo13+1+wildos1~)
-Filename: pool/stable/freerdp3-sdl_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 83000
-MD5sum: 4a6f582c6aa798b42bff2feaa1bac309
-SHA1: 2ada36b601203c257ae86276fc88c52db622df13
-SHA256: 4c4357e790e0392c726f75eb35b3e71e7db466670b5c09e87858d3638dc51814
-SHA512: 78a8b06a96e525d0a1a5c5007b8e89a55bcfafc4429f2b6e0e83eaf5437cfd278f431e3bf8c46f54151c24ecd84c63a55fe1450e65c7a8060c8f3d2cca3b8d5e
+Depends: freerdp-sdl (>> 3.34.1+dfsg-2~bpo13+1+wildos3~)
+Filename: pool/stable/freerdp3-sdl_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82992
+MD5sum: 46b56e2313aa3ec8ed7488d4ffc2078c
+SHA1: 132d8ddd9192f7b6d29e0bffd4d206637ce98b9f
+SHA256: fb51b8e319da6e995f37ed452d9413abc36a3b5853c581418ea773aaf6763672
+SHA512: 736f2669f046d06b267d544d88b5b21b39ef4c15f3c5892e07628e75143e6c3600b6ba3beb1236342383f666b69581395ffb505e1521910544962ccf5a4bfaa2
 Homepage: https://www.freerdp.com/
 Description: RDP client for Windows Terminal Services (SDL client transitional package)
  FreeRDP is a libre client/server implementation of the Remote
@@ -551,19 +551,19 @@ Description: RDP client for Windows Terminal Services (SDL client transitional p
 
 Package: freerdp3-shadow-x11
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 106
-Depends: freerdp-shadow-x11 (>> 3.34.1+dfsg-2~bpo13+1+wildos1~)
-Filename: pool/stable/freerdp3-shadow-x11_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 83012
-MD5sum: 7fd8377eba4216d300ff0bc3c7d509bb
-SHA1: cc7989d0a2c7414b93f5984fafd5d4765d3976c3
-SHA256: 5d561ac99827097b7b4bd8841aec36ea7f8db5c5f2ec325aa342c69e274261ee
-SHA512: 1ec9b6aa55b251f8456cdd54060d735b0c05e09e4b1849c6890f4ba9a5c84e747bc541da70bb541fe06e1ab681ccd88df7a8e779a32a6ec6f88bc7c6b50af782
+Depends: freerdp-shadow-x11 (>> 3.34.1+dfsg-2~bpo13+1+wildos3~)
+Filename: pool/stable/freerdp3-shadow-x11_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 83008
+MD5sum: 7c215f5ce1ccef298eac39158b3c3059
+SHA1: ea8a7bbbd6b52124455f21d614042ad666c19b1d
+SHA256: d2df14c216c9f720f6af09d80156ec886535073b14adfeb7b62c5e0229fd1922
+SHA512: 73fe86d347914a853c624ff7ee8ffa8601bded3a31ffbbb3666cce6a59d137ee7af165247cc14a3a9d6e867545057ebbdb0a3c4606e2eb2ef2bbd7766413757d
 Homepage: https://www.freerdp.com/
 Description: FreeRDP x11 shadowing server (transitional package)
  FreeRDP is a libre client/server implementation of the Remote
@@ -575,19 +575,19 @@ Description: FreeRDP x11 shadowing server (transitional package)
 
 Package: freerdp3-wayland
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 106
-Depends: freerdp-wayland (>> 3.34.1+dfsg-2~bpo13+1+wildos1~)
-Filename: pool/stable/freerdp3-wayland_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 83020
-MD5sum: de60f10aeb3c7ea378ada81c2c705c06
-SHA1: caccb5e4e68b8230c1f961b4beef77620b1b6721
-SHA256: 22d3ce4f918e63ebd36d308ae003aa318b59b1c36fe717f034b23852d1d219f1
-SHA512: 1998f9926f09fe090ea0b4cc8a37567b4c208f1a7c276396033855db328bd13fd9b7240ea17b4b69257a14f4800c0c75e37e8a978eb91c05adf16a2611f3f570
+Depends: freerdp-wayland (>> 3.34.1+dfsg-2~bpo13+1+wildos3~)
+Filename: pool/stable/freerdp3-wayland_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 83016
+MD5sum: f05fb23cffad470322c3612334e91ec7
+SHA1: f5bb527afb47dcf054254dba3f556b90926e2ec3
+SHA256: 91a2d40e3d46bcafd7b6f03c6bfce83d4ae8f0282fd5ec2b146ed073f646c1df
+SHA512: ad5a19bf0c5853de8082b8bae6aef55ac29c8935dcd32b49af3d8b207619f2fc2fd31aa1311bc1c4c565e9f4bbc73bd98cd0aa3bd1094329788e09a46a592135
 Homepage: https://www.freerdp.com/
 Description: RDP client for Windows Terminal Services (wayland client transitional package)
  FreeRDP is a libre client/server implementation of the Remote
@@ -598,19 +598,19 @@ Description: RDP client for Windows Terminal Services (wayland client transition
 
 Package: freerdp3-x11
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 106
-Depends: freerdp-x11 (>> 3.34.1+dfsg-2~bpo13+1+wildos1~)
-Filename: pool/stable/freerdp3-x11_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 83004
-MD5sum: 3b7a962fb4de29978987470b7f7c0331
-SHA1: 7ec246c2f2c676cce9b9806a5e13c031927e29b3
-SHA256: 54783685f324fae2c658a74938d2f33571c6acb45390185cd4d8882ae1d4e04b
-SHA512: aea65dbb066a992f414c2f59adfaddc76e939dffcc047b738cad23c9707e4f7b28a8a6b9681811870e0de306039e08dfd570f506a1a95997b7716a120203d009
+Depends: freerdp-x11 (>> 3.34.1+dfsg-2~bpo13+1+wildos3~)
+Filename: pool/stable/freerdp3-x11_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82996
+MD5sum: 2a60d627b8357c6a0b1accc7dace1bc8
+SHA1: 4185a12a9a1b85aee748d7589e8ad009cc7a4895
+SHA256: 9009c2d9279d16c1042396fb94822d171fac9e64689489303f132f05cd9db98d
+SHA512: 7157f95c6b61ae38199bc0f7a542342e7617078356cda1e32dc6355946323dcac1ab5bc1b210022eaca85ba194d4febceebd502eae2347681769a6f7522629f5
 Homepage: https://www.freerdp.com/
 Description: RDP client for Windows Terminal Services (X11 client tramsitional package)
  FreeRDP is a libre client/server implementation of the Remote
@@ -875,20 +875,20 @@ Description: GObject introspection for the EDataServerUI4 library
 
 Package: gir1.2-fprint-2.0
 Architecture: amd64
-Version: 1:1.94.9-1+wildos6
+Version: 1:1.94.9-1+wildos8
 Multi-Arch: same
 Priority: optional
 Section: introspection
 Source: libfprint
 Maintainer: FingerForce Team <fingerforce-devel@lists.alioth.debian.org>
-Installed-Size: 32
+Installed-Size: 33
 Depends: gir1.2-gio-2.0, gir1.2-gobject-2.0, gir1.2-gusb-1.0, libfprint-2-2 (>= 1:1.94.1)
-Filename: pool/stable/gir1.2-fprint-2.0_1.94.9-1+wildos6_amd64.deb
-Size: 11976
-MD5sum: 75902d5dcc5d78cdabf7577bf8d8dbe1
-SHA1: 6d96f6e35574bd7b9cd064f2c34539e6b1e9eb3d
-SHA256: 7064069a45499e2d8bcfe0da5672eb60bc30f2c1cb0e5090de27d05524906e5d
-SHA512: 6d3cc457422d0ee44ce6f9a34cf9df0e3889cc8aa3035ac345992fd279279b1b8dda2ac6c2f17d00f486c6920b3adcb59a174f7befa1d027a4e44112b885d121
+Filename: pool/stable/gir1.2-fprint-2.0_1.94.9-1+wildos8_amd64.deb
+Size: 12148
+MD5sum: 47ad8d6a975b009c0ca46d89013085c9
+SHA1: 8768898e513c79e9f9456ead9c311d8e67fd914f
+SHA256: 62b922af23847b7d3168beb2b6f2db6a6d608bb1ffb029712c706c36be2719de
+SHA512: ae7e38ecad4a87383342c3f3723d5f083a31a60815087041ef723c2c951db3d4dfa7ffc1f004a7229b34b06b690ff03ef048dce656745acae3c2b7d63d3c66e6
 Homepage: https://www.freedesktop.org/wiki/Software/fprint/libfprint
 Description: async fingerprint library of fprint project, gir bindings
  The fprint project aims to support for consumer fingerprint reader devices.
@@ -1610,19 +1610,19 @@ Description: GTK4 Utility library for evolution data server (development files)
 
 Package: libfprint-2-2
 Architecture: amd64
-Version: 1:1.94.9-1+wildos6
+Version: 1:1.94.9-1+wildos8
 Priority: optional
 Section: libs
 Source: libfprint
 Maintainer: FingerForce Team <fingerforce-devel@lists.alioth.debian.org>
-Installed-Size: 1249
+Installed-Size: 1443
 Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.68.0), libgudev-1.0-0 (>= 146), libgusb2 (>= 0.3.3), libpixman-1-0 (>= 0.30.0), libssl3t64 (>= 3.0.0)
-Filename: pool/stable/libfprint-2-2_1.94.9-1+wildos6_amd64.deb
-Size: 461756
-MD5sum: 0b3b9e9e0008fbb8adc74ad3c7df6f48
-SHA1: 2057f77bee0a45ad6b28bd86e89b164d1ead0e86
-SHA256: db2c0341d9c7f21e26534b59ac691ac517d957c0c1c7cf190795411a4d2e3c3f
-SHA512: 83c065990fc6b1feccaf7b008503b798cc6139f2cdfeb9e710150b039ff9065ed8cd8c1c63b212d02202e7f8630423debaf781860c5e3bfc2d9bb57bb52a5093
+Filename: pool/stable/libfprint-2-2_1.94.9-1+wildos8_amd64.deb
+Size: 521400
+MD5sum: 450b171979da1e1b8f0d3a85c28e59ae
+SHA1: ebb00fae240c7f148d97954089216eef320282fa
+SHA256: 6fceb5bc10814716ecadba48b8e800e14c9bff8b1ec4ed8b7c60838a07a4f6d2
+SHA512: 46518876d85ac66ec73a1ff54afacb94e86484d29bf4554834413f8f8f3ff298651135cea6e1ff6ef82b2b28d898d23041507aaf2845c8688798acd83ae6bd59
 Homepage: https://www.freedesktop.org/wiki/Software/fprint/libfprint
 Description: async fingerprint library of fprint project, shared libraries
  The fprint project aims to support for consumer fingerprint reader devices.
@@ -1643,22 +1643,22 @@ Description: async fingerprint library of fprint project, shared libraries
 
 Package: libfprint-2-dev
 Architecture: amd64
-Version: 1:1.94.9-1+wildos6
+Version: 1:1.94.9-1+wildos8
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: libfprint
 Maintainer: FingerForce Team <fingerforce-devel@lists.alioth.debian.org>
-Installed-Size: 215
-Provides: gir1.2-fprint-2.0-dev (= 1:1.94.9-1+wildos6)
-Depends: gir1.2-fprint-2.0 (= 1:1.94.9-1+wildos6), libfprint-2-2 (= 1:1.94.9-1+wildos6), gir1.2-gio-2.0-dev, gir1.2-gobject-2.0-dev, libgusb-dev
+Installed-Size: 216
+Provides: gir1.2-fprint-2.0-dev (= 1:1.94.9-1+wildos8)
+Depends: gir1.2-fprint-2.0 (= 1:1.94.9-1+wildos8), libfprint-2-2 (= 1:1.94.9-1+wildos8), gir1.2-gio-2.0-dev, gir1.2-gobject-2.0-dev, libgusb-dev
 Suggests: libfprint-2-doc
-Filename: pool/stable/libfprint-2-dev_1.94.9-1+wildos6_amd64.deb
-Size: 24408
-MD5sum: c3a9b1c1af14f75d601eb034ebcbf4b0
-SHA1: f35815900df7f8db534a3eca10e5387e229490fb
-SHA256: 6f45cd5f1c946d2f5b01ebe85b91ad5c643873613af2095470e7f097579cfb3b
-SHA512: b46659442620681a737d6a6be79ede17d20e45eceea072d41125e40bd59402b3574dab21202c6b1e213ca7e13f59717cda146b31de05f16e64cd77264877eae3
+Filename: pool/stable/libfprint-2-dev_1.94.9-1+wildos8_amd64.deb
+Size: 24588
+MD5sum: 4d6500c3148e4f7cfdf7d2266c9d7048
+SHA1: 4c433e2385cc040bb8eaad5c079a4d079db2f201
+SHA256: f86756ad43bdded8a06e28d12ea7df0207bb9fa730346cb670af81253933207f
+SHA512: 118f5ca3cf00559797dfe4defe365e300c6c5fd0b5eaea3139c560060e193991d6a34381596fd673a39e0974e3fdab71a8d2e23014914a0f9261bc24c2a1863d
 Homepage: https://www.freedesktop.org/wiki/Software/fprint/libfprint
 Description: async fingerprint library of fprint project, development headers
  The fprint project aims to support for consumer fingerprint reader devices.
@@ -1679,20 +1679,20 @@ Description: async fingerprint library of fprint project, development headers
 
 Package: libfreerdp-client3-3
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
-Installed-Size: 941
-Depends: libasound2t64 (>= 1.0.18), libavcodec61 (>= 7:7.1.5), libavformat61 (>= 7:7.1.5), libavutil59 (>= 7:7.1.5), libc6 (>= 2.28), libcbor0.10 (>= 0.10.2), libcups2t64 (>= 1.7.0), libfido2-1 (>= 1.14.0), libfreerdp3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfuse3-4 (>= 3.17.2), libglib2.0-0t64 (>= 2.28.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.0.0), libk5crypto3 (>= 1.8+dfsg), libkrb5-3 (>= 1.6.dfsg.2), libpulse0 (>= 0.99.1), libsndio7.0 (>= 1.8.1), libsso-mib0 (>= 0.5.0), libswscale8 (>= 7:7.1.5), libusb-1.0-0 (>= 2:1.0.19), libwinpr3-3 (>= 3.34.0)
-Filename: pool/stable/libfreerdp-client3-3_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 324192
-MD5sum: aeb5c2a43ddac776e76d54fcd4c00125
-SHA1: 19261510512c0ac66671c8525c90316c33ba680d
-SHA256: 5a2835990487f498f46ec1a354784d4ebdf8e1cedf198b9ff6a7e8eaf1f0bec4
-SHA512: 8e428cf047574ccc853346b192cde1bffeb196edafaf93809a4bedbf717392e19aaf2285a74b5734b43a03a45d2e6c6704fce989588d173730ae274ca15005fd
+Installed-Size: 945
+Depends: libasound2t64 (>= 1.0.18), libavcodec61 (>= 7:7.1.5), libavformat61 (>= 7:7.1.5), libavutil59 (>= 7:7.1.5), libc6 (>= 2.33), libcbor0.10 (>= 0.10.2), libcups2t64 (>= 1.7.0), libfido2-1 (>= 1.14.0), libfreerdp3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfuse3-4 (>= 3.17.2), libglib2.0-0t64 (>= 2.28.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.0.0), libk5crypto3 (>= 1.8+dfsg), libkrb5-3 (>= 1.6.dfsg.2), libpulse0 (>= 0.99.1), libsndio7.0 (>= 1.8.1), libsso-mib0 (>= 0.5.0), libswscale8 (>= 7:7.1.5), libusb-1.0-0 (>= 2:1.0.19), libwinpr3-3 (>= 3.34.0)
+Filename: pool/stable/libfreerdp-client3-3_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 324464
+MD5sum: 90fdd52b9c6639a6508068f74f767ee2
+SHA1: b42b3896b16898b1269f701eaa7254c8c89a1ebd
+SHA256: bef0a1cac4c6e49ac2e7c1491c5e4ec939cb75f085ac0d5d9e73d320890417e1
+SHA512: 2dea783dd0bbcd0de47e3b797a4e01b563c95676a82f8e370128335bb58cf050a46da6b44ad37e6b3b986de4067b9067031086cb8bf411c9b423d62442e22b67
 Homepage: https://www.freerdp.com/
 Description: Free Remote Desktop Protocol library (client library)
  FreeRDP is a libre client/server implementation of the Remote
@@ -1702,20 +1702,20 @@ Description: Free Remote Desktop Protocol library (client library)
 
 Package: libfreerdp-server-proxy3-3
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 159
-Depends: libc6 (>= 2.14), libfreerdp-client3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1)
-Filename: pool/stable/libfreerdp-server-proxy3-3_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 49888
-MD5sum: c7e8d0b4a593deb957cbdcdb3570b722
-SHA1: 284ad1ec5d75e1446c3d0bea8cbff1179e9ad545
-SHA256: 676e4d885ed106f28f594a0053524891ca52b6d9c97dc77e313145cb81dfda5e
-SHA512: 9c6792747324a00f0701aad80400787d0b45ff008149935c992e023c61784c8cb6da2dba2edc969c25b53f7683de5d6d2882103bd4988ce565beb70c39e701e1
+Depends: libc6 (>= 2.14), libfreerdp-client3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3)
+Filename: pool/stable/libfreerdp-server-proxy3-3_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 49856
+MD5sum: 692f163f0dda2d756177098fe12325f4
+SHA1: c3c8a5416baa8d542cd47a57accd57c9aae159b1
+SHA256: 89fb30b7f42ba52951a826750323f334da9466d0e8fc45a732e32a7a993e94f7
+SHA512: 9099e0c2262515b34bf1f40bea0cb69422cf7b649566129617cd57cb4e578d18c9ac95831781a43adf3b37f07c655ae7dbfaee19ded4b4a7d19c5581cab0babe
 Homepage: https://www.freerdp.com/
 Description: Free Remote Desktop Protocol library (proxy library)
  FreeRDP is a libre client/server implementation of the Remote
@@ -1725,20 +1725,20 @@ Description: Free Remote Desktop Protocol library (proxy library)
 
 Package: libfreerdp-server3-3
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 324
-Depends: libc6 (>= 2.14), libfreerdp3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libwinpr3-3 (>= 3.33.0)
-Filename: pool/stable/libfreerdp-server3-3_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 102476
-MD5sum: 19aa735123a5fc53409e85306842730f
-SHA1: 084a38f4a6c21c6d7dd415fc0735e5965ea621cd
-SHA256: 9d25bd46223644512c6cc3410a17c41bc9b231efc777a557f998e8625ef252be
-SHA512: b7b916b63cd348cf244673adc253223fba16f7676ec7369336d8ae8be37c683900ea0b90c8c2d8f0b15a93c1dc77002c6b1549f70df5808ce309f90212fedf07
+Depends: libc6 (>= 2.14), libfreerdp3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libwinpr3-3 (>= 3.33.0)
+Filename: pool/stable/libfreerdp-server3-3_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 102568
+MD5sum: c6a8acb37174e65c47873e927865642c
+SHA1: 6f45c34846185d5318b118e8664e2ab4d566865c
+SHA256: d78994277cb5b2af52ee045532bb0cd9d9a593c81a5be75617a75bb7f243fe8f
+SHA512: f81ceeb02ebb0d5a6b53eede211d0ce2a0c648354c86f619ba0b8e58047aa030b31a01dedfa80bdacf2e5db4fa5a294a32f9d2551a3c499aa351e47f779e8adf
 Homepage: https://www.freerdp.com/
 Description: Free Remote Desktop Protocol library (server library)
  FreeRDP is a libre client/server implementation of the Remote
@@ -1748,20 +1748,20 @@ Description: Free Remote Desktop Protocol library (server library)
 
 Package: libfreerdp-shadow-subsystem3-3
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 54
-Depends: libc6 (>= 2.4), libfreerdp-shadow3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp3-3 (>= 3.6.2), libpam0g (>= 0.99.7.1), libwinpr3-3 (>= 3.17.0), libx11-6, libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxinerama1 (>= 2:1.1.4), libxtst6 (>= 2:1.2.5)
-Filename: pool/stable/libfreerdp-shadow-subsystem3-3_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 13488
-MD5sum: 34b7074638e968a3d4cbb1008cc8157f
-SHA1: 9ec0a3d240e2c7c13625ff6497d8a4bd6424727f
-SHA256: 067c647b87dadb29e3b88932e2f2a6ad0545e029ee4e0c71d9d1fbb899b119cf
-SHA512: 357b9decb53a860a3a5321b50dca191d8993d8c02db74644ac8c02522eb3a5808cefe85ab7bbf3f13e937e431588daeed1c2121c6375b92bc27eeaae08ce7224
+Depends: libc6 (>= 2.4), libfreerdp-shadow3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp3-3 (>= 3.6.2), libpam0g (>= 0.99.7.1), libwinpr3-3 (>= 3.17.0), libx11-6, libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxinerama1 (>= 2:1.1.4), libxtst6 (>= 2:1.2.5)
+Filename: pool/stable/libfreerdp-shadow-subsystem3-3_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 13500
+MD5sum: a00fdf2d8752d3387f01e7de57c20df4
+SHA1: 9f516dd3c33ba9487a7dbb2406b9cd89b4a705ef
+SHA256: 8b01c58e0c9c982a85405300a410555d1205adccd5a334a2c4118a8c528fb0d1
+SHA512: 954041f2c69b89029de143e9993dd823f2e9f04e7ca0c70fde71c2c3cd8e4036eb0a081175cae0d1210ae4dcee781a8414a5a7d2de357853c50fc149a8cfd825
 Homepage: https://www.freerdp.com/
 Description: FreeRDP Remote Desktop Protocol shadow subsystem libraries
  FreeRDP is a libre client/server implementation of the Remote
@@ -1771,20 +1771,20 @@ Description: FreeRDP Remote Desktop Protocol shadow subsystem libraries
 
 Package: libfreerdp-shadow3-3
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 143
-Depends: libc6 (>= 2.14), libfreerdp-server3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libfreerdp3-3 (>= 3.34.0), libwinpr-tools3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libwinpr3-3 (>= 3.17.0)
-Filename: pool/stable/libfreerdp-shadow3-3_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 50084
-MD5sum: 8d066c6fd8ef23575c635cdf75efe684
-SHA1: 9b762ac7e754ffdc8db76e4b08e4efe5e0bd3c2f
-SHA256: ede63300d712a22e3ec94adfba6fde69882d63c33e25fe2216b859f47b6d5b23
-SHA512: c543b1683c216aadc0114748d4a4b262c00d541b741f2026d5cd4ef0c2561a3f8c6ab8477ff1fe3258731b482fd47a432beea4ff5ce8704a0b3aea6b4dd39371
+Depends: libc6 (>= 2.14), libfreerdp-server3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libfreerdp3-3 (>= 3.34.0), libwinpr-tools3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libwinpr3-3 (>= 3.17.0)
+Filename: pool/stable/libfreerdp-shadow3-3_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 50116
+MD5sum: 7187c56872a4a28188231b1da993508a
+SHA1: 0b5faf9ca57beec9a7aeda9fe87fe915f4f01f74
+SHA256: 0cfe43dfc81cd6814b741494e933e9f2db905f21f593a6fea3c7e046ad01beea
+SHA512: 24d0a4f21a77f4346a1e557b1e18367684c3e09a4506ddd9cd70b96434b8883dd302edc37486eb61b90f95d006022943c87e7ba6ac479c52e2d61882bece4dc0
 Homepage: https://www.freerdp.com/
 Description: FreeRDP Remote Desktop Protocol shadow libraries
  FreeRDP is a libre client/server implementation of the Remote
@@ -1794,21 +1794,21 @@ Description: FreeRDP Remote Desktop Protocol shadow libraries
 
 Package: libfreerdp3-3
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 2472
-Depends: libavcodec61 (>= 7:7.1.5), libavutil59 (>= 7:7.1.5), libc6 (>= 2.32), libssl3t64 (>= 3.0.0), libswresample5 (>= 7:7.1.5), libswscale8 (>= 7:7.1.5), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libx11-6, libxkbfile1 (>= 1:1.1.0), zlib1g (>= 1:1.1.4)
+Depends: libavcodec61 (>= 7:7.1.5), libavutil59 (>= 7:7.1.5), libc6 (>= 2.32), libssl3t64 (>= 3.0.0), libswresample5 (>= 7:7.1.5), libswscale8 (>= 7:7.1.5), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libx11-6, libxkbfile1 (>= 1:1.1.0), zlib1g (>= 1:1.1.4)
 Suggests: freerdp-x11
-Filename: pool/stable/libfreerdp3-3_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 850108
-MD5sum: 40dba383f80046a803377a26fa8ff7df
-SHA1: 74d53b4de373b6bd2efd11fc5fd8d0df36330612
-SHA256: 54931ad85ad57a12464c007d6fc4c973959a687b5b67053e43e9f6c0ab0a1b46
-SHA512: 3822079e9225ac997df127fa1b66ab1c8e2d0a0221d6c52c213053f2655913600bb8cccd11d079ab2ae85666dc7045ffb5ca16c29308ef18ee99d03fa3d5550d
+Filename: pool/stable/libfreerdp3-3_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 850292
+MD5sum: a385cc9778291dabff9d9adf838b9506
+SHA1: b1d09478e84ccec789c37a6c751c649b5c0edd37
+SHA256: ecd295021837bbcaed75b718d8ca217ae791bfd6e11a07084348919dc3e3f5da
+SHA512: 0833d4bbced60af63064d2ce60724baa63a781f3d6b026269bd8f930c38e301aaa505e9c33bcbbf2e2c1f6d6822ace03887ab9d24c7442e727fe71ceaca4fa82
 Homepage: https://www.freerdp.com/
 Description: Free Remote Desktop Protocol library (core library)
  FreeRDP is a libre client/server implementation of the Remote
@@ -2830,6 +2830,396 @@ Description: library for system monitoring - processcore shared library
  .
  This package contains the shared library libprocesscore.
 
+Package: libqt6concurrent6
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 180
+Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.8.2), libstdc++6 (>= 11)
+Breaks: libqt6concurrent6t64 (<< 6.8.2+dfsg-9+deb13u2+wildos1)
+Replaces: libqt6concurrent6t64
+Filename: pool/stable/libqt6concurrent6_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 41184
+MD5sum: 12b0c2e1f8b3c9b3046f6ee529e604d9
+SHA1: c2dbfd503e327395738bdd854931e7a38b47ba0c
+SHA256: 68411a633d298732278ee9538c9408b7409c625c8a15e304089e3bc273382dbb
+SHA512: 7d37acfb3457687a6014915f435206a035bd8d87bcafda121ed11f8c2101950d5651a0e3e8d21919edb5dcb1e3e592326251272c796d76abd26c93b18c7877d4
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 concurrent module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtConcurrent module contains functionality to support concurrent execution
+ of program code.
+
+Package: libqt6core6t64
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 6522
+Provides: libqt6core6 (= 6.8.2+dfsg-9+deb13u2+wildos1), qt6-base-private-abi (= 6.8.2)
+Depends: shared-mime-info, libb2-1 (>= 0.98.1), libc6 (>= 2.35), libdouble-conversion3 (>= 2.0.0), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.26.0), libicu76 (>= 76.1-1~), libpcre2-16-0 (>= 10.22), libstdc++6 (>= 14), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.0)
+Recommends: qt6-translations-l10n
+Breaks: libqt6core5compat6 (<< 6.6.0~), libqt6core6 (<< 6.8.2+dfsg-9+deb13u2+wildos1)
+Replaces: libqt6core6
+Filename: pool/stable/libqt6core6t64_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 1843656
+MD5sum: f95dcf6886f8a037b9c0080a9a85e9d8
+SHA1: a3ad198975b8272fa7169442ddd86950a6eb53bb
+SHA256: 6cb641c8b5e309cac33bb0ad9bedacf57eb52810bf26595a40e26af55ab97c82
+SHA512: 3784092575d544fe676b05280c1dd271247733f4fa6c854d7cf5e38cf2aeac70e5c5b4f41e10fd57b0bcc61fae7fdcdc75095e7506bd4d6ef25c548e2ccf9463
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 core module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtCore module contains core non-GUI functionality.
+
+Package: libqt6dbus6
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 965
+Depends: libc6 (>= 2.14), libdbus-1-3 (>= 1.10), libqt6core6t64 (>= 6.8.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2)
+Breaks: libqt6dbus6t64 (<< 6.8.2+dfsg-9+deb13u2+wildos1)
+Replaces: libqt6dbus6t64
+Filename: pool/stable/libqt6dbus6_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 265700
+MD5sum: 26cc708f59acc4ff322d004723892057
+SHA1: d4b9d8bc1859fae3ba8d756e02c0e0ecc267a767
+SHA256: 7836d6424e5f0594ab4c671f500ab28575e66247520a75135e94c6780d78cb19
+SHA512: 86f5c3d7e5e5c43ce92ce1134038f4d0a5581dd674966636cfe494fcd0a78eb1c30716eee5edaec15e4d03fb57c7b3ded58a4f9ba665549f8a80d3b61a47caad
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 D-Bus module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtDBus module is a Unix-only library that you can use to make Inter-Process
+ Communication using the D-Bus protocol.
+ .
+ Applications using the QtDBus module can provide services to other, remote
+ applications by exporting objects, as well as use services exported by those
+ applications by placing calls and accessing properties.
+
+Package: libqt6gui6
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 11307
+Depends: fontconfig, libc6 (>= 2.38), libdrm2 (>= 2.4.62), libegl1, libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.26.0), libglx0, libharfbuzz0b (>= 2.1.1), libice6 (>= 1:1.0.0), libinput10 (>= 1.19.1), libjpeg62-turbo (>= 1.3.1), libmd4c0 (>= 0.2.7), libmtdev1t64 (>= 1.0.8), libopengl0, libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libsm6 (>= 2:1.2.6), libstdc++6 (>= 12), libts0t64 (>= 1.15), libudev1 (>= 183), libx11-6, libx11-xcb1, libxcb-cursor0 (>= 0.0.99), libxcb-glx0, libxcb-icccm4 (>= 0.4.2), libxcb-image0 (>= 0.2.1), libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.12), libxcb-render-util0, libxcb-render0, libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-sync1, libxcb-xfixes0, libxcb-xinput0 (>= 1.17.0), libxcb-xkb1, libxcb1 (>= 1.8), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.8.2), zlib1g (>= 1:1.1.4)
+Recommends: qt6-gtk-platformtheme, qt6-qpa-plugins, qt6-svg-plugins, qt6-wayland
+Breaks: libqt6gui6t64 (<< 6.8.2+dfsg-9+deb13u2+wildos1), qt6-qpa-plugins (<< 6.3.1+dfsg-6~)
+Replaces: libqt6gui6t64, qt6-qpa-plugins (<< 6.3.1+dfsg-6~)
+Filename: pool/stable/libqt6gui6_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 3151544
+MD5sum: 23e86a53a3ccf817179e383cf0d0045e
+SHA1: b8099c52d1d34fdc4dbe524d5b2cccdcfd3a8119
+SHA256: 78455668b6a42b4452ccdfc744425fcfbfaa0a434f0c358ddb0f72bfc28acbbb
+SHA512: 68480f757cc762763f032c08f93ad94ce102ebfd09394cf58dc0e82871860de75a9739c3886059fc0f69e583bf7b5475a59fc5dde609963aa44d653878859600
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 GUI module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtGui module extends QtCore with GUI functionality.
+
+Package: libqt6network6
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 2778
+Depends: libssl3t64, libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.46.0), libgssapi-krb5-2 (>= 1.17), libproxy1v5 (>= 0.5.3), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libstdc++6 (>= 12), libzstd1 (>= 1.5.5), qt6-base-private-abi (= 6.8.2), zlib1g (>= 1:1.1.4)
+Breaks: libqt6network6t64 (<< 6.8.2+dfsg-9+deb13u2+wildos1), qt6-qpa-plugins (<< 6.2.4+dfsg-5~)
+Replaces: libqt6network6t64, qt6-qpa-plugins (<< 6.2.4+dfsg-5~)
+Filename: pool/stable/libqt6network6_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 805496
+MD5sum: 5c486df38c0cf0e18a77aecabe5644bb
+SHA1: 02614ffc0294f93177e81aa9a9f9dff6736460f2
+SHA256: 61773f8a0999d1bcd6309ec9f296f16f7ab8e53e123f798b3a99e07cadd906a4
+SHA512: d89793f2874874cc36eda6b1f2bd05ed00164bd60eb2e433c03ad29d3f7465d320e60f52fd889c8d940d3b0cdb4e7d1ba4a2270981e10364e513232745e9ae57
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 network module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtNetwork module offers classes that allow you to write TCP/IP clients and
+ servers. It provides classes to make network programming easier and portable.
+
+Package: libqt6opengl6
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1659
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.62), libegl1, libgbm1 (>= 17.1.0~rc2), libinput10 (>= 1.19.1), libmtdev1t64 (>= 1.0.8), libopengl0, libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.3.1), libstdc++6 (>= 12), libts0t64 (>= 1.15), libudev1 (>= 183), libx11-6, libx11-xcb1, libxcb1, libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.8.2)
+Breaks: libqt6opengl6t64 (<< 6.8.2+dfsg-9+deb13u2+wildos1), qt6-qpa-plugins (<< 6.3.1+dfsg-6~)
+Replaces: libqt6opengl6t64, qt6-qpa-plugins (<< 6.3.1+dfsg-6~)
+Filename: pool/stable/libqt6opengl6_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 410936
+MD5sum: 8f213bf7d90023599237df063d6b2dd9
+SHA1: affdaaced5d2d2238e31368e0b06211068532af7
+SHA256: 79b1b9399873c6709110052472f4f5f9f0ad669e3aeed7809ba088dc0c3dca7b
+SHA512: 947cd6f4a8f05cdb3c66f41e9183ec86f23bb516dec41392823408b5e70be10923e665a7784d1e78e3f529b50dd8e4743d8d2dce07ce249adcdb7a683a10c0d3
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 OpenGL module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtOpenGL module offers classes that make it easy to use OpenGL in Qt
+ applications.
+ .
+ OpenGL is a standard API for rendering 3D graphics. OpenGL only deals with 3D
+ rendering and provides little or no support for GUI programming issues.
+
+Package: libqt6openglwidgets6
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 213
+Depends: libc6 (>= 2.4), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6opengl6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2)
+Breaks: libqt6openglwidgets6t64 (<< 6.8.2+dfsg-9+deb13u2+wildos1)
+Replaces: libqt6openglwidgets6t64
+Filename: pool/stable/libqt6openglwidgets6_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 50112
+MD5sum: 2cb983121ae5103b8fc756e2a5f89bdc
+SHA1: 5cc81a54ad095c8f28b3f2c18b7b84d5a97a8593
+SHA256: 30dcd5e0d7c0954d8bd8955de8dd44b091562c18ae3dfdcd97db191f018276d2
+SHA512: 566269e0220ef07b9098efdf7547b9b0bdc1659b04ef39afc455cb0b465d87aae059c9229322f6fa35a87f8ecff3edc227aa3c088d5e783ec6c09a3d046cdc27
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 OpenGL widgets module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtOpenGL module offers classes that make it easy to use OpenGL in Qt
+ applications.
+ .
+ OpenGL is a standard API for rendering 3D graphics. OpenGL only deals with 3D
+ rendering and provides little or no support for GUI programming issues.
+ .
+ The OpenGL widgets module provides the widget for rendering OpenGL graphics.
+
+Package: libqt6printsupport6
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 788
+Depends: libc6 (>= 2.14), libcups2t64 (>= 1.4.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.8.2)
+Recommends: libcups2
+Breaks: libqt6printsupport6t64 (<< 6.8.2+dfsg-9+deb13u2+wildos1)
+Replaces: libqt6printsupport6t64
+Filename: pool/stable/libqt6printsupport6_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 218536
+MD5sum: efb3e8e8d21bb2c809debafb41475bd8
+SHA1: 8ca1b8e103b3fd73584f6772048156ed435f806e
+SHA256: de5b4fb201d49bace451b7a5df5d43240fe06489b2f40c01c1d8fa6e40790dd4
+SHA512: 7b222c1a91ed726519a9e37f2c50420d4bda1e412374e5290e4657fa029cfc4b837b0fc62a1fbe4ad0549870193b96d89f34c93c564a4d5612d1899dfc2649ee
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 print support module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtPrintSupport module provides classes to make printing easier and
+ portable.
+
+Package: libqt6sql6-ibase
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 279
+Depends: libc6 (>= 2.34), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2), libqt6core6t64 (>= 6.8.2), libqt6sql6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2)
+Filename: pool/stable/libqt6sql6-ibase_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 78084
+MD5sum: 61b254e8db4c56287d39b10610a2ca96
+SHA1: 29ebd3b8beb0d9e687516d7fe425cf0604964700
+SHA256: bab938bdd6fc81496ad85aad81a16243439ae992137471beb0d4593ff21d6f2b
+SHA512: 1fdacecad52bc2cce5af7ec59007aacdbdb33b3a6e63a67265105d1b935a3e0f3d81410620ff01e9edbe54f60857e835b34d4628660607655b048a3995656abc
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Firebird database driver
+ This package contains the Firebird plugin for Qt 6.
+ .
+ Install it if you intend to use or write Qt programs that are to access a
+ Firebird/InterBase DB.
+
+Package: libqt6sql6-mysql
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 248
+Depends: libc6 (>= 2.14), libmariadb3 (>= 3.0.0), libqt6core6t64 (>= 6.8.2), libqt6sql6 (>= 6.8.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2)
+Filename: pool/stable/libqt6sql6-mysql_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 62848
+MD5sum: 2f5c2d6189bbd6de108f1a323ae6f5f6
+SHA1: 95ba04fc65e4592f6c7b4ec05e4f42b928b5c822
+SHA256: e9f0108cda356ab24f058b8a9d9b3fb64505c99f128aa3ee8f4c6fbb3788a0d8
+SHA512: 52f1d0af152b68be6e85e4b5ae4526251720713ef13364dbfa57834328eb04337b4ca0f67b4906ec02cdac290581a459aee1892a5a16b38ccaf6c7a8f1a1f4d4
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 MySQL database driver
+ This package contains the MySQL plugin for Qt 6.
+ .
+ Install it if you intend to use or write Qt programs that are to access a
+ MySQL DB.
+
+Package: libqt6sql6-odbc
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 271
+Depends: libc6 (>= 2.29), libodbc2 (>= 2.3.1), libqt6core6t64 (>= 6.8.2), libqt6sql6 (>= 6.8.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2)
+Filename: pool/stable/libqt6sql6-odbc_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 74356
+MD5sum: e485b7d9c7037e590c506ea66ac39ba1
+SHA1: 601ff2cff9fe8b1b7b715a2fcc3d7a3ccb884735
+SHA256: 4841a0a64f267d0e4341c71085e0cfb4c2b147f8369c431f7d19f6f8ec0e5788
+SHA512: 91c7b0c4788ef9856eb577d32283c9e79352231814aa4f63e8cbc8b7273f10bb85c12bb02bc707f2a43314194a4df42f5e5bb34f83fe62353d7f805375de7c65
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 ODBC database driver
+ This package contains the ODBC plugin for Qt 6.
+ .
+ Install it if you intend to use or write Qt programs that are to access an
+ ODBC DB.
+
+Package: libqt6sql6-psql
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 251
+Depends: libc6 (>= 2.38), libpq5 (>= 9.2~beta3), libqt6core6t64 (>= 6.8.2), libqt6sql6 (>= 6.6.0), libstdc++6 (>= 12), qt6-base-private-abi (= 6.8.2)
+Filename: pool/stable/libqt6sql6-psql_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 66624
+MD5sum: b2215b32e529f7d16e1bfed40a9673d5
+SHA1: 981052ddde1b7581cea722239efdaf8c41afe147
+SHA256: 18e5bba80059229c6115da0778613f49c74b78d89351ec65067bf458427d97f0
+SHA512: 23d3a1ccc9fae9ce9081ff92eb4fe1fe670fe7129e293d670d7229613a5d2a3e1cd5d2421596ac2a2226da72889dca98a6557a46c72f77766ff17123d87c7991
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 PostgreSQL database driver
+ This package contains the PostgreSQL plugin for Qt 6.
+ .
+ Install it if you intend to use or write Qt programs that are to access a
+ PostgreSQL DB.
+
+Package: libqt6sql6-sqlite
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 251
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2), libqt6sql6 (>= 6.6.0), libsqlite3-0 (>= 3.7.3), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2)
+Filename: pool/stable/libqt6sql6-sqlite_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 66588
+MD5sum: 4275e5c2d0e3ca9426f017447ad8fe5d
+SHA1: 431a9477111808a8bb1ba2d121f639306f8f4922
+SHA256: 627618d780f89a71a7e997977a1c579c44a23f82c0c5f22c3b34e1ef551efa9f
+SHA512: 7e9e89b47f3ed4d58947557f22029a77a13800deebb3f3c9cbe242fd1b1e4d9888bf54e67a4de540df2dcc21fc9c822226226bad8edd4524a1e655f05d62f481
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 SQLite 3 database driver
+ This package contains the SQLite 3 plugin for Qt 6.
+ .
+ Install it if you intend to use or write Qt programs that are to access an
+ SQLite 3 DB.
+
+Package: libqt6sql6
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 505
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2)
+Recommends: libqt6sql6-sqlite | libqt6sql6-mysql | libqt6sql6-odbc | libqt6sql6-psql | libqt6sql6-ibase
+Breaks: libqt6sql6t64 (<< 6.8.2+dfsg-9+deb13u2+wildos1)
+Replaces: libqt6sql6t64
+Filename: pool/stable/libqt6sql6_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 144620
+MD5sum: b49bdf745e229d93d2b98acc4ba4d43a
+SHA1: 160318a999d284433c2b5597bb116a8b03050359
+SHA256: 47b23cc3bb79f99df4766e70edc909135e72c69ff70f6d89763808cc4a605c42
+SHA512: 16f7ad020b3f8ea16836fb7482da7dabdc2668635c64201dd0b2d4d1eeebef8338d55214d77fcbcdc72faf6a1a509d9539315cc2c8c3415348e0b7cdaaf38503
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 SQL module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtSql module helps you provide seamless database integration to your Qt
+ applications.
+
+Package: libqt6test6
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 624
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.8.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.8.2)
+Breaks: libqt6test6t64 (<< 6.8.2+dfsg-9+deb13u2+wildos1)
+Replaces: libqt6test6t64
+Filename: pool/stable/libqt6test6_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 191360
+MD5sum: 10872cea856ee67a2575dab42dab9e43
+SHA1: ac100f344098c016264f5f480264d513f3ae0677
+SHA256: c7f997f097a30299685711dff86d63c7b7bc527c85d379d2682e833481aeed0e
+SHA512: 304f505eaa57e33b6405b208da1d6ddb479c2d2ce5759ebee273db0d30b5aee1f475a51d7e20bbe457dcd3715c7ced5fefb13559f2a48e6d75322b243d7c8c81
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 test module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtTest module provides classes for unit testing Qt applications and
+ libraries.
+
 Package: libqt6waylandclient6
 Architecture: amd64
 Version: 6.8.2-4+wildos2
@@ -2982,6 +3372,31 @@ Description: Qt 6 Wayland Compositor XdgShell library
  .
  This package contains the Qt 6 Wayland Compositor XdgShell library.
 
+Package: libqt6widgets6
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 8610
+Depends: libc6 (>= 2.35), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.8.2)
+Breaks: libqt6widgets6t64 (<< 6.8.2+dfsg-9+deb13u2+wildos1)
+Replaces: libqt6widgets6t64
+Filename: pool/stable/libqt6widgets6_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 2641600
+MD5sum: 926db20fbde8d0145fc9ee1201daab96
+SHA1: 838af9264dd5edc9f24ce94f5b7a6dc4f0c6996b
+SHA256: 4328908c4ea81247a5f132f7c80b41e10d0079b2d75b9909d1c64c30ea95e981
+SHA512: 32727f535cf42ce871a593896be11abbe0436292131cc697cc5fc2f3d318a58c9573d08da4475f58b57a521db6bf699c3adb82d17fe9f2f8544cfccc85a9db8d
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 widgets module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtWidgets module extends QtGui with C++ widget functionality.
+
 Package: libqt6wlshellintegration6
 Architecture: amd64
 Version: 6.8.2-4+wildos2
@@ -3006,6 +3421,32 @@ Description: Qt 6 Wayland ShellIntegration library
  QtWayland is a Qt 6 module that wraps the functionality of Wayland.
  .
  This package contains the Qt 6 Wayland ShellIntegration library.
+
+Package: libqt6xml6
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 333
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.8.2)
+Breaks: libqt6xml6t64 (<< 6.8.2+dfsg-9+deb13u2+wildos1)
+Replaces: libqt6xml6t64
+Filename: pool/stable/libqt6xml6_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 85968
+MD5sum: e4e54be44ac13d29f6ea861b9b4bb0b8
+SHA1: c586e6fbec6e2b24cdcbd534c37d8a7bc40357b1
+SHA256: 919fe60f9a373be931fbebc9940519e069794020ec34fe0d245b2034df43cc7a
+SHA512: e9e61b1a86de3a6546b681aacf9ca29fc1aac7c716c60200de536db2b7cadf7bdb359805c8e99140b68847884ee56e5492c67e0ee707bd8be85fb23411eb2f47
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 XML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtXml module provides a stream reader and writer for XML documents,
+ and C++ implementations of SAX and DOM.
 
 Package: libqtermwidget-dev
 Architecture: amd64
@@ -4260,20 +4701,20 @@ Description: Plasma Workspace weather information library
 
 Package: libwinpr-tools3-3
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 49
-Depends: libc6 (>= 2.4), libssl3t64 (>= 3.0.0), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1)
-Filename: pool/stable/libwinpr-tools3-3_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 10676
-MD5sum: ac2bb8388b279dd46767f7a95f517709
-SHA1: 51401035bb192502c503fb24dae5bce5504a7145
-SHA256: 475bb82a001f8aa1434a468103a83631864df2f2c416a79f58a0eef3f95758df
-SHA512: 755e47a0c3046abeafa96dbb65fe58c98233e73474208e7661fa5f824ec77ef053fc350ef897419664ef973c9ecd66e2c7876ee5fe46c6621c789bd963735a2f
+Depends: libc6 (>= 2.4), libssl3t64 (>= 3.0.0), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3)
+Filename: pool/stable/libwinpr-tools3-3_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 10672
+MD5sum: e179919f0c4100116bf0546bd16fba00
+SHA1: 63e4718bfc608b03db762f113c0e6290a77fef1b
+SHA256: e0bd55baf193129a71b98b9c48a9ca016502d14303484cf117ae301c6b665b94
+SHA512: 761f406e7923b55dc0efd350c0a078f66820934e8f393eae378e5797ec26e738afeeabcdc2b11efd6ef3a7286b26d9e0c7fa43164302091f9f6a9c714649a84a
 Homepage: https://www.freerdp.com/
 Description: Windows Portable Runtime Tools library
  FreeRDP is a libre client/server implementation of the Remote
@@ -4284,7 +4725,7 @@ Description: Windows Portable Runtime Tools library
 
 Package: libwinpr3-3
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -4294,12 +4735,12 @@ Installed-Size: 1531
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3), libicu76 (>= 76.1-1~), libjpeg62-turbo (>= 1.3.1), libjson-c5 (>= 0.15), libk5crypto3 (>= 1.8+dfsg), libkrb5-3 (>= 1.15~beta1), libpng16-16t64 (>= 1.6.46), libssl3t64 (>= 3.0.0), libsystemd0, liburiparser1 (>= 0.9.0), libwebp7 (>= 1.5.0)
 Suggests: freerdp-x11
 Replaces: libwinpr2-2, libwinpr2-2t64
-Filename: pool/stable/libwinpr3-3_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 461980
-MD5sum: 8592edea43c4015ab075ba364301f536
-SHA1: 7878b13f1bdd7acc55b33fba473f7b8e6636fbc9
-SHA256: aa29b78a3ddcf26b4f6b818d96b663141c7df0af178b84b39e5922a9221445fc
-SHA512: b6e221487259060becf6f2ccf1f9d06aa0af5f8f1d8823dba53b76a9a51fafd505a66606ce297a0dcabe117acdbc1bdca0737548192a6f7124060c955956b5dd
+Filename: pool/stable/libwinpr3-3_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 461676
+MD5sum: 0bb38af2d95ba400532115d3291a32a7
+SHA1: 8f1975fe16e765697b02207baee1e376b34b22f4
+SHA256: 7d35f9766e13fa86d6e9ab2bc650f762487b50cea2da714b851b32655f861583
+SHA512: f66c40bd0a3ad9e536538b8fa32910600bc2d1b18b84d1ed2d728cfb8b391321cb02bcbaec34bb3e64e55dca1f98988e7c7e117f8dee52fd4f1925711f6a4f6f
 Homepage: https://www.freerdp.com/
 Description: Windows Portable Runtime library
  WinPR is a spin-off project of FreeRDP which aims at providing a portable
@@ -4315,19 +4756,19 @@ Description: Windows Portable Runtime library
 
 Package: libwinpr3-dev
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: libdevel
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 1241
-Depends: libssl-dev, libjson-c-dev, libwinpr-tools3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1)
-Filename: pool/stable/libwinpr3-dev_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 165996
-MD5sum: bab2ae0bb9f44effab9fcf79cf2bc86c
-SHA1: 68d174b79f5c5ff07279ff5abe149c249aedb5ee
-SHA256: 7ab6612742cbf8af3e773f839981a5e6a7f3d61cc75198959f4d759704fbc99b
-SHA512: 2c34812be3af9e073f849edd3a4cf9862caee6226c3c0b55ea7f1835bfdb2194fb64fc8e3aac4212cc9c57d2e1fbc7b7767b6f59ee4fdc844228b4ed99856ae2
+Depends: libssl-dev, libjson-c-dev, libwinpr-tools3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libwinpr3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3)
+Filename: pool/stable/libwinpr3-dev_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 166012
+MD5sum: 30a387080f83f81fa9a43f2b24e0645b
+SHA1: d0b346e4ccc7b1bb8b663b23d2fffa0a834f8551
+SHA256: aeafa4b4d4796b372a8d2e1864c3724fa41eb5c13fcbd2f51af1db32725fdf08
+SHA512: 331c5b39a1495f8cc977f212bf143e632c32fe55a5491c8131e6a9c4f3d7ba0a982126d9c775bd130faffd2c96f418418e28d83922413ff3e36410d76ea08c60
 Homepage: https://www.freerdp.com/
 Description: Windows Portable Runtime library (development files)
  WinPR is a spin-off project of FreeRDP which aims at providing a portable
@@ -4687,6 +5128,64 @@ Description: Python-UNO bridge
  may be run within the LibreOffice process and can be called from C++
  or the built in StarBasic scripting language.
 
+Package: qmake6-bin
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1837
+Depends: libc6 (>= 2.34), libqt6core6t64 (>= 6.8.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.8.2)
+Filename: pool/stable/qmake6-bin_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 633812
+MD5sum: 7cf81e990897fd584b4b5f2f0ef755e9
+SHA1: 5910b902883995b78f972cfd0035a13eaeb2b7c3
+SHA256: 38515ec2bc689970fc3da4ed18d091b800997305e28439b79626c1c19f4b1963
+SHA512: 3c6a9067258248a846eb24f1af625b7edb8526c0e75458ed973bdfa569bea0e47a15e5ecf5ab6bd90f5e4dab5fcf9f610c95af11f0ed91dba7dc50690df3c2a0
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 qmake Makefile generator tool — binary file
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the binary file for the qmake buildsystem. Do not
+ install this package directly, use qmake6 instead.
+
+Package: qmake6
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: devel
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1097
+Depends: qmake6-bin (= 6.8.2+dfsg-9+deb13u2+wildos1)
+Breaks: qt6-base-dev (<< 6.6.0+dfsg~)
+Replaces: qt6-base-dev (<< 6.6.0+dfsg~)
+Filename: pool/stable/qmake6_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 150604
+MD5sum: d458ceb84959cea7eb389f309be4e11b
+SHA1: c0d8170188d3c2f41ea0c06558e2bfbb761ccc61
+SHA256: e331d4b2e347d147fc8249d73c0a109179e6dd82f0831d61512a462bed5607ab
+SHA512: f2bce2efb92e972729763e555ca7f64297b8e2c596bf2f71db3b97c2b1fc80e1942b08fba5f8e9ad2cf87576ba99590c1e2446391249c9d0ec9ce68697606d02
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 qmake Makefile generator tool
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt 6 qmake, a tool that helps simplify
+ the build process for development project across different platforms.
+ qmake automates the generation of Makefiles so that only a few lines of
+ information are needed to create each Makefile. qmake can be used for any
+ software project, whether it is written using Qt or not.
+ .
+ Qt 6 qmake requires a platform and a compiler description file which contains
+ many default values used to generate appropriate Makefiles.
+ .
+ This package contains also these platform specifications.
+
 Package: qml6-module-org-kde-ksysguard
 Architecture: amd64
 Version: 4:6.3.5-1+wildos1
@@ -4871,6 +5370,231 @@ Homepage: https://github.com/tsujan/Kvantum
 Description: Kvantum style engine (transitional package)
  This is a dummy transitional package to transition to qt-style-kvantum.
  It can be safely removed.
+
+Package: qt6-base-dev-tools
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 4683
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libpcre2-16-0 (>= 10.22), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.7.2), libstdc++6 (>= 14), libzstd1 (>= 1.5.5), qt6-base-private-abi (= 6.8.2)
+Suggests: cmake
+Filename: pool/stable/qt6-base-dev-tools_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 1081056
+MD5sum: b8ce26592aab0ce4f2e7ae4bc5e240ca
+SHA1: c3e3b393e97750087870ae139851f11414f53c84
+SHA256: 67e5de0374ff7f5a4708fe5cc908cdf568b2227ce7f9cc0a976533cdd6050309
+SHA512: 9b47a8381a9a4831bdd116ad10ba71603c843349d07fe1b38ca0929fd778c53bdba561b41e9ec31c4e4f772c64e040d964df633601297ef42d12bbddc8eb45d6
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 base development programs
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the development programs used for building Qt 6
+ applications, such as moc, qdbuscpp2xml, qdbusxml2cpp, rcc,
+ syncqt and uic.
+ .
+ We do not recommend depending on this package directly. Please depend
+ on qt6-base-dev instead.
+
+Package: qt6-base-dev
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 19333
+Provides: libqt6opengl6-dev (= 6.8.2+dfsg-9+deb13u2+wildos1)
+Depends: libgl-dev, libglx-dev, libopengl-dev, libqt6concurrent6 (= 6.8.2+dfsg-9+deb13u2+wildos1), libqt6core6t64 (= 6.8.2+dfsg-9+deb13u2+wildos1), libqt6dbus6 (= 6.8.2+dfsg-9+deb13u2+wildos1), libqt6gui6 (= 6.8.2+dfsg-9+deb13u2+wildos1), libqt6network6 (= 6.8.2+dfsg-9+deb13u2+wildos1), libqt6opengl6 (= 6.8.2+dfsg-9+deb13u2+wildos1), libqt6openglwidgets6 (= 6.8.2+dfsg-9+deb13u2+wildos1), libqt6printsupport6 (= 6.8.2+dfsg-9+deb13u2+wildos1), libqt6sql6 (= 6.8.2+dfsg-9+deb13u2+wildos1), libqt6test6 (= 6.8.2+dfsg-9+deb13u2+wildos1), libqt6widgets6 (= 6.8.2+dfsg-9+deb13u2+wildos1), libqt6xml6 (= 6.8.2+dfsg-9+deb13u2+wildos1), libvulkan-dev, qmake6 (= 6.8.2+dfsg-9+deb13u2+wildos1), qt6-base-dev-tools (= 6.8.2+dfsg-9+deb13u2+wildos1), qt6-qpa-plugins (= 6.8.2+dfsg-9+deb13u2+wildos1)
+Breaks: libqt6opengl6-dev (<< 6.4.2+dfsg-12~)
+Replaces: libqt6opengl6-dev (<< 6.4.2+dfsg-12~)
+Filename: pool/stable/qt6-base-dev_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 1958360
+MD5sum: caa6fec857ddb685950000dd6328afc6
+SHA1: 4bc4f7b8eba97da23ac9f28b198fa6f6761f4d73
+SHA256: 2dd693a9800f8949ff5dd7959286a842b3ba436bfcfff7c1491fc605135641ac
+SHA512: 0365ed88895a01bc4d9585c14d49661962e40b92fd3dfe07561e982d9c4b79b3d4dfe705d34bfa4af8c842065c0341bce3ac61454e17020a030af8cc523d180c
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 base development files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the header development files used for building
+ Qt 6 applications.
+ .
+ If you are interested in packaging Qt 6 stuff please take a look at
+ https://qt-kde-team.pages.debian.net/packagingqtbasedstuff.html
+
+Package: qt6-base-doc-dev
+Architecture: all
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: libdevel
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 9800
+Filename: pool/stable/qt6-base-doc-dev_6.8.2+dfsg-9+deb13u2+wildos1_all.deb
+Size: 413328
+MD5sum: 16bf1727499d56ecae290121203b3696
+SHA1: 08cfabff18f643d5a65ffb0535aa10ee5a9e1d09
+SHA256: da01631ff5fe1caf495fb4559e2fdddfbf0007a7bb1eb7e6f88e9eb2b83fdf7a
+SHA512: 27d2d7fcc9f7afb05f8fc2ebee3db5ed2560c9b6752d9a1481b5f3ddfe1248d5a6e4a8bbf5f33745ceea60ebef71f8e8c338d8952e4bd2cc47ac950db66cbe41
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 base tags files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the doxygen tags files for the qtbase documentation.
+
+Package: qt6-base-doc-html
+Architecture: all
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 87773
+Filename: pool/stable/qt6-base-doc-html_6.8.2+dfsg-9+deb13u2+wildos1_all.deb
+Size: 17323184
+MD5sum: 4340f39244889a24aba1279cbbdd204d
+SHA1: 799ec1ecce3f9c7d0c1fd42fe70ee1b30aeabb68
+SHA256: 3ee3ee31ea3a65d293e52870073a3ca229818fd67323edbc9f538a3a0f859b6b
+SHA512: 37c06507cbc6d63eb68b111f0c8680b21a04f96661be800251e718824446e544a9a7a09babf6edd08141df381a6949ef42b43f5dfc2c0366d37106cc9b729d78
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 base HTML documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the HTML documentation for the Qt 6 base
+ libraries.
+
+Package: qt6-base-doc
+Architecture: all
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 27477
+Filename: pool/stable/qt6-base-doc_6.8.2+dfsg-9+deb13u2+wildos1_all.deb
+Size: 22668796
+MD5sum: 136c159556f81140566e9914d3519b96
+SHA1: 2ba8eec26c6f952f47daa54b927531099a8792cf
+SHA256: ed41aa6f86d1e008385f88788a0e7866fde8c53b295890b11ac36b6949c862db
+SHA512: 001d47c96a7511d7657b4c965ea786b82ee9aab9c02a1f004c4b4756ee076f2249c2f248b80f4e75418b7c8079ff7236cfc5957e15b5ed359f4bd7957203b120
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 base documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the documentation for the Qt 6 base libraries.
+
+Package: qt6-base-examples
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: misc
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 13119
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 3.3.1), libqt6concurrent6 (>= 6.1.2), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.3.0), libqt6gui6 (>= 6.8.2), libqt6network6 (>= 6.6.1), libqt6opengl6 (>= 6.1.2), libqt6openglwidgets6 (>= 6.6.0), libqt6printsupport6 (>= 6.1.2), libqt6sql6 (>= 6.8.2), libqt6test6 (>= 6.8.2), libqt6widgets6 (>= 6.8.2), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 14), qt6-base-private-abi (= 6.8.2)
+Filename: pool/stable/qt6-base-examples_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 2949344
+MD5sum: 88081b4e2a660bffa848d6b6b6043959
+SHA1: 218d52b3f467d46d2c7788e5026a299f68958395
+SHA256: ef06176d23fe33acf81511cb60a09a3ab4d18f116bb7b20677af6a926ecef473
+SHA512: cb228eddf9a85646e7fa2cc333f57db9cacc2f742f74295fff56d10284660f98e4693c1d7ed37c6bd3c30255449a275c893c7b37ea275e80dcd0178f69312bee
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 base examples
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the examples for the Qt base submodule.
+
+Package: qt6-base-private-dev
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 6375
+Depends: libfontconfig-dev, libinput-dev, libxkbcommon-dev, qt6-base-dev (= 6.8.2+dfsg-9+deb13u2+wildos1)
+Filename: pool/stable/qt6-base-private-dev_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 895572
+MD5sum: 1fcf097a1dd5c80b99184c86bc4a0a1f
+SHA1: 0522763fddffa9bb5306dae18e1230ffd2cb1bc8
+SHA256: d058a0d749fcd16d796fadc458ea09800f02edd2aa04c0d4592000f5c515afb9
+SHA512: 0f36a77f88ba72da6ea2571ca11997b863a04ab13923b424718d7da299be661d24b32829a4be0fe399635cab85e096c6178e4aab48aca45fd1d6bf13cf54f20c
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 base private development files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the private header development files for building some
+ Qt 6 applications like the Qt Creator QML Designer plugin.
+ .
+ Use at your own risk.
+
+Package: qt6-gtk-platformtheme
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 397
+Depends: gnome-themes-extra-data, libc6 (>= 2.14), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.34.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libstdc++6 (>= 12), libx11-6, qt6-base-private-abi (= 6.8.2)
+Filename: pool/stable/qt6-gtk-platformtheme_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 111732
+MD5sum: cb60b47a5e5c6f034543354dde57f291
+SHA1: 1dc2f13be661e69a1a6e9aadbdf6f4bf7647cc4f
+SHA256: d3ba25a2cfe92253050787a2a6a3cf75e4db9ded1d7dce8825ce95aecc0ab0a6
+SHA512: 34b5c8400f2365ae5777120b434fd4908e20a9c5bf0b64e210f0562aca0f4e0ba843478f06029dd18b4fc8bcde1d9a8784ce228ac53ba1a2982f240e80a65d4c
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 GTK+ 3 platform theme
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package provides the GTK+ 3 platform theme, which makes Qt use
+ native icon themes, fonts, and dialogs on GTK-based environments.
+
+Package: qt6-qpa-plugins
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 348
+Depends: fontconfig, libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.3.1), libqt6network6 (>= 6.1.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2)
+Breaks: libqt6gui6 (<< 6.3.1+dfsg-6~), libqt6network6 (<< 6.2.4+dfsg-5~), libqt6opengl6 (<< 6.3.1+dfsg-6~)
+Filename: pool/stable/qt6-qpa-plugins_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 93316
+MD5sum: 1d3085129b541ab3217458f5aaa94df9
+SHA1: e993c0056c1f35f5d0f1afda510529c2d0b24954
+SHA256: f6ce6711dc83496762737e7a6c1854f9a09f151ab865244524627d9ff412853c
+SHA512: da651c2ea9109cdfd4055f9e88b9d122f20bc5c0103efa0cf4e470187dbf23a813a2d153398850b500e52e9f03a99486f8bc1153bc6f80940625382165bace40
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QPA plugins
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the following plugins:
+   * uioTouch Plugin
+   * VNC Plugin
 
 Package: qt6-style-kvantum
 Architecture: all
@@ -5070,6 +5794,30 @@ Description: Qt 6 Wayland platform plugin
  This package contains the QtWayland platform plugin, which allows users
  to run Qt 6 applications under Wayland, and the qtwaylandscanner
  binary.
+
+Package: qt6-xdgdesktopportal-platformtheme
+Architecture: amd64
+Version: 6.8.2+dfsg-9+deb13u2+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 264
+Depends: libc6 (>= 2.4), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2)
+Filename: pool/stable/qt6-xdgdesktopportal-platformtheme_6.8.2+dfsg-9+deb13u2+wildos1_amd64.deb
+Size: 68472
+MD5sum: c153c64251d97dea3575c01c8009397e
+SHA1: 075b6bb2ae754002af89774ee6ba339e46ef1e73
+SHA256: ce67ef9fe8e921d2862d6c9e262489630822f8f0cee11955cc06e07e23b270fd
+SHA512: 89bbe7b22cfd31be35e8786579d55a40ac274fc8cc63687993a8caca488e8735c0dd682699796152366a4350a95bc4a469e9c2b5d6d7e010d24cc3f589651f08
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 XDG Desktop Portal platform theme
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package provides the XDG Desktop portal platform theme, which makes
+ Qt use native file dialogs on Flatpak/Snap based environments.
 
 Package: qtermwidget-data
 Architecture: all
@@ -5555,18 +6303,18 @@ Description: Wild OS Backup
 
 Package: wildos-base
 Architecture: all
-Version: 0.1.34+r1617
+Version: 0.1.36+r1804
 Priority: optional
 Section: metapackages
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 187
-Depends: kicksecure-baremetal-cli, security-misc-desktop, network-manager, sudo, polkitd, locales, systemd-zram-generator, systemd-oomd, systemd-timesyncd, wildos-zlib-ng
-Filename: pool/stable/wildos-base_0.1.34+r1617_all.deb
-Size: 38264
-MD5sum: 3b44d2c2c4e6dc8aee0866b36a47fea1
-SHA1: 541a87cb45be9b760019e12107ac3891e6098966
-SHA256: e267b8ddf6cb088c2cfa2e392d13b7bb3ee7bf0aa83a92d8ab42bac776317381
-SHA512: a207130e8891edf94cad651d49c6a855cb87c5868e40adf112ea9d24d653a1ba8437e7b48312c553019b7c4b127f8acf24779115d5306bf36c1eafae6b1dea78
+Installed-Size: 189
+Depends: kicksecure-baremetal-cli, security-misc-desktop, network-manager, sudo, login, polkitd, locales, systemd-zram-generator, systemd-oomd, systemd-timesyncd, wildos-zlib-ng
+Filename: pool/stable/wildos-base_0.1.36+r1804_all.deb
+Size: 38996
+MD5sum: 73f7636ac611190fa1b2d7401de6543e
+SHA1: 7053665b99248c477db5fc1f5bf9570d2659076c
+SHA256: 8fa64c3e6327c8d5b3b0723e35ae0cba44da9c7cada967b80c82303569b693da
+SHA512: 7250b95c6ef65bca434e4f8f07cff3486389afca017d1d9a490cdb3e63badc4795ba8eb455bc7e7ac93e05f3ae717f1473eaa648301a25b4ea183d4b79f07974
 Description: Wild OS base system
  Identity and security layer of Wild OS. Pulls in the Kicksecure hardening
  packages (kernel and sysctl hardening, AppArmor profiles, secure time sync,
@@ -5574,20 +6322,20 @@ Description: Wild OS base system
 
 Package: wildos-branding
 Architecture: all
-Version: 0.1.237+r1733
+Version: 0.1.251+r1805
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 93466
-Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.71), wildos-shell (>= 0.1.105), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.5), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth, plymouth-label, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
+Installed-Size: 93564
+Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.74), wildos-shell (>= 0.1.115), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.5), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth, plymouth-label, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
 Conflicts: plasma-welcome
-Filename: pool/stable/wildos-branding_0.1.237+r1733_all.deb
-Size: 42988944
-MD5sum: 157b93e51e6c56f54fc6841b5a7912bd
-SHA1: 9b4b7045410cf6a6952b2c467e641b0a819115cc
-SHA256: ed8349bcb046747bda8ad4100f2485f4ea67dc204e22f76336c0d7423a4843c9
-SHA512: ee31a5820994d367ce6f570b68551fece40d389b650cb637f005c5cfbc8dd5c470e32b1214641c3b6cbd527fd1e5ba3610ce0100d44ea6b718b8dc1683ebedde
+Filename: pool/stable/wildos-branding_0.1.251+r1805_all.deb
+Size: 42996596
+MD5sum: 9eac34bdbaafe2d846894bee6d7e8795
+SHA1: 1999ff8b9560c6c4430d46feb3784079693821ef
+SHA256: 0d13ad74ef7a02c2fd78a6c8ba35f6a83fb313a0fee8f2df48c0fc4352cb7f8b
+SHA512: aff75ed23ed3585608dd65c00f65eb853b73837f522297e412584ab873dbe45ce1304ede5999c64d8581e6f424dbd43b9b6d9915763d5891372489efc1e182b6
 Description: Wild OS look and feel
  The Wild OS desktop as drawn in the Wild OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -5620,29 +6368,30 @@ Description: Driver for Canon CAPT laser printers (LBP2900, LBP3000 and others)
 
 Package: wildos-capture
 Architecture: amd64
-Version: 0.1.24+r1733
+Version: 0.1.27+r1781
 Priority: optional
 Section: graphics
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 2286
+Installed-Size: 2326
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6purpose-bin, libkf6purpose6 (>= 6.0.0), libkpipewirerecord6 (>= 6.3.5), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6waylandclient6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libsane1 (>= 1.0.27), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), wildos-ui (>= 0.1.46), wildos-overlays (>= 0.1.1), kwin-wayland, layer-shell-qt, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, pipewire-bin, ffmpeg
 Breaks: wildos-overlays (<< 0.1.1), wildos-pdf (<< 0.1.4)
 Replaces: wildos-overlays (<< 0.1.1)
-Filename: pool/stable/wildos-capture_0.1.24+r1733_amd64.deb
-Size: 494664
-MD5sum: eddd3688cec40452e7ee4bb49f713a2d
-SHA1: 766c1a7e459cd7964961fb8db26a206226bc12de
-SHA256: c9d66cf00c90407a0117feb47986f1be4e3bce594379f4c9b0bd99ada1eef3d6
-SHA512: 1dc7ef332718bdae00fc1b80f4d4cb5dd12b95c755b88cf3024d8ab1e49c8fb26fea5eb723b0839a5e29313a4439dd8e825df4cd3fc91b4175e8fc444cd2864d
+Filename: pool/stable/wildos-capture_0.1.27+r1781_amd64.deb
+Size: 502940
+MD5sum: c224e0a8d1099bd4c69128ae4799d4dc
+SHA1: 825dbb9a63cf61948a795504e07ce48f7fd930f2
+SHA256: 204565287edbb76a5c9b7036ff90581642e71dc4f1be8600146555d99d8487b3
+SHA512: 2a7b5a78f4f8376657a1fb04688c85d5500e024c8eecb6d02446fab3338a9123571797353047d7ab4ecaa3c205bfb0be905f6fa5fd9a137c085a6dfe04abaf38
 Description: Wild OS Capture: screenshots, screen recording and scanning
  Print Screen and Win+Shift+S bring up the Capture toolbar over a frozen
  screen: take a screenshot or record, of an area, a window, the full
  screen or a freeform shape, now or after a delay. Win+Shift+R starts it
  ready to record.
  .
- Every screenshot goes to the clipboard and opens in the editor, with a
- pen, highlighter, arrow, box, text, blur and crop in five colours. It
- saves to Pictures/Screenshots; recordings go to Videos/Screen recordings.
+ Every screenshot goes to the clipboard and Pictures/Screenshots, and a
+ notification with the picture opens the editor, with a pen, highlighter,
+ arrow, box, text, blur and crop in five colours. Recordings go to
+ Videos/Screen recordings.
  KWin takes the pictures and PipeWire carries the recordings, with the
  sound from the PC and, if chosen, the microphone.
  .
@@ -5673,19 +6422,19 @@ Description: Wild OS Cooler
 
 Package: wildos-desktop-view
 Architecture: amd64
-Version: 0.1.34+r1733
+Version: 0.1.36+r1772
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 2116
+Installed-Size: 2153
 Depends: kio6, libc6 (>= 2.35), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), wildos-ui (>= 0.1.44), plasma-workspace (>= 4:6.3), qml6-module-qtquick, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qt6-svg-plugins, plasma-widgets-addons
 Recommends: wildos-files, wildos-settings, wildos-terminal, kio-extras
-Filename: pool/stable/wildos-desktop-view_0.1.34+r1733_amd64.deb
-Size: 432108
-MD5sum: a24a24daffa3b9bd7d9b60f582ab325d
-SHA1: 2ac95b5e986eb0c6f5a309a7704a2b9d9e3c14da
-SHA256: 5bff80c0c5bda28a3dfd4dd9a5b756fef57c6e8f7ae5235479e5802f5d2f660a
-SHA512: af73f228672d061c00cb66e7a0ccfb013dba5998574d2dd19b8d725113a9a4fd3256af9d57b321152fac18bb2f1b1adb22a0e585c323c765959997a5f22d623b
+Filename: pool/stable/wildos-desktop-view_0.1.36+r1772_amd64.deb
+Size: 446140
+MD5sum: b3c1ac48bc5bd7107e48a99efe51901b
+SHA1: d7bcf743866b9f9621c6a95907cdc4615ad9fc6e
+SHA256: 415bee1111f7334c4674b78c423e22156c608bb89ed6353ec9a01d673f8f4ffd
+SHA512: 62c073dec4bc66e7dc3cc318415d86d509c4119673e55e9d2a100ee23f834a3b14d64e3cf94425baef4a1cb609f52853ec0abbd534a2565be7cdb8eaedbf9d27
 Description: Wild OS desktop icons and right-click menu
  The Wild OS desktop: This computer, the Home folder, the Recycle Bin and
  everything in the Desktop folder as icons down the left of the screen,
@@ -5701,20 +6450,20 @@ Description: Wild OS desktop icons and right-click menu
 
 Package: wildos-desktop
 Architecture: all
-Version: 0.1.72+r1714
+Version: 0.1.74+r1799
 Priority: optional
 Section: metapackages
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 264
-Depends: init-system-helpers (>= 1.52), wildos-base, wildos-branding, wildos-shell, wildos-ui, wildos-desktop-view, wildos-system-dialogs (>= 0.1.42), libpam-u2f, wildos-settings (>= 0.1.54), wildos-protect, wildos-edgewidgets, wildos-link (>= 0.1.1), wildos-files (>= 0.1.13), wildos-store, wildos-welcome, wildos-appbridge, wildos-winmode, wildos-launch, wildos-lighting, wildos-setup (>= 0.1.11), wildos-portal, wildos-taskmanager, wildos-recovery, wildos-startup, wildos-report, wildos-overlays (>= 0.1.3), wildos-speech, wildos-installs, kde-plasma-desktop, plasma-workspace, kwin-wayland, sddm, sddm-theme-breeze, kde-config-sddm, xdg-desktop-portal-kde, plasma-nm, plasma-pa, bluedevil, powerdevil, kscreen, systemsettings, kinfocenter, kde-config-gtk-style, breeze-gtk-theme, pipewire-audio, pipewire-pulse, libcanberra-pulse, wireplumber, fonts-noto-core, fonts-noto-color-emoji, usbguard-notifier, libfuse2t64, python3, python3-dbus, python3-gi, geoclue-2.0, xdg-user-dirs, fastfetch, libqca-qt6-plugins, fprintd, libpam-fprintd
+Installed-Size: 266
+Depends: init-system-helpers (>= 1.52), wildos-base, wildos-branding, wildos-shell, wildos-ui, wildos-desktop-view, wildos-system-dialogs (>= 0.1.42), libpam-u2f, wildos-settings (>= 0.1.54), wildos-protect, wildos-edgewidgets, wildos-link (>= 0.1.1), wildos-files (>= 0.1.13), wildos-store, wildos-welcome, wildos-appbridge, wildos-winmode, wildos-launch, wildos-lighting, wildos-setup (>= 0.1.11), wildos-portal, wildos-taskmanager, wildos-recovery, wildos-startup, wildos-report, wildos-overlays (>= 0.1.3), wildos-speech, wildos-installs, kde-plasma-desktop, plasma-workspace, kwin-wayland, sddm, sddm-theme-breeze, kde-config-sddm, xdg-desktop-portal-kde, plasma-nm, plasma-pa, bluedevil, powerdevil, kscreen, systemsettings, kinfocenter, kde-config-gtk-style, breeze-gtk-theme, pipewire-audio, pipewire-pulse, libcanberra-pulse, wireplumber, fonts-noto-core, fonts-noto-color-emoji, usbguard-notifier, libfuse2t64, python3, python3-dbus, python3-gi, geoclue-2.0, xdg-user-dirs, fastfetch, libqca-qt6-plugins, fprintd, libpam-fprintd, wildos-validity-data
 Recommends: maliit-keyboard, orca, speech-dispatcher-espeak-ng, wildos-mail, wildos-write, wildos-tables, wildos-slides, wildos-remote, wildos-pdf, wildos-capture, wildos-notes, wildos-music, wildos-videos, wildos-archive, wildos-voice, wildos-backup, wildos-terminal, dolphin, kwrite, okular, gwenview, kde-spectacle, kcalc, kpat, plasma-systemmonitor, partitionmanager, ffmpegthumbs, kwalletmanager, kde-config-flatpak, flatpak, brave-browser, keepassxc, print-manager, cups, system-config-printer-udev
 Conflicts: desktop-base, konqueror, kup-backup, lxqt-notificationd, sddm-theme-debian-breeze, xwaylandvideobridge
-Filename: pool/stable/wildos-desktop_0.1.72+r1714_all.deb
-Size: 54892
-MD5sum: 37e1a6dd0d429d19d87f31d99f287e51
-SHA1: 01b1ed77d3522917ff546e60e90f20b2657784ef
-SHA256: 0694a5ffe537d063e66dedbfd6b5ff5ea5bdfd0d2ab836d708428524ce9ae978
-SHA512: 059aa5702c4634e823f07ac445bb86a11bf298eb0c04d542a1a6c05aa657cb07e332cd2f2166eaf560e786d8351966bb19d0a78f60732c97936f97f26b4e9068
+Filename: pool/stable/wildos-desktop_0.1.74+r1799_all.deb
+Size: 55624
+MD5sum: e44023f48e62ac625b039651f6d87a4c
+SHA1: d20d43272014aee07ff2602917f4a8b42e81b1c8
+SHA256: ba6330c8402d6e291e3a60d8af860579948099f7ec177af40c87b31fd1b2d6b5
+SHA512: d0bb7186c265ebf46fba172dee7241023712524ac6d9e1dae45a790680643b8e68cbf157258ab4a967409269a9b7874190d8675e441963de589888f3e58f4531
 Description: Wild OS desktop
  KDE Plasma 6 on Wayland with the Wild OS default application set: file
  manager, terminal, document and image viewers, the Wild OS Store with Flathub,
@@ -5722,18 +6471,18 @@ Description: Wild OS desktop
 
 Package: wildos-edgewidgets
 Architecture: amd64
-Version: 0.1.24+r1733
+Version: 0.1.26+r1754
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 4036
+Installed-Size: 4056
 Depends: libc6 (>= 2.34), libecal-2.0-3 (>= 3.33.4), libedataserver-1.2-27t64 (>= 3.17), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.28.0), libical3t64 (>= 3.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), liblayershellqtinterface6 (>= 6.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), wildos-session (>= 0.1.0), wildos-ui (>= 0.1.71), kwin-wayland, layer-shell-qt, qml6-module-qtquick, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-models, plasma-workspace, plasma-widgets-addons, qml6-module-org-kde-plasma-plasma5support, evolution-data-server-core
-Filename: pool/stable/wildos-edgewidgets_0.1.24+r1733_amd64.deb
-Size: 691648
-MD5sum: 6318001d734566ba8db16c55c4ea42ce
-SHA1: 1d8b0dc2998ea3c1787a2120a0c44db693a574c4
-SHA256: 1843d6be4e111e4c12b1e3cb65416c2d8884a94ed44aa1d9f883b7077aa21373
-SHA512: 0bef37e707741c0b7718905c96d7a5ff5848b54527123c8b6c4a17b4bdb06ad414e2ef31a9a9a5e00b5b02ce2de7a35139bd41b53d7a3fab0ac2f8a06bb7e0b2
+Filename: pool/stable/wildos-edgewidgets_0.1.26+r1754_amd64.deb
+Size: 692696
+MD5sum: 8977562e1de48a5d10399497bc2eee91
+SHA1: d07bb54905671f99f8cdcf0d9a338bd84eccada4
+SHA256: 32a849b0d455ee3332320a40ac0942adebea265dc772baa9f49003b674a8326d
+SHA512: abc73ad107e025414d316a7826e389666a34aeb5a0e6d6c0bb0de3acc5f44ef84b5e134932bc6a7d27eb6a4cee232235cf605189749d78b820d16bf3d8a1bf6f
 Description: Wild OS widgets along the screen edges
  Widgets in stacks along any of the four edges of each display, in any
  mix: down the sides as cards, along the top or bottom as strips. A stack
@@ -5770,19 +6519,19 @@ Description: Driver for the FaceTime HD camera in Macs from 2013 to 2017 (faceti
 
 Package: wildos-files
 Architecture: amd64
-Version: 0.1.65+r1733
+Version: 0.1.67+r1772
 Priority: optional
 Section: utils
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 9734
+Installed-Size: 9770
 Depends: kio6, libarchive13t64 (>= 3.4.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6archive6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.3.0), libkf6i18n6 (>= 6.0.0), libkf6kiocore6 (>= 6.6.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6purpose-bin, libkf6purpose6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libseccomp2 (>= 1.0.1), libstdc++6 (>= 14), bubblewrap, cifs-utils, dosfstools, e2fsprogs, exfatprogs, fuse3, fonts-jetbrains-mono, kio-admin, libimage-exiftool-perl, ntfs-3g, python3, python3-mutagen, qml6-module-qtcore, qml6-module-qtmultimedia, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-pdf, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, qt6-image-formats-plugins, qt6-svg-plugins, qpdf, rclone, udisks2, wildos-ui (>= 0.1.57)
 Recommends: wildos-recovery (>= 0.1.18), wildos-backup (>= 0.1.15), kio-extras, xdg-utils, wildos-branding, osslsigncode
-Filename: pool/stable/wildos-files_0.1.65+r1733_amd64.deb
-Size: 1960356
-MD5sum: 038be20bc325f27e1af7b99019530978
-SHA1: 7e62fc934de2befb921ecb5367713c4d62558532
-SHA256: 978fe77c5a2d74bf71b80037aa24c1082b6ac9dce1346b168c9bf8fd64216f62
-SHA512: 9bebd9f8eb233961892f09199fbc4a87756f9a58090dc37362093715967163e97b13414692aff4ae0cec1bc02631fa0b446bd214dbea5b19d68dce2fd16e5f4f
+Filename: pool/stable/wildos-files_0.1.67+r1772_amd64.deb
+Size: 1972720
+MD5sum: aa51e05ab6177730280cb54d3cbcdcdb
+SHA1: 883a06c76b3966f4a979f93325b2cb3f19589c70
+SHA256: 1403f7e9ff49f78495584c54b5822b23ec79ab4845469a349894ad77ef93a365
+SHA512: 0cc799a700339cafc9edd2e8a5872314d6aa63a504b5e26511b67483a1360198b80ef4ddadb0df7fb9a5c5d761a255f16c30e6d63a1964caae774b7b36a7cfa9
 Description: Wild OS Files, the file manager
  Files is the Wild OS file manager, laid out like File Explorer on
  Windows 11: tabs in the title bar, a breadcrumb address bar, a command
@@ -5819,20 +6568,20 @@ Description: Fluent icon theme, yellow, for Wild OS
 
 Package: wildos-fonts
 Architecture: all
-Version: 0.1.237+r1733
+Version: 0.1.251+r1805
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Source: wildos-branding
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 299
+Installed-Size: 301
 Depends: fontconfig
-Filename: pool/stable/wildos-fonts_0.1.237+r1733_all.deb
-Size: 119244
-MD5sum: 8104b65dfde7efbc0d9b81336c629f30
-SHA1: 1b0988a5d42f5123a50b3c786d2f3edc410db37d
-SHA256: cf4bb4fe03946bff8c484b13f917daed53d05b73d81c952453a84c8f4ba1491e
-SHA512: dd40ef332205f1634abc99a7841cd9e1f165c30a40341d1896b3f84b7f205561c62e78df3e5d88b558eed7b78641328160753cf08d2f566ca0f5cb5cd48ac022
+Filename: pool/stable/wildos-fonts_0.1.251+r1805_all.deb
+Size: 121112
+MD5sum: 7d5be260124fb9675c7cbe688cc1729f
+SHA1: 3573794947ed3d630c2baccdcd534b985163cc1b
+SHA256: eeb67cd4a1645ab1a06eaeaa59451de276966c205baf4ad264965d8880e715ef
+SHA512: 083be5a65beb61045f8daee73249d35a87f5ae0fb73380d2f4e71d4addea1b171b96f65d2210f39fc5776f153cdc97d05702372f7b828a82aee985087b7b3beb
 Description: Albert Sans, the Wild OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Wild OS app, the
@@ -6017,18 +6766,18 @@ Description: Wild OS live session
 
 Package: wildos-mail
 Architecture: amd64
-Version: 0.2.47+r1733
+Version: 0.2.53+r1796
 Priority: optional
 Section: mail
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 17641
+Installed-Size: 17850
 Depends: libc6 (>= 2.38), libcamel-1.2-64t64 (>= 3.41.3), libebook-1.2-21t64 (>= 3.17), libebook-contacts-1.2-4t64 (>= 3.16.2), libecal-2.0-3 (>= 3.33.4), libedataserver-1.2-27t64 (>= 3.45.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libical3t64 (>= 3.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6statusnotifieritem6 (>= 6.0.0), liblitehtml0t64 (>= 0.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.7.2), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), evolution-data-server-camel-providers, evolution-data-server-core, evolution-ews-core (>= 3.56.1-1+wildos2), pst-utils, wildos-ui (>= 0.1.71), evolution-data-server-common, dconf-gsettings-backend | gsettings-backend, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, sonnet6-plugins, fonts-noto-core
-Filename: pool/stable/wildos-mail_0.2.47+r1733_amd64.deb
-Size: 3143656
-MD5sum: 99967a2b177121d4b38d055973189a2e
-SHA1: 3968106eff981a53f7159f3bdd48731ec63b3b8c
-SHA256: 243662d799777cc1397b61209003e297dd4c9a86cc35ca0bb6d4352ad2fb3ae8
-SHA512: 442f432115a4fa88a139f5d965bf6ee47adce7dbd3d5d5e8861af72dc73a4c6a96e829a522e002081957962bd5a6c6b15a1f1ca921c417d7b112d4602587103a
+Filename: pool/stable/wildos-mail_0.2.53+r1796_amd64.deb
+Size: 3189108
+MD5sum: 4f66e81eaaa5d10d7bf08cf6e49a4e7b
+SHA1: 66505c23733ecaee59794bd10f3b457f99e357de
+SHA256: 4fc5439ca03759441b4e29d856f40c3b7c7c80d74cca283b0e45778ad043fca0
+SHA512: f37678a66489d10f48c936be89053be76ef836f3150195092156563867b1e4ea09c138dda74b9f6be1845ad39e7d72552bd14419969d34b648d604ec7673c96c
 Description: Wild OS Mail
  Email for Wild OS on evolution-data-server's mail engine: IMAP and SMTP
  accounts kept on the PC for offline reading, messages drawn without
@@ -6067,18 +6816,18 @@ Description: Wild OS Music
 
 Package: wildos-notes
 Architecture: amd64
-Version: 0.1.15+r1733
+Version: 0.1.18+r1785
 Priority: optional
 Section: editors
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 1651
+Installed-Size: 1833
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2), wildos-ui (>= 0.1.54), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript
-Filename: pool/stable/wildos-notes_0.1.15+r1733_amd64.deb
-Size: 384404
-MD5sum: 30bfe06ed095cb3ba9d3ae1e9096cdca
-SHA1: f74eeb5b8be053c4b1a35d4baa3df194a98d722b
-SHA256: 4944d6274340170d7b19a0b72d706a9112867cf2347d47d1f4520cddfd2bc8f2
-SHA512: 78cd6ead6ec9b178b5f6939b0f40a2ef60701123b4bc1c8e1153ca438433ced83c9216e80c7b0b8a1723de2ff641fe6c2ef706841b933237c499e30539403e96
+Filename: pool/stable/wildos-notes_0.1.18+r1785_amd64.deb
+Size: 420248
+MD5sum: 0882bc2ba97bc6f7cc1f1a7fc5d3e844
+SHA1: 2ee321be58dcf61853f745ad332152040460c56b
+SHA256: 11cce7f463472a6fdb18bfe36bd151d6a624315251a6b845d6640740a66e6380
+SHA512: 3de3a5a226e5f7c8c79656ee946e9543b3b273c43bdfeba2b81d8cdaa62f1e73262badb8eadc40df29c83d798cbb1d61ff6610e67972e49f27ef0eda3dc38b5e
 Description: Wild OS Notes
  Notes keeps notes in notebooks, with checklists, headings, links,
  pictures and tables, pinned notes and # tags, and searches every title
@@ -6139,18 +6888,19 @@ Description: Wild OS pop-ups: clipboard history and emoji
 
 Package: wildos-pdf
 Architecture: amd64
-Version: 0.1.21+r1733
+Version: 0.1.27+r1785
 Priority: optional
 Section: graphics
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 1759
+Installed-Size: 1967
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpoppler-qt6-3t64 (>= 22.11.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6keychain1 (>= 0.13.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libspeechd2 (>= 0.7.1), libstdc++6 (>= 5), wildos-ui (>= 0.1.71), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, fonts-dancingscript, fonts-liberation, speech-dispatcher
-Filename: pool/stable/wildos-pdf_0.1.21+r1733_amd64.deb
-Size: 399900
-MD5sum: 38c5c0a168d63b2595dc5783680489be
-SHA1: 6d826d33917765e30d7c30b5d460fd4a8334e71a
-SHA256: 00a3f91e3c28d630980710a4d277198d7f4d581092c052cb003939a802db59e7
-SHA512: 59fce30f13b8b23772b20cce7e1a032cc11763bfa2519fb1c9632afe4b90c7fa04ec827ff39cab5ad515c82a1622fcc4c27dd6786caeb1b1b612b32463d8c6c4
+Breaks: wildos-speech (<< 0.1.3)
+Filename: pool/stable/wildos-pdf_0.1.27+r1785_amd64.deb
+Size: 441880
+MD5sum: d8aa38563281d0db657ea65e9dda341a
+SHA1: e471e6c41df0cfb5f92e46e92178498cb61ff7f4
+SHA256: 4f3ccf51882d95b7893286cf636fa48f009e8c60ab0b813f5d4c9b6b41aecff2
+SHA512: 02a33501d57c182e12cf886d3e3ff9b4f6905d5941e0319c5ce8fe53e1d9b7056b602f49e28eaa7cf5a757be04acc2499265e9f847c5a6ca9fefebee5158f38f
 Description: Wild OS PDF
  PDF reads, fills in and signs PDF files, on Poppler, the engine Okular and
  Evince draw with. Highlight text, draw and type on pages, fill in
@@ -6258,18 +7008,18 @@ Description: Wild OS Proton: Windows games in Steam, set up the way they run on 
 
 Package: wildos-rdp
 Architecture: amd64
-Version: 0.1.45+r1713
+Version: 0.1.46+r1796
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 1239
+Installed-Size: 1245
 Depends: libc6 (>= 2.38), libfreerdp-client3-3 (>= 3.32), libfreerdp3-3 (>= 3.32), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libwinpr3-3 (>= 3.0.0), qt6-wayland
-Filename: pool/stable/wildos-rdp_0.1.45+r1713_amd64.deb
-Size: 353884
-MD5sum: 7075a97e64107a378237b2dd4ca094f2
-SHA1: e4f81714b36d8ffac0ff4c7c3f3d4041dd5286b9
-SHA256: 5463305bf29aa57af298aef87fc0518fceb2e9791808557879db847a120de949
-SHA512: ac5f963090efc18aa9088101a1ed51bd153c57bdbee116160df820861776b34d2003be22e0d930da52fdde05bd9ef937d238eb50db74dee1d97aa599e4868074
+Filename: pool/stable/wildos-rdp_0.1.46+r1796_amd64.deb
+Size: 354996
+MD5sum: 2d7326ce4d904510a336f121f30cfe02
+SHA1: b4c0be36c288a5cc9d3f284499ad99979363abb0
+SHA256: dfc9e90a4d20e0b2d0882bc9f56fbf3f02d0d4d4050da4c627c89f39b3dc4413
+SHA512: 1c27f6fe845797c0e972959e64da67695fc3965cea0e30b35327d9193c0849922a67e511f037dfd0f7e8153c08e16027abba451cd7ea93fd3e4a1f7d1a628345
 Description: Wild OS window client for Windows mode
  Shows each Windows app from Windows mode as a window of its own on the
  Wild OS desktop, drawn at the screen's own scale, with copy and paste,
@@ -6278,18 +7028,18 @@ Description: Wild OS window client for Windows mode
 
 Package: wildos-recovery
 Architecture: amd64
-Version: 0.1.20+r1481
+Version: 0.1.21+r1804
 Priority: optional
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 1337
+Installed-Size: 1339
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), python3, rsync, btrfs-progs, e2fsprogs, dosfstools, cryptsetup-bin, dracut, grub-common, sqv | gpgv, pkexec, libnotify-bin, systemd, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
-Filename: pool/stable/wildos-recovery_0.1.20+r1481_amd64.deb
-Size: 252876
-MD5sum: e3d98845717c261b23e21c994c0bef61
-SHA1: 8f4c701c9d653f8cafc2a5d7a9623cbacdb97305
-SHA256: 16165d66913732190e2772392812c16663b805b3ac50763a698592b3f888b79b
-SHA512: c438ba744c7df068b6750dc6d4377f9ac0d13ec343f20e2a94dc963dc63183d59f652d749d052d705cf9e8e9c787a3ac48d8857b0da1097863930e8e9c3b5792
+Filename: pool/stable/wildos-recovery_0.1.21+r1804_amd64.deb
+Size: 253360
+MD5sum: d5a766d9128667573a2287599d39c759
+SHA1: 858ddcb968b0afd7c3bea2b170f675a37eb34c2b
+SHA256: 0a8627020a9f8b3b711231d23b4279cf9fd2a951b41b15c2240a85bb11ccd88d
+SHA512: 3f3cc144df525c877e48329d8843404e20913b88c07aca515317c85e99607be4516f8cd25c668907f168196482421127642fc1cd29944b6b98b84a89917935ed
 Description: Wild OS restore points and start-up recovery
  Restore points before every update and driver install, going back to one
  from Settings or at start-up, start-up recovery after two failed starts or
@@ -6331,19 +7081,19 @@ Description: Wild OS Remote
 
 Package: wildos-report
 Architecture: amd64
-Version: 0.1.22+r1733
+Version: 0.1.28+r1785
 Priority: optional
 Section: utils
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 2184
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6archive6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), init-system-helpers (>= 1.52), wildos-ui (>= 0.1.54), ffmpeg, systemd-coredump, pkexec, polkitd, util-linux, pciutils, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript
+Installed-Size: 2569
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6archive6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), init-system-helpers (>= 1.52), wildos-ui (>= 0.1.54), ffmpeg, systemd-coredump, pkexec, polkitd, util-linux, pciutils, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, xdg-utils
 Recommends: wildos-capture (>= 0.1.23)
-Filename: pool/stable/wildos-report_0.1.22+r1733_amd64.deb
-Size: 490772
-MD5sum: 67ae8e2453795545928dcd67f75053c9
-SHA1: 455cf4583d06988783ccb2a9d356c79bbf737ccd
-SHA256: dbe90793e4ec3a2d350ef3531326081b64c59e17a20c222ac79e02d3a4ad1ac4
-SHA512: 664b133942dbcd837f9323e93081a5d2c6f9b6a24a9f79dc6bf1382a5bff1f12254cdbb84e96fbf5f9e082de8f7d04663ce1b4a06f818efa6534d7dcbdaca8f9
+Filename: pool/stable/wildos-report_0.1.28+r1785_amd64.deb
+Size: 550068
+MD5sum: 1ccf8c15f561747bde9fe0b790c0c49b
+SHA1: adc75916661297b235d59ba5050be83ae5287958
+SHA256: c1356ecc990959ce9c6c2643ac79582f92fcd8181790ec69a8c47051acd39903
+SHA512: 8dad5b2386a99dcb936fc2e0ee9dcfa24293a53d6c50b6905220da8a203eee88cdbaa49ad37718c89b669d92c964af7d27c78c6317eecab22879ac49807bb226
 Description: Wild OS Report a problem
  Report a problem writes up what went wrong in Wild OS: what happened,
  when, whether it happens again and a screenshot, with the Wild OS
@@ -6358,23 +7108,26 @@ Description: Wild OS Report a problem
  After an app crashes, a notice offers to report it, at most once per app
  per day. systemd-coredump records which program crashed, never its
  memory.
+ .
+ Wild OS guide in Start opens the help centre's quick guide to Wild OS in
+ the person's language.
 
 Package: wildos-run
 Architecture: all
-Version: 0.3.59+r1724
+Version: 0.3.68+r1796
 Priority: optional
 Section: misc
 Source: wildos-winmode
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 61
+Installed-Size: 62
 Depends: python3, python3-gi, gir1.2-glib-2.0
 Recommends: osslsigncode, ca-certificates
-Filename: pool/stable/wildos-run_0.3.59+r1724_all.deb
-Size: 22168
-MD5sum: e602dd9ed7018b59212a08347c76bf9c
-SHA1: 121fd59b1ac37891bc995dafc261e094f47c8f79
-SHA256: 8dcff3da2a33dce87cbf41a12ae9a84533b03a9119b3c4b2fea159a3048bc5ad
-SHA512: 01e271236f216f119b5c9b51ef12d8851719e96e528d54a48498e0fbd03c22fb2bcd1bf55da839eed0e8088277bf4ce17e06f67dcffc87985cbf7677854dd6c0
+Filename: pool/stable/wildos-run_0.3.68+r1796_all.deb
+Size: 23384
+MD5sum: ad4169410b2864b2cc49e51f0b2f127a
+SHA1: 528c5a77101a697a60a745f411ef58106687679f
+SHA256: 59ed6fa8077d215c7a5a20cda2169b3a574f701764f01cc924909d7ca1631117
+SHA512: 0c5db7a99f93e2eb9179a8592efb0c1521d7867467e518db3d66d455f4b00608d15f96b47d4e721935f332286f8fd046aaa50816c44a942c49f1aa319da7ecd3
 Description: Wild OS handler for Windows programs
  Decides where a Windows program or installer runs: as its Wild OS
  version, in Windows mode, or not at all with the reason why, using Wild
@@ -6401,20 +7154,20 @@ Description: Wild OS helpers in one process
 
 Package: wildos-settings
 Architecture: amd64
-Version: 0.1.254+r1733
+Version: 0.1.268+r1796
 Priority: optional
 Protected: yes
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 52300
-Depends: libc6 (>= 2.38), libcups2t64 (>= 2.0.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6archive6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilsquick6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6screen8 (>= 4:6.1.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkscreen-bin, libpackagekitqt6-1 (>= 1.1.1), libpolkit-qt6-1-1 (>= 0.200.0), libpwquality1 (>= 1.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libsdl2-2.0-0 (>= 2.24.0), libstdc++6 (>= 11), libudev1 (>= 196), init-system-helpers (>= 1.52), wildos-helpers (>= 0.1.0), pamu2fcfg, wildos-base (>= 0.1.10), wildos-overlays (>= 0.1.3), wildos-speech (>= 0.1.2), wildos-fluent-icons (>= 0.1.3), wildos-proton (>= 0.1.0), wildos-desktop (>= 0.1.51), mokutil, nftables, iproute2, python3, python3-gi, gir1.2-flatpak-1.0, network-manager, network-manager-openvpn, systemd-resolved, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtqml-workerscript, qml6-module-qtcore, qml6-module-org-kde-kirigami, qml6-module-org-kde-kcmutils, qml6-module-org-kde-desktop, qml6-module-org-kde-bluezqt, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-kitemmodels, plasma-nm, plasma-pa, plasma-workspace, plasma-desktop, ddcutil, wildos-branding (>= 0.1.205), gamemode, wildos-ui (>= 0.1.58), wildos-shell (>= 0.1.99), kio6, packagekit, pkexec, unattended-upgrades, cups-client, xkb-data, locales, accountsservice, passwd, fontconfig, sonnet6-plugins, hunspell-en-gb | hunspell-dictionary, pipewire-bin, libpipewire-0.3-modules, libglib2.0-bin, cracklib-runtime
+Installed-Size: 53187
+Depends: libc6 (>= 2.38), libcups2t64 (>= 2.0.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6archive6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilsquick6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6screen8 (>= 4:6.1.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkscreen-bin, libpackagekitqt6-1 (>= 1.1.1), libpolkit-qt6-1-1 (>= 0.200.0), libpwquality1 (>= 1.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libsdl2-2.0-0 (>= 2.24.0), libstdc++6 (>= 11), libudev1 (>= 196), init-system-helpers (>= 1.52), wildos-helpers (>= 0.1.0), pamu2fcfg, wildos-base (>= 0.1.10), wildos-overlays (>= 0.1.3), wildos-speech (>= 0.1.2), wildos-fluent-icons (>= 0.1.3), wildos-proton (>= 0.1.0), wildos-desktop (>= 0.1.51), mokutil, nftables, iproute2, python3, python3-gi, gir1.2-flatpak-1.0, network-manager, network-manager-openvpn, systemd-resolved, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtqml-workerscript, qml6-module-qtcore, qml6-module-org-kde-kirigami, qml6-module-org-kde-kcmutils, qml6-module-org-kde-desktop, qml6-module-org-kde-bluezqt, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-kitemmodels, plasma-nm, plasma-pa, plasma-workspace, plasma-desktop, ddcutil, wildos-branding (>= 0.1.205), gamemode, wildos-ui (>= 0.1.74), wildos-shell (>= 0.1.99), kio6, packagekit, pkexec, unattended-upgrades, cups-client, xkb-data, locales, accountsservice, passwd, fontconfig, sonnet6-plugins, hunspell-en-gb | hunspell-dictionary, pipewire-bin, libpipewire-0.3-modules, libglib2.0-bin, cracklib-runtime
 Recommends: steam-devices, systemsettings, bolt, flatpak, cups, cups-filters, system-config-printer-udev, curl, libnotify-bin, xdg-desktop-portal, baloo6, kactivitymanagerd
-Filename: pool/stable/wildos-settings_0.1.254+r1733_amd64.deb
-Size: 7565032
-MD5sum: b0f04a31af0692887d257f944d8d023e
-SHA1: 06c333772cd248c866969277f3b7fc32d9ccc6e0
-SHA256: b653ebe00c596380b080be09040381ceb45e76e274b55f297d0111ba64d9c148
-SHA512: a69f02e1821469e325759437ae91ab035d26ddc0b43eb4eb33549b4b087dee385838d0665c0c07c1afac34bb5bce385de6bd7527f4a98946834414bfcde1bd04
+Filename: pool/stable/wildos-settings_0.1.268+r1796_amd64.deb
+Size: 7702112
+MD5sum: 8dad4fe496be9fef6fa3a866336e7b54
+SHA1: 5e44c12092053bbae388f67d5625b7c2a7f69208
+SHA256: af86acbbf3cd175a3577e6e431f7f34b26a02d3cfc4eb79fadd7f75b9c11ed80
+SHA512: 7fa74a1b95afc92c99a623b7a6b90aab54b5d612415869bdba68156cd8ccd564b05359a6fb2402cd4908458fcb3081e6b309b7f4f37e70c66d2d2c6909e501d7
 Description: Wild OS Settings
  The Settings app of Wild OS, laid out and worded the way Windows 11
  Settings is: system, devices, network, personalisation, apps, Windows apps,
@@ -6473,18 +7226,18 @@ Description: Wild OS first boot setup
 
 Package: wildos-shell
 Architecture: amd64
-Version: 0.1.114+r1733
+Version: 0.1.115+r1749
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 3966
 Depends: kio6, libc6 (>= 2.38), libepoxy0 (>= 1.0), libgcc-s1 (>= 3.0), libinput10 (>= 1.28.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6screendpms8 (>= 4:6.1.0), libkf6windowsystem6 (>= 6.0.0), libkwin6 (= 4:6.3.6-1+deb13u1), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 11), plasma-workspace (>= 4:6.3), plasma-workspace (<< 4:6.4), kwin-data (>= 4:6.3), kwin-data (<< 4:6.4), qml6-module-qt5compat-graphicaleffects, qml6-module-qt-labs-folderlistmodel, qml6-module-qtqml-models, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, wildos-ui (>= 0.1.71), wildos-system-dialogs (>= 0.1.28)
-Filename: pool/stable/wildos-shell_0.1.114+r1733_amd64.deb
-Size: 858892
-MD5sum: 4683f03efc1940632b820d3cc36dc196
-SHA1: 72dd9e10aec80c3ed14d101380b416159c02784e
-SHA256: e4c2215b8a01848dabbe804bf380ad60c7a5e90bd0b4cf7f70156b5117b565c9
-SHA512: 39619f64beeb08502a936aa27277c05975c91e592031724bb70fe16430ab5151c29f6922e21b63a6560b71ceaf7b151af4240b3b8adad18dcdb8bd36e4e94cb4
+Filename: pool/stable/wildos-shell_0.1.115+r1749_amd64.deb
+Size: 859212
+MD5sum: 7dde3fe3e9219fef845b7d3533c88566
+SHA1: 9366a982321c8950877dafc18833e8e460f61913
+SHA256: 31d1fb1b29b1de5f31e9c4d173991f000b1e8696768b09d2a9fb35055d263f42
+SHA512: d54facce650ff17f9aa633cdd681923e4f202b62f01d881e512462cd69555245d8de30ba744bfd1cd05cfaf54aac9ed352e92f6e3476b4d160e1c263d646a69f
 Description: Wild OS changes to Plasma and KWin
  Patched copies of a few Plasma and KWin files, where the Wild OS design
  cannot be reached by configuration:
@@ -6547,18 +7300,18 @@ Description: Wild OS Slides
 
 Package: wildos-speech
 Architecture: amd64
-Version: 0.1.2+r1393
+Version: 0.1.4+r1775
 Priority: optional
 Section: sound
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 69
+Installed-Size: 71
 Depends: python3 (>= 3.13~), python3 (<< 3.14), python3-numpy, libespeak-ng1, espeak-ng-data, speech-dispatcher, speech-dispatcher-espeak-ng, pipewire-bin, ca-certificates
-Filename: pool/stable/wildos-speech_0.1.2+r1393_amd64.deb
-Size: 16820
-MD5sum: 802618bf09ebc52bb336776739008adb
-SHA1: 2368a1a72821007e33d2b8f376c1579c96ad6bff
-SHA256: c8408f9c5ef79d995811d768b6a29b98e0e314de0338688394c481dccc9ad0e4
-SHA512: 8184c72dfa06f72d9c08d634eb6ec93bc26c600c62804db8f001e8ed31b152156ad06a94cb009791952b1df6c8bff6c9d33839213f551913665afdd1a26ef6ce
+Filename: pool/stable/wildos-speech_0.1.4+r1775_amd64.deb
+Size: 17672
+MD5sum: 6dac5104e327ec48fe907774b47b59ce
+SHA1: ee3fa2db09083236da7ef8231729e23a8d536c65
+SHA256: a1f937e3285c881b2160ae3300d3a766269a47de5eb2e9c9dfffb05860226554
+SHA512: daba76e16678be42c28fa836f00c205f44e20322b28acbb40bf296fd9ea8a994182107567ab65504e5250875f2748e802eb383e75beecc75602a13482c86e825
 Description: Natural voices for Wild OS's speech
  Natural-sounding voices (Kokoro) for English (British and American),
  Italian, Spanish, French, Hindi and Brazilian Portuguese, for everything
@@ -6600,21 +7353,21 @@ Description: Wild OS start-up manager
 
 Package: wildos-store
 Architecture: amd64
-Version: 0.1.45+r1733
+Version: 0.1.50+r1804
 Priority: optional
 Protected: yes
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 6815
+Installed-Size: 6971
 Depends: libappstreamqt3 (>= 1.0.5), libc6 (>= 2.34), libflatpak0 (>= 1.10), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libpackagekitqt6-1 (>= 1.1.1), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 14), init-system-helpers (>= 1.52), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, wildos-ui (>= 0.1.54), packagekit, appstream, flatpak, polkitd
 Recommends: wildos-settings (>= 0.1.231), plasma-integration
 Replaces: ganger (<< 0.16.0~beta.2+r1)
-Filename: pool/stable/wildos-store_0.1.45+r1733_amd64.deb
-Size: 1993600
-MD5sum: 10bc8401e72376bf4e600ef2c026e7bb
-SHA1: f50a14914ebd715a8d1541f4094bf88349474e7f
-SHA256: f2954ffb1480420686d9b5796c61423ced4be2b3ccb69e2373906a759c49d92c
-SHA512: d7c51e4a46f120e827a1d3d0fa73871f74e2e79bd7290a6b8ed890e5e3f49c913623dbb1bfeaaf7c5b7fd400d4d1738bc962563eade1d38acbb89abaf34a0b1b
+Filename: pool/stable/wildos-store_0.1.50+r1804_amd64.deb
+Size: 2022176
+MD5sum: 21996ebaa97dfe18cf9bbb96b82a7064
+SHA1: cc1784dfbfb42166b25e50a21bdd91c90b1cdcda
+SHA256: ccee5054170edbdbcbad9fae69a8a74364b8ba810dc98aff2465a0f20ef4db70
+SHA512: 811c9c19d583a42c7140fc48f239562fa3a87ddcfaa3078ac392355339bb914bed0c4788994481f6dd2b9a916e3368c78ae7e6d12e3cf1532f6b1f0107f681ab
 Description: Wild OS Store
  The app store of Wild OS, laid out the way the Microsoft Store is: a home
  page of free apps that replace the ones people used on Windows, browsing by
@@ -6684,19 +7437,19 @@ Description: Wild OS Tables
 
 Package: wildos-taskmanager
 Architecture: amd64
-Version: 0.1.18+r1724
+Version: 0.1.19+r1749
 Priority: optional
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 2885
+Installed-Size: 2894
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libksysguardsensors2 (>= 4:6.1.0), libprocesscore10 (>= 4:6.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 6), wildos-ui (>= 0.1.41), ksystemstats, libksysguard-bin, qml6-module-qtquick, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-qtcore, systemd
 Recommends: kde-cli-tools
-Filename: pool/stable/wildos-taskmanager_0.1.18+r1724_amd64.deb
-Size: 581360
-MD5sum: 28a95c6d3515f5349728ca862d7cf9b1
-SHA1: 0d2c80be6cac6d21b765067baad77073fa5c2b01
-SHA256: 67465fd481dc9099b75d16509bc2147a2e8794bce67c3f03e70ab064eda57499
-SHA512: 69499398f8381481a655e37ff1e8708dfe1ae3c1fb0736f817c000c9ba40cf74ec07d4d34c292f616d3ebd37405fce6aee9e3de07e471fe38c9bcd0022171970
+Filename: pool/stable/wildos-taskmanager_0.1.19+r1749_amd64.deb
+Size: 582588
+MD5sum: cfb9dd109269e60c176e906fe3bd8fa0
+SHA1: 0b9f3de113988da6962102536d085f7bb0506410
+SHA256: dda1c6fb420ccfcfd7095de17c419eff792c71a4052b475458efc1e85befb0bd
+SHA512: c5ca071f059b2380e4a310dcdea3a2af172eac47ff2c1d6002a066ea168aa8bf57d5477552b5587bc4dd502f03cc7ab6e26032bdcba81990da5be3dc9d03d5d7
 Description: Wild OS Task Manager
  Task Manager shows what is running and how hard the computer is working,
  laid out the way Windows 11 Task Manager is: apps and background
@@ -6709,20 +7462,20 @@ Description: Wild OS Task Manager
 
 Package: wildos-terminal
 Architecture: amd64
-Version: 0.1.13+r1302
+Version: 0.1.14+r1786
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 1500
+Installed-Size: 1707
 Provides: x-terminal-emulator
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6quickwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libqtermwidget6-2 (>= 2.1.0), libstdc++6 (>= 5), qtermwidget-data, wildos-ui (>= 0.1.28), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, fonts-cascadia-code
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6quickwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libqtermwidget6-2 (>= 2.1.0), libstdc++6 (>= 5), qtermwidget-data, wildos-ui (>= 0.1.28), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, fonts-cascadia-code
 Recommends: fonts-jetbrains-mono, wildos-branding
-Filename: pool/stable/wildos-terminal_0.1.13+r1302_amd64.deb
-Size: 312376
-MD5sum: 3854aa88f2133655af6a8a01c0723621
-SHA1: acce44deb94ba65f1c10ba267c402b68ccc1bcb9
-SHA256: 7398fb4ec9f083e45b9c5e89111afd7416befa4c4077f2683c80fa7c629951f9
-SHA512: 56ba6d5fc8cd23db021782ddbfa81078a713390a03d5e34446f55d422942d8c198322e0b251eb8586618fdb5d03852fd20d69ea808f60c1d125435050d260d8b
+Filename: pool/stable/wildos-terminal_0.1.14+r1786_amd64.deb
+Size: 352256
+MD5sum: ebff05d519dda92dd2d41c4852786e57
+SHA1: 2debbe7cc7b6149599a1c6f7c5159e6668c431e5
+SHA256: cb249af339409570996a679e8e73bd4138a9dee3c2205f3fd79a05f3ea5dbfa8
+SHA512: 7758a85242e5e1ed6fba074535a0e8e08f8ebfc15ceb50387435b935b457142ef17c34e8b5f508ef38a0833c1c625d3b2cf6c225e6798006dc7c206daae3278e
 Description: Wild OS Terminal
  Terminal is the Wild OS command line app, laid out like Windows
  Terminal: tabs in the title bar with a menu of profiles beside them,
@@ -6733,18 +7486,18 @@ Description: Wild OS Terminal
 
 Package: wildos-ui
 Architecture: amd64
-Version: 0.1.71+r1733
+Version: 0.1.77+r1806
 Priority: optional
 Section: libs
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 5562
+Installed-Size: 5714
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2), qml6-module-qtquick, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, wildos-fonts
-Filename: pool/stable/wildos-ui_0.1.71+r1733_amd64.deb
-Size: 878468
-MD5sum: 0e327bfd0e7a12dd9787fdf2457764f7
-SHA1: 9e3372c931f69d41d3a58348880659d667bd45f1
-SHA256: e231cf2b16248378674bfe37154f2f1443a30e19d0009a50d5a0c0998df65532
-SHA512: dabd2897a72e0be9cf1f86b8f31b945cc506568bceb63b71b6700cbfafda367b5ab76b2f637c91b26bf33a73fb36c89a0378b7705c68cc73ae8eef51f4afa1ef
+Filename: pool/stable/wildos-ui_0.1.77+r1806_amd64.deb
+Size: 906852
+MD5sum: 95620b3953cb5a134daf6c0bb84b6d27
+SHA1: 78528665dda31123edb5af700fc4c87713e7f9d7
+SHA256: a3cf8a70eb9d18582bc46bce67dc17bb1510af3776046c64e600018ff516f868
+SHA512: 3375a7497b18cd17f19a0a532daa55a93d47dc233cd14c23db4147296603b29fbbc543c2a254297db0b63e57eb9fd420b2252c120732a52ed86f067d6ccdbc4d
 Description: Wild OS controls, the shared QML module WildOS.UI
  The buttons, switches, check boxes, fields, drop-downs, menus, tabs,
  title bars, rows, cards, dialogs and icons every Wild OS app, panel
@@ -6756,20 +7509,44 @@ Description: Wild OS controls, the shared QML module WildOS.UI
  title bar (shadow, blur, moving and resizing) and a gallery that shows
  every control in every state.
 
+Package: wildos-validity-data
+Architecture: all
+Version: 0.1.0+r1799
+Priority: optional
+Section: misc
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 56
+Enhances: libfprint-2-2
+Filename: pool/stable/wildos-validity-data_0.1.0+r1799_all.deb
+Size: 21884
+MD5sum: 82d8ccd377f0b6aae2c457fe7efbf8ce
+SHA1: 429def418020f35979ce928a26a462772aacd42e
+SHA256: 41901400b97ec6c2e2b82a60f1220ac5bf3a5548a36a18110686d8f443d65dde
+SHA512: 730db899fd72bbe80165f52cf7830fa59bfe8471affd6858ea875ac4706b2df922c3fa77bfb845f3313d997f4b888fff026756d154e74b078a0c1befbe9282d2
+Description: Data for the Synaptics/Validity fingerprint readers in ThinkPads
+ The validity driver in Wild OS's libfprint drives the Synaptics 06cb:009a
+ reader found in ThinkPads such as the T480, T480s, T580, X280 and X1 Carbon
+ 6th generation, and the 138a:00ab reader in some HP laptops. These readers
+ talk to the PC over an encrypted, paired link, and the driver needs the
+ sensor's command payloads and the public keys it pairs with, which are here.
+ .
+ They are inert on a PC without one of those readers. Nothing is downloaded
+ and no firmware is written to the reader.
+
 Package: wildos-videos
 Architecture: amd64
-Version: 0.1.11+r1666
+Version: 0.1.16+r1785
 Priority: optional
 Section: video
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 1340
+Installed-Size: 1420
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libmpv2 (>= 0.29), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6opengl6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), wildos-ui (>= 0.1.54), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript
-Filename: pool/stable/wildos-videos_0.1.11+r1666_amd64.deb
-Size: 297796
-MD5sum: 308476fa12d5fb120941783a90d6a927
-SHA1: ad3dbb0ca3889966f089249ca6bddf6e9cf8d5ba
-SHA256: 805da4905c9f0e3a18d34792385b3340663db5a192663acc3c22497a0e7d7ca2
-SHA512: b1bf7ef7c779ef7e9f315d4f93e27808a7861ac5355783a6b0dd7f834ead9ab74d60c209ec545f2f0d2b724c6ed0c2af2622dfc9a2f758280739fee20512807c
+Filename: pool/stable/wildos-videos_0.1.16+r1785_amd64.deb
+Size: 315208
+MD5sum: f49048c7313ac213eda759e432d62946
+SHA1: ea52cf74017636ca5cd9d19b97be9c05289b311b
+SHA256: 57b919af7f70921054c4462056386c0c52946ca632f788250c3cd3b96062e805
+SHA512: d6b14c70e0a3d4bdfa7b6343437d22ddb267a0e5d4c5628472a78342d7aa34841acd98eb2a4369ebfad90306c10745aa6442eea65a3eac948e56e1adbcb60a50
 Description: Wild OS Videos
  Videos plays the films and clips on your PC: chapters on the seek bar,
  subtitles from the file or a .srt beside it, a choice of audio track,
@@ -6828,19 +7605,19 @@ Description: Wild OS first run
 
 Package: wildos-winmode-runtime
 Architecture: all
-Version: 0.3.59+r1724
+Version: 0.3.68+r1796
 Priority: optional
 Section: misc
 Source: wildos-winmode
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 19
-Depends: libvirt-daemon-system, libvirt-clients, qemu-system-x86, qemu-utils, ovmf, swtpm, swtpm-tools, wildos-rdp (>= 0.1.44), python3-virt-firmware, xorriso
-Filename: pool/stable/wildos-winmode-runtime_0.3.59+r1724_all.deb
-Size: 13900
-MD5sum: 86514a754c86ce58b23722b598d26eaf
-SHA1: 2316dd7718e43d667fe00661fbf58b75983b8a92
-SHA256: fabfd46edcea8b4cfebedbbee8ffe63aa3f30534049a8407a91e8710fca7cb66
-SHA512: 5319b2bc57016a9a2562e0ec24aba6c5746e83f110e12d115daf57a4e57e7a180cbc3faf6232a31927f0ab0dc169d1a6ea7631f57f436d54f0248a002eea70ac
+Installed-Size: 20
+Depends: libvirt-daemon-system, libvirt-clients, qemu-system-x86, qemu-utils, ovmf, swtpm, swtpm-tools, wildos-rdp (>= 0.1.46), python3-virt-firmware, xorriso
+Filename: pool/stable/wildos-winmode-runtime_0.3.68+r1796_all.deb
+Size: 15116
+MD5sum: ce13fb493ccd95ecb43cb9821f5f8fd8
+SHA1: e3dc7e3bd8d6505ba80b0ce98807b53245c7f371
+SHA256: 1bb902156826445eba5c77e31d4352ea16d4584cc8f0d0adbe3818221cbe2057
+SHA512: e0d6db39ccbc858d3723355aabc11860a521b6ed1049625b190609461836f40bff8b6f0bc0a3934bde170b08a537b3f81d1169aab699ddb127a3b74a84014b04
 Description: Wild OS Windows mode, the virtual PC it runs on
  QEMU, libvirt and wildos-rdp, which Windows mode needs only once it is set
  up. Setting up Windows mode installs this package, so the Wild OS image
@@ -6848,19 +7625,19 @@ Description: Wild OS Windows mode, the virtual PC it runs on
 
 Package: wildos-winmode
 Architecture: amd64
-Version: 0.3.59+r1724
+Version: 0.3.68+r1796
 Priority: optional
 Section: misc
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 4907
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), wildos-ui (>= 0.1.46), qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qt6-svg-plugins, wildos-run (= 0.3.59+r1724), python3, python3-gi, gir1.2-glib-2.0, python3-xlib, python3-pil, libsm6, libice6, dbus, polkitd, nftables
+Installed-Size: 4963
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), wildos-ui (>= 0.1.46), qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qt6-svg-plugins, wildos-run (= 0.3.68+r1796), python3, python3-gi, gir1.2-glib-2.0, python3-xlib, python3-pil, libsm6, libice6, dbus, polkitd, nftables
 Recommends: libhivex-bin, libwin-hivex-perl, libsecret-tools, kdialog, libnotify-bin, wildos-winmode-runtime
-Filename: pool/stable/wildos-winmode_0.3.59+r1724_amd64.deb
-Size: 815980
-MD5sum: 5a2a17aaac280e7eaf483513d3d9fe19
-SHA1: 4e9baf0e8d20366ad157dd4d36fbc456a7002bdf
-SHA256: 867691c8c3b975d5da6570f79e709fe66445ce4580dbbf322a10518caaf9f1c2
-SHA512: 905311bdd19ca75ff9c95224e913c31d1ce41e5d8ee08de3d6056878965848daab6a5ce81fc77fd1c005af10757d6a791dab6988c1faaefff5f9f53962e97d6d
+Filename: pool/stable/wildos-winmode_0.3.68+r1796_amd64.deb
+Size: 826680
+MD5sum: 4cd8d498d51de6f69a94fcbaee893c5e
+SHA1: 942274e73720501a850f78620c1dfc1808e3a6ec
+SHA256: acbf2bcb6e591323c4370cdbe71bea9a120bc1a98ace65216cdcec435c79f507
+SHA512: d5225ec41b4fbc9f812d598ebc5b0a4d2935accc88e820d259cbee1d2c417a97f2e590f80555375d26d497192a904adf2ac1eb5aa3d0fabd15eb75db79e70452
 Description: Wild OS Windows mode
  Runs a real copy of Windows in the background, and shows each Windows
  app as an ordinary window on the Wild OS desktop and in Start. Windows
@@ -6940,20 +7717,20 @@ Description: Faster zlib for Wild OS (zlib-ng in zlib-compatible mode)
 
 Package: winpr-utils
 Architecture: amd64
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Multi-Arch: foreign
 Priority: optional
 Section: utils
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 46
-Depends: libc6 (>= 2.34), libwinpr-tools3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos1), libwinpr3-3 (>= 3.0.0)
-Filename: pool/stable/winpr-utils_3.34.1+dfsg-2~bpo13+1+wildos1_amd64.deb
-Size: 7528
-MD5sum: f52d6df431d6210345ad07d9baf7c1ef
-SHA1: e1175c940f49ade60fe8c11ba995aaf9997cb0c0
-SHA256: dc23d93b388f470ec0f9a78b6723e6ddb53b0a47de306eb6a991ce1c4af525be
-SHA512: 4690cf1a173ef8688790d9af54f362db2cf29f6da99a1afdc3796d40b93d8a703f976714c33feb2d7b22083c43ab186b270c002f28b98fb2ead479b8732bfa8f
+Depends: libc6 (>= 2.34), libwinpr-tools3-3 (= 3.34.1+dfsg-2~bpo13+1+wildos3), libwinpr3-3 (>= 3.0.0)
+Filename: pool/stable/winpr-utils_3.34.1+dfsg-2~bpo13+1+wildos3_amd64.deb
+Size: 7532
+MD5sum: d5c1e3eca3919635b2187cc522daccd7
+SHA1: 034c7ebda85644782268804733ce1581ce89876b
+SHA256: 93721a80123966440b003a573e03297520e67f8e89b5dd920229610a2936a7b9
+SHA512: bc7714e916f530d9c372083a00950b8deef72b490a92452efd1f3bb8a04c3a887ef70307986685601a52895b7b6ee875ed797a3c50a098a764ca22de5a07271a
 Homepage: https://www.freerdp.com/
 Description: Windows Portable Runtime library command line utilities
  WinPR is a spin-off project of FreeRDP which aims at providing a portable
@@ -6969,19 +7746,19 @@ Description: Windows Portable Runtime library command line utilities
 
 Package: winpr3-utils
 Architecture: all
-Version: 3.34.1+dfsg-2~bpo13+1+wildos1
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
 Priority: optional
 Section: oldlibs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
 Installed-Size: 108
 Depends: winpr-utils
-Filename: pool/stable/winpr3-utils_3.34.1+dfsg-2~bpo13+1+wildos1_all.deb
-Size: 82976
-MD5sum: ee4316f9421b631631b0a45db9584f31
-SHA1: 9318f8e674c819e3570ff2699490dbcf4fa56b06
-SHA256: fa4e0f673f539cf8c27b33ac4ceb53bf5b9db9043266fe2a5a30349ce1c8f870
-SHA512: 0fcd3fe8a5d6a16a2b5391ba1ea6955b2db45c490a4fafe88f835eb5816fe3d997772ecefc58ea0d0d68c10a20ce353cc1cdb80d9965bc614c9c34c7d497b764
+Filename: pool/stable/winpr3-utils_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82964
+MD5sum: 55e65181ead35212740d8af1dc2de2c5
+SHA1: c83d5a008290d7837f4e630f6f0e4da0c9ca5502
+SHA256: eea3c0d3412b5d5e76a2a0ebb0e487e9f94067ff338f28462fe047574e4c035d
+SHA512: 6b51dd19e2ca4513c5f043f24227d2fb981a7583621f01faa40dfe6511db86bb47e4ac3d234f1d4ae96e469573f81e2a76fe26488a21085e5153ed515db73676
 Homepage: https://www.freerdp.com/
 Description: Windows Portable Runtime library command line utilities (transitional package)
  This package provides compatibility links for transition from winpr3-utils
