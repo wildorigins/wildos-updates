@@ -2,6 +2,34 @@
  "version": 1,
  "builds": [
   {
+   "build": 1804,
+   "commit": "30ef2a6805cd0e7c7518c6861f0259683b377d28",
+   "date": "2026-12-19T14:10:19Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "A failed start no longer leaves the PC at a bare grub> prompt",
+     "packages": [
+      "wildos-base"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Keeping a restore point you are trying also puts back its kernels",
+     "packages": [
+      "wildos-recovery"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Store Settings drops a file's source as soon as its app is uninstalled",
+     "packages": [
+      "wildos-store"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1801,
    "commit": "1745029f93c608abf1082f2dfcc9cdce1b8e4c18",
    "date": "2026-12-19T13:58:08Z",
@@ -1569,20 +1597,6 @@
      "text": "The Night light page shows a change as soon as you make it",
      "packages": [
       "wildos-settings"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1652,
-   "commit": "3bd33a3977999e9fd5c85a64c7e221d46f83854f",
-   "date": "2026-12-17T16:31:34Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Mail, Calendar, People and Tasks share one look in light mode",
-     "packages": [
-      "wildos-mail"
      ]
     }
    ]

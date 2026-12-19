@@ -6303,18 +6303,18 @@ Description: Wild OS Backup
 
 Package: wildos-base
 Architecture: all
-Version: 0.1.35+r1801
+Version: 0.1.36+r1804
 Priority: optional
 Section: metapackages
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 187
+Installed-Size: 189
 Depends: kicksecure-baremetal-cli, security-misc-desktop, network-manager, sudo, login, polkitd, locales, systemd-zram-generator, systemd-oomd, systemd-timesyncd, wildos-zlib-ng
-Filename: pool/beta/wildos-base_0.1.35+r1801_all.deb
-Size: 38392
-MD5sum: a43029a2aa7535529fb6eece077c8ee5
-SHA1: 32b1f33bdea8fc798a5c1014b67c2e97920fcacb
-SHA256: 0fc9fd0a4e028cbad992f5bc77ec845bc7b5ffc0b67b92ed5a88f3cb6ed2c9b5
-SHA512: 71b449457c8c686f453acec30bca1b23f0f0f9814d57ea7d873ba650d2c871713c79acf3d1b2518db5fa5095ae7b8a6243f4af085ff61124546e26f7f487e36d
+Filename: pool/beta/wildos-base_0.1.36+r1804_all.deb
+Size: 38996
+MD5sum: 73f7636ac611190fa1b2d7401de6543e
+SHA1: 7053665b99248c477db5fc1f5bf9570d2659076c
+SHA256: 8fa64c3e6327c8d5b3b0723e35ae0cba44da9c7cada967b80c82303569b693da
+SHA512: 7250b95c6ef65bca434e4f8f07cff3486389afca017d1d9a490cdb3e63badc4795ba8eb455bc7e7ac93e05f3ae717f1473eaa648301a25b4ea183d4b79f07974
 Description: Wild OS base system
  Identity and security layer of Wild OS. Pulls in the Kicksecure hardening
  packages (kernel and sysctl hardening, AppArmor profiles, secure time sync,
@@ -7028,18 +7028,18 @@ Description: Wild OS window client for Windows mode
 
 Package: wildos-recovery
 Architecture: amd64
-Version: 0.1.20+r1481
+Version: 0.1.21+r1804
 Priority: optional
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 1337
+Installed-Size: 1339
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), python3, rsync, btrfs-progs, e2fsprogs, dosfstools, cryptsetup-bin, dracut, grub-common, sqv | gpgv, pkexec, libnotify-bin, systemd, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
-Filename: pool/beta/wildos-recovery_0.1.20+r1481_amd64.deb
-Size: 252876
-MD5sum: e3d98845717c261b23e21c994c0bef61
-SHA1: 8f4c701c9d653f8cafc2a5d7a9623cbacdb97305
-SHA256: 16165d66913732190e2772392812c16663b805b3ac50763a698592b3f888b79b
-SHA512: c438ba744c7df068b6750dc6d4377f9ac0d13ec343f20e2a94dc963dc63183d59f652d749d052d705cf9e8e9c787a3ac48d8857b0da1097863930e8e9c3b5792
+Filename: pool/beta/wildos-recovery_0.1.21+r1804_amd64.deb
+Size: 253360
+MD5sum: d5a766d9128667573a2287599d39c759
+SHA1: 858ddcb968b0afd7c3bea2b170f675a37eb34c2b
+SHA256: 0a8627020a9f8b3b711231d23b4279cf9fd2a951b41b15c2240a85bb11ccd88d
+SHA512: 3f3cc144df525c877e48329d8843404e20913b88c07aca515317c85e99607be4516f8cd25c668907f168196482421127642fc1cd29944b6b98b84a89917935ed
 Description: Wild OS restore points and start-up recovery
  Restore points before every update and driver install, going back to one
  from Settings or at start-up, start-up recovery after two failed starts or
@@ -7353,21 +7353,21 @@ Description: Wild OS start-up manager
 
 Package: wildos-store
 Architecture: amd64
-Version: 0.1.49+r1796
+Version: 0.1.50+r1804
 Priority: optional
 Protected: yes
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 6941
+Installed-Size: 6971
 Depends: libappstreamqt3 (>= 1.0.5), libc6 (>= 2.34), libflatpak0 (>= 1.10), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libpackagekitqt6-1 (>= 1.1.1), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 14), init-system-helpers (>= 1.52), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, wildos-ui (>= 0.1.54), packagekit, appstream, flatpak, polkitd
 Recommends: wildos-settings (>= 0.1.231), plasma-integration
 Replaces: ganger (<< 0.16.0~beta.2+r1)
-Filename: pool/beta/wildos-store_0.1.49+r1796_amd64.deb
-Size: 2016048
-MD5sum: 19433c3136bb95be68fac7761c7063fc
-SHA1: 9513217f3a60a5e87efae7bc289d519662a5f76f
-SHA256: 8a10ad25b4458c6584a6a0574e86483a93f906ff42764d122e9fb5fac85d6dc8
-SHA512: c872a62bb6d069481b3664574068d63997aef2acf8f9d89ac0eb9ed1acec9a9b5251ccb0e2de013fbe54c30f9e904d00849748cf4d9a8f95d380f8bdc883fed4
+Filename: pool/beta/wildos-store_0.1.50+r1804_amd64.deb
+Size: 2022176
+MD5sum: 21996ebaa97dfe18cf9bbb96b82a7064
+SHA1: cc1784dfbfb42166b25e50a21bdd91c90b1cdcda
+SHA256: ccee5054170edbdbcbad9fae69a8a74364b8ba810dc98aff2465a0f20ef4db70
+SHA512: 811c9c19d583a42c7140fc48f239562fa3a87ddcfaa3078ac392355339bb914bed0c4788994481f6dd2b9a916e3368c78ae7e6d12e3cf1532f6b1f0107f681ab
 Description: Wild OS Store
  The app store of Wild OS, laid out the way the Microsoft Store is: a home
  page of free apps that replace the ones people used on Windows, browsing by
