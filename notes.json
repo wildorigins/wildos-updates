@@ -2,6 +2,28 @@
  "version": 1,
  "builds": [
   {
+   "build": 1808,
+   "commit": "0af8a046169b89ea227eab07d80ee057df82948d",
+   "date": "2026-12-19T17:28:34Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Updates finds and installs Flatpak app updates along with the system's (#332)",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Icons in Mail's Calendar, People and Tasks no longer go missing until Mail is restarted",
+     "packages": [
+      "qt6-declarative"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1806,
    "commit": "d5a642f24e0d31f028240e3f0754bf3b8244e9d1",
    "date": "2026-12-19T15:13:24Z",
@@ -1569,34 +1591,6 @@
      "packages": [
       "wildos-shell",
       "wildos-ui"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1657,
-   "commit": "9a5f0b1713a356f0a3e725dae3bab3a1fae9c2de",
-   "date": "2026-12-17T17:01:26Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Settings lists Windows mode's recent problems, with details to copy and a report to send",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Windows mode says why Windows or an app didn't start, and records it",
-     "packages": [
-      "wildos-winmode"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Reports about Windows mode include its recent launches and connection log",
-     "packages": [
-      "wildos-report"
      ]
     }
    ]

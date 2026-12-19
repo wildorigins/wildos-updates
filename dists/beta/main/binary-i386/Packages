@@ -899,6 +899,76 @@ Description: Qt 6 base documentation
  .
  This package contains the documentation for the Qt 6 base libraries.
 
+Package: qt6-declarative-doc-dev
+Architecture: all
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: libdevel
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 975
+Depends: qt6-base-doc-dev
+Filename: pool/beta/qt6-declarative-doc-dev_6.8.2+dfsg-7+wildos1_all.deb
+Size: 57156
+MD5sum: 8e80d1a9aeb1a3e39379ee8c1db15fee
+SHA1: cb8c88ac15b9b19a19427bd3aed95a7403d447de
+SHA256: 8f753f9f9add6f2ccc3882912e148c0da9a7d8b1c1896437b43cdbc057cf597d
+SHA512: 446d6b86ee0d16cecc80412d2820253da16f9eb6b9054abe058e0e24801b81f677bcedb41862ffd0edb2460e49abfa0ec962439e596a930bb84dc3ab01590434
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 declarative tags files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the doxygen tags files for the qt declarative
+ documentation.
+
+Package: qt6-declarative-doc-html
+Architecture: all
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 38352
+Depends: qt6-base-doc-html
+Filename: pool/beta/qt6-declarative-doc-html_6.8.2+dfsg-7+wildos1_all.deb
+Size: 16067608
+MD5sum: bf936c746255909116e0cddbfb2ea85e
+SHA1: cb48a037e103edad3796cbb86d241cd108ae4177
+SHA256: f87533abc6dfa462223cc00cbfa2eeaaad468457e225964e6e6018960ae8562c
+SHA512: 744bc05e07e2551ac9ab0bdeb538c44af18fcfc93d616d0ec7236dc562f388c129001ddd5f50a3be3ab0e1fa026d27cff9d63f18d67701c1024c960700f17e47
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 declarative HTML documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the HTML documentation for the Qt 6 declarative.
+
+Package: qt6-declarative-doc
+Architecture: all
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 21135
+Depends: qt6-base-doc
+Filename: pool/beta/qt6-declarative-doc_6.8.2+dfsg-7+wildos1_all.deb
+Size: 18927152
+MD5sum: ff4d80d4eb106d3470f43e31351bd582
+SHA1: 920708b9e28dbb389d1858c9c2f6cba47bcdff28
+SHA256: 9f3314bc60a5f4df40b3e91acc6a6366341e33cc30ca3d8365fd67ad0ecdee56
+SHA512: 2ab2d381d6532a792d6a9656fac07da6c5b93e152157ce120e96ac27e77544fe8edac1d9a2016555c9808727ab2a3554dd67e67ef4c09adec2d653f68219807b
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 declarative documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the documentation for the Qt 6 declarative.
+
 Package: qt6-style-kvantum
 Architecture: all
 Version: 1.1.4-3+wildos4
@@ -1220,20 +1290,20 @@ Description: Wild OS base system
 
 Package: wildos-branding
 Architecture: all
-Version: 0.1.251+r1805
+Version: 0.1.252+r1808
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 93564
+Installed-Size: 93575
 Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.74), wildos-shell (>= 0.1.115), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.5), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth, plymouth-label, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
 Conflicts: plasma-welcome
-Filename: pool/beta/wildos-branding_0.1.251+r1805_all.deb
-Size: 42996596
-MD5sum: 9eac34bdbaafe2d846894bee6d7e8795
-SHA1: 1999ff8b9560c6c4430d46feb3784079693821ef
-SHA256: 0d13ad74ef7a02c2fd78a6c8ba35f6a83fb313a0fee8f2df48c0fc4352cb7f8b
-SHA512: aff75ed23ed3585608dd65c00f65eb853b73837f522297e412584ab873dbe45ce1304ede5999c64d8581e6f424dbd43b9b6d9915763d5891372489efc1e182b6
+Filename: pool/beta/wildos-branding_0.1.252+r1808_all.deb
+Size: 42999768
+MD5sum: f5a40981da3325fb4bd8f1676ae20de0
+SHA1: 3d20cb8c8dd184ddfb78751b876a7a809ec98e81
+SHA256: 4c4d577eaf9dba249a41b15c0766f6e31c66798578e99e4b0f7b94bfec3731c1
+SHA512: ddb7a9003b5b086e854add0dea86288503d78784c2c2268da3d5fd46a9be620c2c3c5922fe715bff9d99af8af8642b47ef40cccf1b8c83a6251b62b236959c70
 Description: Wild OS look and feel
  The Wild OS desktop as drawn in the Wild OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -1309,7 +1379,7 @@ Description: Fluent icon theme, yellow, for Wild OS
 
 Package: wildos-fonts
 Architecture: all
-Version: 0.1.251+r1805
+Version: 0.1.252+r1808
 Multi-Arch: foreign
 Priority: optional
 Section: x11
@@ -1317,12 +1387,12 @@ Source: wildos-branding
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 301
 Depends: fontconfig
-Filename: pool/beta/wildos-fonts_0.1.251+r1805_all.deb
-Size: 121112
-MD5sum: 7d5be260124fb9675c7cbe688cc1729f
-SHA1: 3573794947ed3d630c2baccdcd534b985163cc1b
-SHA256: eeb67cd4a1645ab1a06eaeaa59451de276966c205baf4ad264965d8880e715ef
-SHA512: 083be5a65beb61045f8daee73249d35a87f5ae0fb73380d2f4e71d4addea1b171b96f65d2210f39fc5776f153cdc97d05702372f7b828a82aee985087b7b3beb
+Filename: pool/beta/wildos-fonts_0.1.252+r1808_all.deb
+Size: 121264
+MD5sum: 25d0e378308776d176c7213f0aa8ed74
+SHA1: 9a45e164ebc12a1c973bda13b565831602b6cc51
+SHA256: 1096a30f6f880ac7a315f27bea79b4932f219246d3d2fa613b62a5273a338f53
+SHA512: 5f033e3e88e574d4ae4a94cae118303c12c4d5a4d36706b077db52cb8ad216f35b989195867ee858af1381d2b545e148662fbcabd1b860227cc4dae0f9e98833
 Description: Albert Sans, the Wild OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Wild OS app, the

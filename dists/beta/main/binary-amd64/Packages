@@ -2939,6 +2939,29 @@ Description: Qt 6 GUI module
  .
  The QtGui module extends QtCore with GUI functionality.
 
+Package: libqt6labsplatform6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 406
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quicktemplates2-6 (>= 6.6.0), libqt6widgets6 (>= 6.8.2+dfsg~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/libqt6labsplatform6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 95064
+MD5sum: e15750d61161cce489498bceb700be39
+SHA1: d9325cbd19b865f6c63cd4ac2bf094d0de360cf6
+SHA256: 5e91bc225334bb46390a3a99dea18f1804fc1886aabd84c8ed0cc4277143dea2
+SHA512: 751e63160ae9beae23821294883a28cb7b9252ec1d65dc5554ea43bd10515b7175b5ce3b314dee7cfa720670be54c20bbf5f4a61810160c2a24a353345736a55
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Labs Platform library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Labs Platform library.
+
 Package: libqt6network6
 Architecture: amd64
 Version: 6.8.2+dfsg-9+deb13u2+wildos1
@@ -3051,6 +3074,340 @@ Description: Qt 6 print support module
  .
  The QtPrintSupport module provides classes to make printing easier and
  portable.
+
+Package: libqt6qml6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 6543
+Provides: qt6-declarative-private-abi (= 6.8.2)
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6network6 (>= 6.8.2+dfsg~), libstdc++6 (>= 13.1), qt6-base-private-abi (= 6.8.2)
+Recommends: libgl1, libglx-mesa0
+Suggests: qt6-qmltooling-plugins
+Filename: pool/beta/libqt6qml6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 1728132
+MD5sum: ee7f9ff7d732d096cb2ca6cb63b296d0
+SHA1: 1e25e773e937bd9a39e9424006ebd606d18c8ef2
+SHA256: f9b56bf717106a063d8b42de3d87a9401b358c3cbb27a3457b155420c227b2d2
+SHA512: dc483556bc19e44e129a4040697ee1ac6f350c147ad90978293882271c308283a3764c92e9e98539d491c06f5cdef14066b7dccb0bea2c584eb5471e3a1434cd
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QML library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt QML module provides a framework for developing applications and
+ libraries with the QML language. It defines and implements the language
+ and engine infrastructure, and provides an API to enable application
+ developers to extend the QML language with custom types and integrate
+ QML code with JavaScript and C++.
+
+Package: libqt6qmlcompiler6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 2202
+Depends: libc6 (>= 2.32), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 12), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/libqt6qmlcompiler6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 705072
+MD5sum: be7ac2e0339f0178e6680accea18b3c8
+SHA1: 06bfda8dc65b345e6790eebfbec62496405a7b7e
+SHA256: 344d7b77f147fd46ac280ed0d055ae8736768711af76b7d53ffe33d1b16c56a5
+SHA512: 0fb8c67b5db3ad57490f999e09aae4725c142d6a6bcfcbc5d2fac7e093f66238b6d40733d1848441be0d1d1564806dce2d912dca80842b572af8bd643604cdca
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QML Compiler library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt QML Compiler library.
+
+Package: libqt6qmlmeta6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 221
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6qmlmodels6 (>= 6.6.0), libqt6qmlworkerscript6 (>= 6.6.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/libqt6qmlmeta6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 64908
+MD5sum: 5378aed0f20ea31d85517004a23b8605
+SHA1: 245b3119494f785e18784adbe534d8f7cbe820b5
+SHA256: 23fc595e76e40d0a9868cc6f23ca1d3dacc0a994f93ed73502abf9c39797392d
+SHA512: 5fcf1b4b1a63bde7de32362241610ae9f19a626e0b53a867ca024129b14b9b97ae6e9094c6af1a35d383d877d63d64e3015b61c87408bd809a59f9ba6e3f65dd
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QML Meta library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt QML Meta support library.
+
+Package: libqt6qmlmodels6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 937
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.7.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/libqt6qmlmodels6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 275704
+MD5sum: e24e99da76ead17354149198e981b7a6
+SHA1: 35801daccbfa05793dd3fe21dbc909c50cea9bbb
+SHA256: a6f3feb12848e213a859506732ff912c226c342596afa107e34ef2e54aa5a713
+SHA512: 32617e7d7a17ecbc078d33fa6ee52ca5e5069916a52cc033b8323456b371b78fbaeeb1e10dc0349c3c3f95bb1c4bf1adba0272d47c6afcbc472e017022f40877
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QML Models library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt QML Models support library.
+
+Package: libqt6qmlnetwork6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 197
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6network6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool/beta/libqt6qmlnetwork6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 45620
+MD5sum: 895d429899274d0c7df8b631ea4b24f0
+SHA1: d37ec2fce769ad01475341e3b7caec6f6257bac8
+SHA256: 3406a9ef89a3bf77a85ad2bf97ed81a56c7963675689f83fd6d189f07122dd31
+SHA512: 7fdf2a019b3de4de48c0ae306d1c1c18f50988144f8a3a97d068b07c42ad9812ba8f89c171a1021a4dd880d54cc76a465371fe7f8d610e000bb27497798a7a9a
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QML Network library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt QML Network support library.
+
+Package: libqt6qmlworkerscript6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 128
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6network6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/libqt6qmlworkerscript6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 36896
+MD5sum: f2be8c9be3155745c7429f30d6b09dd2
+SHA1: 98ef32ebb514a0ce00a784471b59098b19fbed1a
+SHA256: 6b05ff1727d3af765f0cc55a88422b5e68f978846a27e75bf779126eed74ab06
+SHA512: 94562b9920cb0df02fd43d65cd56c94008e299487690f0c73de9bd14d093dbb8392f42b63317d32a86a9f4b97e601a1ad8d10a22a8542aae35f605ba32425d57
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QML WorkerScript library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt QML WorkerScript support library.
+
+Package: libqt6quick6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 8332
+Depends: libc6 (>= 2.38), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6network6 (>= 6.8.2+dfsg~), libqt6opengl6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.7.2), libqt6qmlmeta6 (>= 6.8.2), libqt6qmlmodels6 (>= 6.6.0), libstdc++6 (>= 12), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/libqt6quick6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 2258076
+MD5sum: 5415b33f5f1cbd98edd3595fe611e933
+SHA1: 40a5e715a986fcac49463cc216c2cbb0152715b6
+SHA256: ee250ab112bedabb2875b449f3890607ea4fab0f4286bd669671031b541eaacf
+SHA512: 1b8a4dd2fcb13459c48df8c0bdbdad17f7a5b805ef2c4602c7c391634795321146dd6764e9ff26be3c182d45f7ef7f575e1fce7d64d944b3ba8b1611e330fdc7
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ Qt Quick is a collection of technologies that are designed to help
+ developers create the kind of intuitive, modern, fluid user interfaces
+ that are increasingly used on mobile phones, media players, set-top
+ boxes and other portable devices.
+
+Package: libqt6quickcontrols2-6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 8906
+Depends: libc6 (>= 2.38), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quicktemplates2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Breaks: libqt6quickcontrols2impl6, qml6-module-qtquick-controls (<< 6.7.2~)
+Replaces: libqt6quickcontrols2impl6, qml6-module-qtquick-controls (<< 6.7.2~)
+Filename: pool/beta/libqt6quickcontrols2-6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 1755112
+MD5sum: f5bdfbb1ebba0a2bf6b1f1d2733ab632
+SHA1: 06d980bc357276d44f1ec0fe668c5ce53909ec71
+SHA256: 9b46bdef0711e844bae8d4e7b0e705f38c927dbe282901ee29176decf51709ba
+SHA512: cd280ca2d6a7fc63a5af4c1eaba171cac039a38f6005284a632983b210db61ab687627c47a3f7630bd384dd40b7177653ca6616695795e1e8dcca13372e18896
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Controls 2 library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Controls 2 support library.
+
+Package: libqt6quickshapes6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 409
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.8.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/libqt6quickshapes6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 133392
+MD5sum: c033ec94e998dfcf10a25df4587323cf
+SHA1: a6274aceddc7fead6ac4e3e55805a2a8f676433b
+SHA256: f8db7db37cb1444570ec69edcc279f3502ad218f5e54ba15db9188a67b4c3b27
+SHA512: 090c3c186778f8942fee0181634f9cf454b3edbd0f850ce7b5162e3d70ce9f85bbe89a69183894287141b7eeac4d2984ea26f161a1d6af20afe542937230b061
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Shapes library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Shapes support library.
+
+Package: libqt6quicktemplates2-6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 2937
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.7.2), libqt6qmlmodels6 (>= 6.6.0), libqt6quick6 (>= 6.7.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/libqt6quicktemplates2-6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 595112
+MD5sum: 212de3ddfe834acadf88812b9078b828
+SHA1: 11f16469f6a9b54fb80efbe72e632ed55ac059f7
+SHA256: 2ca413038210208ff99043d6fbf7804f4e024ce23b5f6b06fb836b35743b5028
+SHA512: a573174fdc30680b09902b84eceaf26a91dc3d877839e6d008a1153af3c534cf168ecf08464f97b1ef57b9797fc259d2e2c64dbbfa3725c50d271694f8d7f3fb
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Templates 2 library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Templates 2 support library.
+
+Package: libqt6quicktest6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 368
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6test6 (>= 6.8.2+dfsg~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/libqt6quicktest6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 114060
+MD5sum: cd754d80e7368c3aa1173c91303130ef
+SHA1: 8025d8369ed2b7b1c16230d47c7c80c2331cc541
+SHA256: be7ac4c7b5b7e872fb2adcf2ec3c62dec71d62bfce0b812d0b26cc37a0c22c1d
+SHA512: d3a16fd0516f3721d064da6cc5f61be97ee927825c5b45d3cd7d0ddf8c9c34a3bd3656d9fc6be641aac4cfaedc89a333548dc8e2f1e0c4a54b5f8f6dd0b15c66
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Test library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Test library for QtDeclarative module.
+
+Package: libqt6quickvectorimage6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 110
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickvectorimagegenerator6 (>= 6.8.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/libqt6quickvectorimage6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 26688
+MD5sum: c4e3c342675b86ca0f43dff62cc99d2d
+SHA1: 0aba6271669612fb2266f9f38c23e00d153e6edd
+SHA256: 376a1e0b2e17dcdd9992ae200b5cdf5e8f08c578a1a17984c8511f25f52d4afb
+SHA512: 5b3fe75994af570e6450372636c0bca3e6091888e2ee8a0a45947d22b987d58458943961b696210ea2598706f6932ae8a8f4edc44a6c0eaec2c59e081ce5115d
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Vector Image library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Vector Image support library.
+
+Package: libqt6quickvectorimagegenerator6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 214
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6quick6 (>= 6.6.0), libqt6quickshapes6 (>= 6.6.0), libqt6svg6 (>= 6.8.2~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2), qt6-svg-private-abi (= 6.8.2)
+Filename: pool/beta/libqt6quickvectorimagegenerator6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 61916
+MD5sum: e5c842e61f4620eaa830fb1f50363c1c
+SHA1: b61301511e52b676d1c4dfbcd5859e02e7e7ea37
+SHA256: be1b235495d24db0945becbae4f55917e10836872893baeebaa31c1aa002ee2b
+SHA512: 80df498bf5ac9a430dee68190f7140573690bb6b659dcd32f07bd393dd78b8d3e2772400ee73154f4fab6c6c7ecb974c106fe8b83987d5242dd5b497dbf9a202
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Vector Image Generator library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Vector Image Generator support library.
+
+Package: libqt6quickwidgets6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 176
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.8.2+dfsg~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/libqt6quickwidgets6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 46952
+MD5sum: ce97e304fae18732037e5e7e3bd006b1
+SHA1: 276ca9d116e456ea42a2017417dd86334958dd55
+SHA256: c815760743b48956a94504d450735c3d1ba2a8529da9b8ad0bf09c8dd7df1c84
+SHA512: 810bfc11b8e3de9d0cb34a6545a54db5ea383cd69b49971d1000360118d44d02ebf68a9d9256fc665b37401473a874157f45e2371f56567d02481da784667187
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Widgets library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Widgets library for QtDeclarative module.
 
 Package: libqt6sql6-ibase
 Architecture: amd64
@@ -5186,6 +5543,52 @@ Description: Qt 6 qmake Makefile generator tool
  .
  This package contains also these platform specifications.
 
+Package: qml-qt6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 146
+Depends: libc6 (>= 2.34), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6widgets6 (>= 6.8.2+dfsg~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/qml-qt6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 43160
+MD5sum: 3bf9bb77d01b8da507e144c9698eb0fc
+SHA1: 418247052456567b0096b7f9e90ba8e218ac407a
+SHA256: 9b3a38e041252034e1a7cd13a1ad7d336fd95cdaf32e553c364bcf6cc94ee3c3
+SHA512: bbf154ce565c0e068c51af4938468798870902dc73b6dc00a434435cdad2601ee7e5347dcf4e2031b4b9adec721c4dd604d9cc8c3ddd82e517e42b0708b7db69
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QML viewer
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the new QML viewer for Qt Quick 2, called simply
+ 'qml'.
+
+Package: qml6-module-assets-downloader
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 73
+Filename: pool/beta/qml6-module-assets-downloader_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 16768
+MD5sum: e57d3a11fc3418aaf5ebbb2f3f4ec4bd
+SHA1: 14aad935a805a963eff76a31474c62c48f60547c
+SHA256: 4c0f056251b6a692797d6950a66dac2fbc60afe77eb91c5d9b2d552bd4a23519
+SHA512: fdd66b08e730884393c1048e18d6349ff72b863ccea04998c34148f9b72b089b1b5d6ec7c532dd187bcebf2e2c05881336ba2e3ba2887803ce7f0ba7a5bd5aa1
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Assets Downloader QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module contains QML types related to the assets downloader.
+
 Package: qml6-module-org-kde-ksysguard
 Architecture: amd64
 Version: 4:6.3.5-1+wildos1
@@ -5229,6 +5632,704 @@ Description: KDE's Pipewire libraries - QML module
  Components for rendering and recording PipeWire streams using Qt.
  .
  This package contains the QtQuick module.
+
+Package: qml6-module-qml
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 187
+Filename: pool/beta/qml6-module-qml_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 28336
+MD5sum: cdf14285fefc1b1d16f982a931323dbb
+SHA1: 547156404b58765bf5d9add2fb9a6c81d901cdaa
+SHA256: 6bc84bf1ae477f893eb06ec55032138424cef61694bb770e97d935e12be8438b
+SHA512: bdbed65448b60f825cee7435b37c91b1376418ccb914154dec699767205f37415300f4c57c8c1c90fc5230bdbcd2e50e5b3e0b63a7407ceb3bf6ecad6e939025
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module contains the base QML types.
+
+Package: qml6-module-qmltime
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 52
+Filename: pool/beta/qml6-module-qmltime_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 13340
+MD5sum: 6460c85291314c6439596c388506ff40
+SHA1: 4dd637a5baaf40666955b3ae63423a05901bf20d
+SHA256: 4cb226a92678df472a393dab8f7cc8615de4e208cc20d4fbd1bbce39e38c6b00
+SHA512: f994c0ea5aa1f4f72969c95da1cbeab4f36e6de0bfaa3a6e72c95ff330a44036120664939c2b83968cb9125df2db6c8ada2a8db91b7c9f045aaefddbd7a8cffe
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QmlTime QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module contains QML types related to timers.
+
+Package: qml6-module-qt-labs-animation
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 133
+Depends: qml6-module-qtqml, libc6 (>= 2.4), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Breaks: libqt6labsanimation6
+Replaces: libqt6labsanimation6
+Filename: pool/beta/qml6-module-qt-labs-animation_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 28844
+MD5sum: 8b9ea6a9ec41326c10451ca25ad97756
+SHA1: a0a37965cd27c95741870e5361c73673bd3f786b
+SHA256: 191439c5ba4d62a04d0608504e98b8ad2c7e79f0e62fd36b5e898fd2e32b2fdd
+SHA512: ec9ccde07fa0708650d389ebbb35c07cf68872229d53f13cb11d481b5097ceb835203a2f1f14b66633faead34838f0005810fc1b88134a0c8b8b00445ff4122b
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Animation QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module contains experimental QML types related to animation.
+
+Package: qml6-module-qt-labs-folderlistmodel
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 193
+Depends: qml6-module-qtqml-models, libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
+Breaks: libqt6labsfolderlistmodel6
+Replaces: libqt6labsfolderlistmodel6
+Filename: pool/beta/qml6-module-qt-labs-folderlistmodel_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 46756
+MD5sum: f5809c1d444cde95dd42b1c245baa7b7
+SHA1: 2e6abc31ae8eec2350f7a742b335e58fb170809d
+SHA256: 5a510f4c9f0968a5765c4184c3b5973c4d6f1be7e3cc4d744879d16b5b90eb4f
+SHA512: 958ce047077e47353dfe64c672c1c26f2ec922187ed1fd8ba9944b73734c8f061d7c8648f7a9986af50deb4e7ab926ddc2b49ade69714a5325e3af5eca05ada9
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 FolderListModel QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The FolderListModel provides a model of the contents of a file system folder.
+
+Package: qml6-module-qt-labs-platform
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 113
+Depends: qml6-module-qtquick, qml6-module-qtquick-templates, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6labsplatform6 (>= 6.8.2), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool/beta/qml6-module-qt-labs-platform_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 20184
+MD5sum: 7bfa74f550fcbf448844c5ac023ed279
+SHA1: b373731165d79b884a15038a534deea6a440d330
+SHA256: 409d410875ca7fa1539e6c08c957f931d0152fe7a1c9ced9db7d97a69eeaa281
+SHA512: e726ba8791708430283d8996cc367f453dadffb593382776c382f034b925e98ac2098f1db778b3ab34a5f745220879e9099e6d6fc986ca8569c48af75e6f3df5
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Platform QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The experimental Qt Labs Platform module provides QML types for native
+ platform extensions.
+
+Package: qml6-module-qt-labs-qmlmodels
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 286
+Depends: qml6-module-qtqml-models, libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6qmlmodels6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2)
+Breaks: libqt6labsqmlmodels6
+Replaces: libqt6labsqmlmodels6
+Filename: pool/beta/qml6-module-qt-labs-qmlmodels_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 72748
+MD5sum: adbaaf740976b5935ba162a5aef87049
+SHA1: 851ee4b39ee281a9c1fb25ab41af3d8fa9896493
+SHA256: 33ba807cfc2b55fde3a6001a99424f018f876c84c846265cdac190558d7e6944
+SHA512: f4ef581932de00512c2f3517952603dc8ad68ce6cf2d7c07154ec842f148776d04a1906edb610b1fd79d536c4e2e504bd0e714e2a58ab40d52ce5575c6da77d9
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QML Models QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module contains types for defining data models in QML.
+
+Package: qml6-module-qt-labs-settings
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 131
+Depends: libc6 (>= 2.4), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
+Breaks: libqt6labssettings6
+Replaces: libqt6labssettings6
+Filename: pool/beta/qml6-module-qt-labs-settings_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 32240
+MD5sum: d303cca653154f833cdad56ab019b737
+SHA1: 9d62e916e55ee546aa2c0e6a957ffe06565489e4
+SHA256: f8419d365212f47cb043faabf0bfb133d8f15749cf7f7533650e4d79ea1c7178
+SHA512: 39d1838a669543c348be00e826ab872f36dedf2c40f0b850dde17f8e6625a07eeb7fd8bb0b74a101522004f4ac9e9a76530d61055da63cf25d0986b5106bd57a
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Settings QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module provides persistent platform-independent application settings.
+
+Package: qml6-module-qt-labs-sharedimage
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 126
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Breaks: libqt6labssharedimage6
+Replaces: libqt6labssharedimage6
+Filename: pool/beta/qml6-module-qt-labs-sharedimage_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 29384
+MD5sum: 58d7f9f853384ceabae8c7e3e1150a02
+SHA1: cc65be64a7d3079e0de07b9f470a24dbe4893ca6
+SHA256: 8bc7f5b05f0992ac5e14f0a57aa424e48e7962192cb4e88de9233b586773cd1a
+SHA512: 0bb9c33844c3c9f7b1641c0aa804a3156f6015c6fc3ff4cc3549e0cf77f4e80651b7745edd2339af405da183ede1f70d2e325a03c5ff9d5ea5c4a23510a55c1d
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Shared Image Provider QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This module provides functionality to save memory in use cases where several
+ Qt Quick applications use the same local image files.
+
+Package: qml6-module-qt-labs-wavefrontmesh
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 128
+Depends: qml6-module-qtquick, libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Breaks: libqt6labswavefrontmesh6
+Replaces: libqt6labswavefrontmesh6
+Filename: pool/beta/qml6-module-qt-labs-wavefrontmesh_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 30852
+MD5sum: 04dadd834589c354ebceea029a69e0d9
+SHA1: beddb454a9f59283c7cdaa916fb55c339befffc5
+SHA256: 3383899c62b444dbc82f144e28474a2f4b0e6c9256ab5a1313204a65966227ea
+SHA512: bf6f4ede5395850307e6a5f80e32d5f84ef2b69096cf11c0ac471814e7fa8a910a8ff106d76a84a8354faa5caf1976645b43277a3eb8778e450741274f5dfae3
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 WavefrontMesh QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module provides a mesh based on a Wavefront .obj file.
+
+Package: qml6-module-qtcore
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 239
+Depends: qml6-module-qtqml, libc6 (>= 2.4), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
+Breaks: libqt6qmlcore6
+Replaces: libqt6qmlcore6
+Filename: pool/beta/qml6-module-qtcore_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 52180
+MD5sum: a348303e839d1628afbcdc8a227dfdfa
+SHA1: 72fa12a02a0f6d6bdd110af3b72e4f548233a2a1
+SHA256: 7edb0d65ecf25ed63d9f046781f6cc33f0a94d75b78b3d68b9a1924a399bd953
+SHA512: fadcc31cecfa386145d45c93834826c61e5cc2e29403663b1354b2f3c76ee2f5e3dbe7da9faa17208094182b9843604cf5c189bf3b931ee1341494fd7d28cf99
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QML Core QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module provides access to the standard system paths.
+
+Package: qml6-module-qtnetwork
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 87
+Depends: qml6-module-qtqml, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6qmlnetwork6 (>= 6.7.2), libstdc++6 (>= 5)
+Filename: pool/beta/qml6-module-qtnetwork_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 18952
+MD5sum: 14980bc485d25387871f2e187d24147b
+SHA1: 82602d99aa631b8ef429a485aae5ea51be80db6b
+SHA256: c96a6176fd73c30223adfd2822e7feaa899a2c9f79d1c1b0613d337a9386562e
+SHA512: 1d04a6a46b4c8d1f934904b4953e571d2b04426a9d622d1acdccea7939d9e54cc946d4c6ff971f5a423a1dd68f71027d617f0bd592ac71d4a538985e19a9ea35
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QML Network QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module contains the Qt Network QML module.
+
+Package: qml6-module-qtqml-models
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 121
+Depends: libc6 (>= 2.2.5), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6qmlmodels6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool/beta/qml6-module-qtqml-models_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 20128
+MD5sum: 93beec4ce710c7c49a6675214db15b2c
+SHA1: f2726a4b3fbedcdd40121c7e93168106de70c6cc
+SHA256: ee42a1872b0bfe22ce02b0d00257ae4d69a4c992395dfd7480866eac089fdfca
+SHA512: 55b80e03001e5b0eeb396cae43f86bf86a1f51d630154f884efa51b34315527f8be81e899af9f5607daa68d0b5ed91f2c9c9fe92a17af7fafab3b7b0646b3069
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QtQml Models QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Models provides types previously found in Qt Quick module.
+
+Package: qml6-module-qtqml-workerscript
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 73
+Depends: libc6 (>= 2.2.5), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6qmlworkerscript6 (>= 6.6.2), libstdc++6 (>= 5)
+Filename: pool/beta/qml6-module-qtqml-workerscript_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 16692
+MD5sum: c39362a2166e837d6415152668f19d08
+SHA1: 96dbdab726278162e9c6a267949defedb1e7fe66
+SHA256: 20adbbefae162d4a114249551218734d6048599ca888529ddd5a515e4de0c3de
+SHA512: 15ac952fa3d3f2cc6f41135a608e998ced83c34c7cc15aeb05ae7f75ba1fa8619427d28c3a580d90f2bfc39a37e80de72beeb542859c69bfe08d90fc49a37cca
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QtQml Workerscript QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module contains types for using worker scripts.
+
+Package: qml6-module-qtqml-xmllistmodel
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 214
+Depends: qml6-module-qtqml, libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6network6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
+Breaks: libqt6qmlxmllistmodel6
+Replaces: libqt6qmlxmllistmodel6
+Filename: pool/beta/qml6-module-qtqml-xmllistmodel_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 56292
+MD5sum: c21cfcb947080a1cc45b1cb39ea2f5dd
+SHA1: 94a3167220a334410292326a288f063273bf93a7
+SHA256: 290b4d918c9d5fc7dda9a48c5c35309fa261ef1ad8f941a0ddae7ceb7b786091
+SHA512: 4e50d1f8c028dabf2437777d82080c9dfa07accda35e59d255dd8012efda544efd07ef99b84a6484d6d983be139dccb5af579cf0883071019ad642085635c9ca
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QtQml XmlListModel QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module is used to create a read-only model from XML data.
+
+Package: qml6-module-qtqml
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 77
+Depends: qml6-module-qtqml-models, qml6-module-qtqml-workerscript, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6qmlmeta6 (>= 6.8.2), libstdc++6 (>= 5)
+Filename: pool/beta/qml6-module-qtqml_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 17324
+MD5sum: 8be20ea0e9ccdbce8178ac75e86d6b42
+SHA1: 36dc93017fb8447f4f26e338a5f5bf2aa9180b37
+SHA256: 42e6af72b9c8d42cc5bd3af678a4839581c1e50cd5a5698ffac5162fe2895a82
+SHA512: 4a890a84acc5791895b57735b2c70cbf4c9956c0c7fc65a4d43ba366530bf3ee6b07137ca5a3fa564d81678f5ecadc3c89c5f4fb51491fe2eb69874d480b45db
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QtQml QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module contains basic QML types.
+
+Package: qml6-module-qtquick-controls
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1322
+Depends: qml6-module-qtquick (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-templates (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-shapes, qml6-module-qtquick-window, libc6 (>= 2.4), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Breaks: libqt6quickcontrols2impl6
+Replaces: libqt6quickcontrols2impl6
+Filename: pool/beta/qml6-module-qtquick-controls_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 102612
+MD5sum: ccad281e7f4c76e6badff167f2add3a9
+SHA1: ed0594d75e1ee4f934e0dfdda231401ed1a25df7
+SHA256: e739857d81dd9b86a96612899ac8c33a8269a98cd8997ef13e6d75a89a43e8d3
+SHA512: 33b28714ccb1773b064c18de9dcd78c05893e3781c355a950a4a2cf810d6150a3721f86bc514c1b77bc61959d5fa3dd86c0abb3aa32b1d880fa61cfd6acfe519
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Controls QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Controls QML module.
+
+Package: qml6-module-qtquick-dialogs
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 2935
+Depends: qml6-module-qt-labs-folderlistmodel, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.7.2), libqt6quicktemplates2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Breaks: libqt6quickdialogs2-6, libqt6quickdialogs2quickimpl6, libqt6quickdialogs2utils6
+Replaces: libqt6quickdialogs2-6, libqt6quickdialogs2quickimpl6, libqt6quickdialogs2utils6
+Filename: pool/beta/qml6-module-qtquick-dialogs_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 495308
+MD5sum: 4538bceacc16def1d42b01fb62beb3eb
+SHA1: f872f9b83b43479beb36a63b27ced6177ab71abc
+SHA256: 47cbb1d5de24602e3b0218a71f86e26f3b81a269c2fbd761e1e28d7c020c0430
+SHA512: 28ecdc9d716d9a700ab9b5df0ed6ad892983ba30a54f4a238ccd3e23bb339e407157a91a6c51ff7d894bc64620e58f5575dfe0341c56b69cdfb6e7de05ae8931
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Dialogs QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package provides various dialogs that can be used in Qt Quick.
+
+Package: qml6-module-qtquick-effects
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 390
+Depends: qml6-module-qtquick, libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Breaks: libqt6quickeffects6
+Replaces: libqt6quickeffects6
+Filename: pool/beta/qml6-module-qtquick-effects_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 232376
+MD5sum: 272b657bae859bad50d77e4b371a0524
+SHA1: 83a511064ab5edca1b0919851ed0ff097fec467d
+SHA256: f843167812c8f4f1766ff89ba3c12b6e4fb315690636388792cd48e64c34303f
+SHA512: 14a2669f29e54880b455b1327c3445c7f4d3fa8dd6e342edb25431ef8c77c41584a2b0e1bde40bceda58e1d9fe3e35f3f50781b4921c02d958f94eafa739247f
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Effects QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package provides various graphical effects for Qt Quick items.
+
+Package: qml6-module-qtquick-layouts
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 365
+Depends: qml6-module-qtquick, libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Breaks: libqt6quicklayouts6
+Replaces: libqt6quicklayouts6
+Filename: pool/beta/qml6-module-qtquick-layouts_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 79600
+MD5sum: 1083c75e5f7ee0fd94cd8a1ec94114c3
+SHA1: 6523aefafd0a7e81617307a37395afd0dc61665b
+SHA256: 725e8e9365aa02eae21681d855cab6cad17c7a1dd6a9d0d86f91c54696133750
+SHA512: aa6bdd98d73abcf8b5e73b4ba53623210764d42cab44b10f2f14f771422451fd71bb9cda39e34d1347a8b134c016c1eb63a584c37208041c1b437afcf2650490
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Layouts QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt Quick Layouts modules provides a set of layouts that can be used to
+ build complete interfaces in Qt Quick.
+
+Package: qml6-module-qtquick-localstorage
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 133
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6sql6 (>= 6.8.2+dfsg~), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2)
+Breaks: libqt6qmllocalstorage6
+Replaces: libqt6qmllocalstorage6
+Filename: pool/beta/qml6-module-qtquick-localstorage_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 31688
+MD5sum: c0fb0d3c22e90d26762d6481ef33eceb
+SHA1: 6e9331b97b46a813dc7b2acdc0a2117228fdd202
+SHA256: 4748766ffb26eef38dd4ecdea177bd2e1e6b95c411f14a541e09cd83aa70841b
+SHA512: b86ffb9c3c36da9bb9aa5c85e4fad0052b0e5b63fbfd08754d2f92d0688e9f69d170b8b98104fec2e5f86479590a7a1741b3310267242db62bdf361975828c5e
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Local Storage QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This is a singleton type for reading and writing to SQLite databases.
+
+Package: qml6-module-qtquick-nativestyle
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 947
+Depends: qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, libc6 (>= 2.38), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6quicktemplates2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/qml6-module-qtquick-nativestyle_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 204424
+MD5sum: b3002b16a534f105c548fe69b345f8d8
+SHA1: 4936e76117fa1ba86829a791717bb19e5fd2989a
+SHA256: 8b8d37161affc86ed3440d2945752416e2956a5c8e27db2de8d2017c251fc636
+SHA512: d36ab35d7b8e06e458649b0cfb9c6207779b4dd19c3d7a6fdf1511a5c2eb2bcde1387bbd05916df8e025a2af924553ff56ea60499fe4cf9d638b4beafca1ea21
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Native Style QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package provides components to let controls appear in a native style.
+
+Package: qml6-module-qtquick-particles
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 862
+Depends: qml6-module-qtquick, libc6 (>= 2.35), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.8.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Breaks: libqt6quickparticles6
+Replaces: libqt6quickparticles6
+Filename: pool/beta/qml6-module-qtquick-particles_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 253440
+MD5sum: a26f5173d34c78f5dce35751ddb714ca
+SHA1: f35d74b39b0a91911755c300c964f45815ddef3f
+SHA256: 8f8b99bee311fac8dd643a26c5b24bd9245f072796df396e17efd54326b9fb90
+SHA512: 863fec925de8ceaf7fc8775d3cbcde52f5f25b413b021fc36a28db31e86ec1525cd9d5d98b298996f6cb7f6ad8b50c05f2434eb9bff06a1dae3a1097e8c62060
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Particle QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module contains a particle system for Qt Quick.
+
+Package: qml6-module-qtquick-shapes
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 88
+Depends: qml6-module-qtquick, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quickshapes6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool/beta/qml6-module-qtquick-shapes_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 18436
+MD5sum: 69560b256bd3b65c4e103521db2e1ca0
+SHA1: 6d900357950c2b8d525948bd578b8b0feca53dca
+SHA256: 26cb6e3b4cbeb7b1ca37f8892852d37821dd90ba8ff20a2ab23e54d2ddf88155
+SHA512: 60fe33600383418b30d862117995b0ed51c47cffc5ae561f36740abc62c634074a8163f3d9a3449443a4f7957fa8a9302c5a2c2769e247bd87c894b8f71f0051
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Shapes QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Shapes plugin allows adding stroked and filled paths composed of
+ lines, quadratic curves, cubic curves, and arcs into Qt Quick scenes.
+
+Package: qml6-module-qtquick-templates
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 315
+Depends: qml6-module-qtquick, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quicktemplates2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/qml6-module-qtquick-templates_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 31360
+MD5sum: 88b26eae8396c1f453e1300d4c02f450
+SHA1: f4ae2e49004f384dc3fb1c1d9d726114243dd88e
+SHA256: 99c6e95d250208da8e487d9479fdbe7c2164d532ef6d30c3b257806b65e80163
+SHA512: c466512bd05d592dad6592d08b59a7a77b47c08ab8d91a2720ded5ecc83e3b523f4420f8937b3715ec804df8d4207d9a44116689d1debc46b9da99d81a3c506a
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Templates QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Templates QML module.
+
+Package: qml6-module-qtquick-tooling
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 105
+Depends: libc6 (>= 2.4), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool/beta/qml6-module-qtquick-tooling_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 24604
+MD5sum: 595d3fc9fae59e3c06907438dcc4f748
+SHA1: 6ef068c8b8083ca2a5ef11ca7e049b609bb7e7c2
+SHA256: eecb95b7fd01c2bfe12437faf6066ff25cc02555c1527b2a723ca7f96bd9c82b
+SHA512: fdbdcc0c7a983d52f4aafe9b116ff23844bd4490fef7f0b2240c02bfe6faeee952bfd91be20e6311bba135f6f901f651c7dce36fc723d84832cb7d11400e8a70
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Tooling QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Tooling QML module.
+
+Package: qml6-module-qtquick-vectorimage
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 73
+Depends: libc6 (>= 2.2.5), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quickvectorimage6 (>= 6.8.2), libstdc++6 (>= 5)
+Filename: pool/beta/qml6-module-qtquick-vectorimage_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 16784
+MD5sum: 6ce4f0da46975f724edeb72d06c225bc
+SHA1: 3b8f87502e80509c0e59304c028bb0e4b4644575
+SHA256: baf54265e96819d56e443ae02c9e010ec3afe466ef67ffeb788688aeac3d9b39
+SHA512: 38651331087d1fec5e48cccd4f3af95c0ea4a84e38ecf38d9dddb8497d17616c43965e0f15cc5b056153d41f9ea56755c543d19625d6dd6e28de780557bb87a8
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Vector Image QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Vector Image QML module.
+
+Package: qml6-module-qtquick-window
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 72
+Depends: qml6-module-qtquick, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool/beta/qml6-module-qtquick-window_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 16820
+MD5sum: 11f56bab6dc4d846c870ea306d6392d3
+SHA1: b99265b3d3c3f356390a96d7789bb8c8c572431f
+SHA256: 238842af87a564f319bc7b31ca71c23aa7615e81dae04807b50cb50521c79a24
+SHA512: d425b4796da105852367734a79d4c6493970aab407cdab70d7df91222c8d98d5994c4d0c6d5e8ed81da59fdadc3e71b3a312dcd01f2a209883df78f5f39499dc
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Window QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This QML module contains types for creating top-level windows and
+ accessing screen information.
+
+Package: qml6-module-qtquick
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 598
+Depends: qml6-module-qtqml, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool/beta/qml6-module-qtquick_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 56460
+MD5sum: bc2820c44da2869ed89b4501b841edae
+SHA1: 0c8ee919f51ccd4a9725a886de6aefe59ba720a5
+SHA256: 35b1e7419bcdfb3a734c28c1f3523eaccad97e6506d7054c2ee44985f64c0163
+SHA512: 93dc93d8b7acc339efa0c9f496ac4938b2ea709d44b1a6026e710be33d80d7c430768399318fbe785dd2399b5b250684da60c5deebce6cf53f8f0d0c0807c5e4
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+  This package contains the Qt Quick QML module for Qt Declarative.
+
+Package: qml6-module-qttest
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 178
+Depends: qml6-module-qtqml, qml6-module-qtquick, qml6-module-qtquick-window, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quicktest6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool/beta/qml6-module-qttest_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 34912
+MD5sum: 2f9de293699b5834546d01f33660a624
+SHA1: e7c26b0acefcff82e5c9845eb088b935d1375a3a
+SHA256: 73e51e679c92a5d3af530e51f512337a1c746d9d91c309794d927409bc9faca5
+SHA512: 7f576594dbd364964926ddf47770d298ac6031e2f8f96b8ae59e9020bb3139a52ebf4a6c49c9e1f5def20da9f65b5d43462bacd8325dbe727b813bb777e2d70f
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick Test QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Test QML module for Qt Declarative.
 
 Package: qml6-module-qtwayland-client-texturesharing
 Architecture: amd64
@@ -5277,6 +6378,30 @@ Description: Qt 6 Wayland Compositor QML module
  .
  The Qt Wayland Compositor modules provide QML types that can be used to
  create custom display servers supporting the Wayland protocol.
+
+Package: qmlscene-qt6
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 101
+Depends: libc6 (>= 2.34), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.8.2+dfsg~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2)
+Filename: pool/beta/qmlscene-qt6_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 28600
+MD5sum: e2d24cb3f4d4d8f8b0c2f319032bb6cb
+SHA1: 3a7792f06537e16aa2444f14de43e7b7ceb5005c
+SHA256: 1918a335b5582577578c0224a6a7d8c6d65fe0095e68fb5c3526b2cf3aa90756
+SHA512: 0a27d0006a5b94a689b14923cc53af529d02fdebc04eb6f8e6d8289aab3ff0a2653d4f036e7a25b4eae8d237edaac144cbe415624f64378db1775ccda3b0129a
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 QML scene viewer
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the older QML viewer for Qt Quick 2. See the
+ qml-qt6 package for the newer one.
 
 Package: qt-style-kvantum-l10n
 Architecture: all
@@ -5546,6 +6671,173 @@ Description: Qt 6 base private development files
  .
  Use at your own risk.
 
+Package: qt6-declarative-dev-tools
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 10546
+Depends: libc6 (>= 2.34), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6network6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6qmlcompiler6 (>= 6.7.2), libqt6quick6 (>= 6.6.0), libqt6quicktest6 (>= 6.6.0), libqt6quickvectorimagegenerator6 (>= 6.8.2), libqt6widgets6 (>= 6.8.2+dfsg~), libstdc++6 (>= 13.1), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/qt6-declarative-dev-tools_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 2173408
+MD5sum: 25f4b2b161b74b44d444335d0fe1b76b
+SHA1: 8f30c84b91c40a3a5f8572f5344361dce1bbaac2
+SHA256: 60ed033e0c02c926890b745eb40cc5626477cd963eb5a98546a9edb8b6c04c26
+SHA512: 59bd47e9047879696b0c6a9d5686428c826c4de40cdb33be89af09219dfcd9b3822893e0ad18c12d733f795dba7b7dd47e12425bc9fbdd30f958922e4def2794
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 declarative development programs
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the development programs used for building Qt 6
+ declarative applications.
+
+Package: qt6-declarative-dev
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 30562
+Depends: libqt6labsplatform6 (= 6.8.2+dfsg-7+wildos1), libqt6qml6 (= 6.8.2+dfsg-7+wildos1), libqt6qmlcompiler6 (= 6.8.2+dfsg-7+wildos1), libqt6qmlmeta6 (= 6.8.2+dfsg-7+wildos1), libqt6qmlmodels6 (= 6.8.2+dfsg-7+wildos1), libqt6qmlnetwork6 (= 6.8.2+dfsg-7+wildos1), libqt6qmlworkerscript6 (= 6.8.2+dfsg-7+wildos1), libqt6quick6 (= 6.8.2+dfsg-7+wildos1), libqt6quickcontrols2-6 (= 6.8.2+dfsg-7+wildos1), libqt6quickshapes6 (= 6.8.2+dfsg-7+wildos1), libqt6quicktemplates2-6 (= 6.8.2+dfsg-7+wildos1), libqt6quicktest6 (= 6.8.2+dfsg-7+wildos1), libqt6quickvectorimage6 (= 6.8.2+dfsg-7+wildos1), libqt6quickvectorimagegenerator6 (= 6.8.2+dfsg-7+wildos1), libqt6quickwidgets6 (= 6.8.2+dfsg-7+wildos1), qml6-module-assets-downloader (= 6.8.2+dfsg-7+wildos1), qml6-module-qml (= 6.8.2+dfsg-7+wildos1), qml6-module-qmltime (= 6.8.2+dfsg-7+wildos1), qml6-module-qt-labs-animation (= 6.8.2+dfsg-7+wildos1), qml6-module-qt-labs-folderlistmodel (= 6.8.2+dfsg-7+wildos1), qml6-module-qt-labs-platform (= 6.8.2+dfsg-7+wildos1), qml6-module-qt-labs-qmlmodels (= 6.8.2+dfsg-7+wildos1), qml6-module-qt-labs-settings (= 6.8.2+dfsg-7+wildos1), qml6-module-qt-labs-sharedimage (= 6.8.2+dfsg-7+wildos1), qml6-module-qt-labs-wavefrontmesh (= 6.8.2+dfsg-7+wildos1), qml6-module-qtcore (= 6.8.2+dfsg-7+wildos1), qml6-module-qtnetwork (= 6.8.2+dfsg-7+wildos1), qml6-module-qtqml (= 6.8.2+dfsg-7+wildos1), qml6-module-qtqml-models (= 6.8.2+dfsg-7+wildos1), qml6-module-qtqml-workerscript (= 6.8.2+dfsg-7+wildos1), qml6-module-qtqml-xmllistmodel (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-controls (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-dialogs (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-effects (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-layouts (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-localstorage (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-nativestyle (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-particles (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-shapes (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-templates (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-tooling (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-vectorimage (= 6.8.2+dfsg-7+wildos1), qml6-module-qtquick-window (= 6.8.2+dfsg-7+wildos1), qml6-module-qttest (= 6.8.2+dfsg-7+wildos1), qt6-base-dev, qt6-declarative-dev-tools (= 6.8.2+dfsg-7+wildos1), qt6-qmllint-plugins (= 6.8.2+dfsg-7+wildos1), qt6-qmlls-plugins (= 6.8.2+dfsg-7+wildos1), qt6-qmltooling-plugins (= 6.8.2+dfsg-7+wildos1)
+Filename: pool/beta/qt6-declarative-dev_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 1859852
+MD5sum: 6184938d5d030ef9825e2eb2370e0a5c
+SHA1: 2a6b9a3d554ea6f9af085f4a332b80f78eb9eabb
+SHA256: 5f7f7c7f758492e2a8c6f8ff1703c9fa2ea4c91aa45918e48b9bf0bd5fa66f9d
+SHA512: f86f581de4ef9a994c38dd79d59a4d8724926beedd89059a3e374c7dc54c2c0886713ddb65cfc71f2080d05923ae2710d5756bba7794c66babeb1a83cdd025f1
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 declarative development files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the header development files for building some
+ Qt 6 applications using Qt 6 declarative headers.
+
+Package: qt6-declarative-doc-dev
+Architecture: all
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: libdevel
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 975
+Depends: qt6-base-doc-dev
+Filename: pool/beta/qt6-declarative-doc-dev_6.8.2+dfsg-7+wildos1_all.deb
+Size: 57156
+MD5sum: 8e80d1a9aeb1a3e39379ee8c1db15fee
+SHA1: cb8c88ac15b9b19a19427bd3aed95a7403d447de
+SHA256: 8f753f9f9add6f2ccc3882912e148c0da9a7d8b1c1896437b43cdbc057cf597d
+SHA512: 446d6b86ee0d16cecc80412d2820253da16f9eb6b9054abe058e0e24801b81f677bcedb41862ffd0edb2460e49abfa0ec962439e596a930bb84dc3ab01590434
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 declarative tags files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the doxygen tags files for the qt declarative
+ documentation.
+
+Package: qt6-declarative-doc-html
+Architecture: all
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 38352
+Depends: qt6-base-doc-html
+Filename: pool/beta/qt6-declarative-doc-html_6.8.2+dfsg-7+wildos1_all.deb
+Size: 16067608
+MD5sum: bf936c746255909116e0cddbfb2ea85e
+SHA1: cb48a037e103edad3796cbb86d241cd108ae4177
+SHA256: f87533abc6dfa462223cc00cbfa2eeaaad468457e225964e6e6018960ae8562c
+SHA512: 744bc05e07e2551ac9ab0bdeb538c44af18fcfc93d616d0ec7236dc562f388c129001ddd5f50a3be3ab0e1fa026d27cff9d63f18d67701c1024c960700f17e47
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 declarative HTML documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the HTML documentation for the Qt 6 declarative.
+
+Package: qt6-declarative-doc
+Architecture: all
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 21135
+Depends: qt6-base-doc
+Filename: pool/beta/qt6-declarative-doc_6.8.2+dfsg-7+wildos1_all.deb
+Size: 18927152
+MD5sum: ff4d80d4eb106d3470f43e31351bd582
+SHA1: 920708b9e28dbb389d1858c9c2f6cba47bcdff28
+SHA256: 9f3314bc60a5f4df40b3e91acc6a6366341e33cc30ca3d8365fd67ad0ecdee56
+SHA512: 2ab2d381d6532a792d6a9656fac07da6c5b93e152157ce120e96ac27e77544fe8edac1d9a2016555c9808727ab2a3554dd67e67ef4c09adec2d653f68219807b
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 declarative documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the documentation for the Qt 6 declarative.
+
+Package: qt6-declarative-examples
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: misc
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 20067
+Depends: qml6-module-qtquick, qml6-module-qtquick-controls, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6opengl6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.7.2), libqt6quickcontrols2-6 (>= 6.6.0), libqt6quickwidgets6 (>= 6.6.0), libqt6sql6 (>= 6.8.2+dfsg~), libqt6widgets6 (>= 6.8.2+dfsg~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/qt6-declarative-examples_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 6298016
+MD5sum: 38cb437d2891e749d6fae21a729831da
+SHA1: 60bf9a43fd3e8051893c3d0c657dee1f4bed1048
+SHA256: 77c442f74f505d01daf1304c548b9831f9f0b6ed2b4cee74664c84d2614b1a9f
+SHA512: a65167f05bd07daa36934b70a1783498c804fc59c9e0fb3c7354da8c8643231e7ca6926f3741431746c2f3201a5dc96fc9d01234029d7d33ef2eaa509f9a7592
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 declarative examples
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the examples for the Qt declarative submodule.
+
+Package: qt6-declarative-private-dev
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 5322
+Depends: qt6-base-private-dev, qt6-declarative-dev (= 6.8.2+dfsg-7+wildos1)
+Filename: pool/beta/qt6-declarative-private-dev_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 673608
+MD5sum: 6221d545179f3dfb9413d796181277e9
+SHA1: a728b6ffd3f8538f8de6cfccea4ca41ee0130353
+SHA256: 0d855d001633633892ac6abd8a13bf5ff66093f961c3e1804f5fecbd8838fd17
+SHA512: e1c80cd20b1ed51eb331d8ce20dd4415022f85d02b2c7c72465801bdad17ec64ab6413732e7115974af91adca2236449c5f48485d2dc8bc7e9d131107b7c66d3
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 declarative private development files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the private header development files for building some
+ Qt 6 applications using Qt 6 declarative private headers.
+ .
+ Use at your own risk.
+
 Package: qt6-gtk-platformtheme
 Architecture: amd64
 Version: 6.8.2+dfsg-9+deb13u2+wildos1
@@ -5569,6 +6861,75 @@ Description: Qt 6 GTK+ 3 platform theme
  .
  This package provides the GTK+ 3 platform theme, which makes Qt use
  native icon themes, fonts, and dialogs on GTK-based environments.
+
+Package: qt6-qmllint-plugins
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 185
+Depends: libc6 (>= 2.32), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qmlcompiler6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool/beta/qt6-qmllint-plugins_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 61064
+MD5sum: 22faf998e75ecae113ebd6c6f777c139
+SHA1: 5d1ff6036a0b5d95980a85bfe7e4db6a1d466dde
+SHA256: 575674bf09f3bfb1b3e6591c2eea7c26953bb7b62d2dd6fb9b3637b007b1d2c7
+SHA512: b4e39263c08adfb1478eff65b50e54af8c38f2054b363d83d290b0553645b3d0e58c2acc2838dbf8010d842e04420e0cd42759575b280a47afe33fcb032c4147
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 qmllint plugins
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the qmllint plugins.
+
+Package: qt6-qmlls-plugins
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1457
+Depends: libc6 (>= 2.32), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6qmlcompiler6 (>= 6.6.0), libstdc++6 (>= 12), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/qt6-qmlls-plugins_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 375984
+MD5sum: 210f9279e78b1d120719b88f8ca0ab04
+SHA1: f02295750715e76811372bb4987015488aa0240f
+SHA256: 99990d9a62b18730d901d4759a483c1fd808476ed317f10d7adb82ae19c9d1c0
+SHA512: ff4a45e3d24e834df8d4a401871cf002a9b7abf18f81847b2441fd769ee511bd1dd27eaa10ba95cec3b8650bba7146bb68f7599dea1c8760159c48d0430f7f64
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 qmlls plugins
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the qmlls plugins.
+
+Package: qt6-qmltooling-plugins
+Architecture: amd64
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 967
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6network6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool/beta/qt6-qmltooling-plugins_6.8.2+dfsg-7+wildos1_amd64.deb
+Size: 248704
+MD5sum: 95f8fd19302a2ec6484ad948dfd7454c
+SHA1: 0e7d590af704536cafd605a76ed92807ff17a532
+SHA256: 30fbde8e189fcc2b1fbd28e88bd639479e8380fcb9b44a6ce588bb1eafb06399
+SHA512: 6abc2726519a7766be83e7ef7e3b87263bb2c49a65025fee86b24db9298634a231d984bfe73bc792cb981337e0fb4a366a103f4e822661493a8ce38439a1bb18
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 qmltooling plugins
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the qmltooling plugins.
 
 Package: qt6-qpa-plugins
 Architecture: amd64
@@ -6322,20 +7683,20 @@ Description: Wild OS base system
 
 Package: wildos-branding
 Architecture: all
-Version: 0.1.251+r1805
+Version: 0.1.252+r1808
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 93564
+Installed-Size: 93575
 Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.74), wildos-shell (>= 0.1.115), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.5), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth, plymouth-label, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
 Conflicts: plasma-welcome
-Filename: pool/beta/wildos-branding_0.1.251+r1805_all.deb
-Size: 42996596
-MD5sum: 9eac34bdbaafe2d846894bee6d7e8795
-SHA1: 1999ff8b9560c6c4430d46feb3784079693821ef
-SHA256: 0d13ad74ef7a02c2fd78a6c8ba35f6a83fb313a0fee8f2df48c0fc4352cb7f8b
-SHA512: aff75ed23ed3585608dd65c00f65eb853b73837f522297e412584ab873dbe45ce1304ede5999c64d8581e6f424dbd43b9b6d9915763d5891372489efc1e182b6
+Filename: pool/beta/wildos-branding_0.1.252+r1808_all.deb
+Size: 42999768
+MD5sum: f5a40981da3325fb4bd8f1676ae20de0
+SHA1: 3d20cb8c8dd184ddfb78751b876a7a809ec98e81
+SHA256: 4c4d577eaf9dba249a41b15c0766f6e31c66798578e99e4b0f7b94bfec3731c1
+SHA512: ddb7a9003b5b086e854add0dea86288503d78784c2c2268da3d5fd46a9be620c2c3c5922fe715bff9d99af8af8642b47ef40cccf1b8c83a6251b62b236959c70
 Description: Wild OS look and feel
  The Wild OS desktop as drawn in the Wild OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -6568,7 +7929,7 @@ Description: Fluent icon theme, yellow, for Wild OS
 
 Package: wildos-fonts
 Architecture: all
-Version: 0.1.251+r1805
+Version: 0.1.252+r1808
 Multi-Arch: foreign
 Priority: optional
 Section: x11
@@ -6576,12 +7937,12 @@ Source: wildos-branding
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 301
 Depends: fontconfig
-Filename: pool/beta/wildos-fonts_0.1.251+r1805_all.deb
-Size: 121112
-MD5sum: 7d5be260124fb9675c7cbe688cc1729f
-SHA1: 3573794947ed3d630c2baccdcd534b985163cc1b
-SHA256: eeb67cd4a1645ab1a06eaeaa59451de276966c205baf4ad264965d8880e715ef
-SHA512: 083be5a65beb61045f8daee73249d35a87f5ae0fb73380d2f4e71d4addea1b171b96f65d2210f39fc5776f153cdc97d05702372f7b828a82aee985087b7b3beb
+Filename: pool/beta/wildos-fonts_0.1.252+r1808_all.deb
+Size: 121264
+MD5sum: 25d0e378308776d176c7213f0aa8ed74
+SHA1: 9a45e164ebc12a1c973bda13b565831602b6cc51
+SHA256: 1096a30f6f880ac7a315f27bea79b4932f219246d3d2fa613b62a5273a338f53
+SHA512: 5f033e3e88e574d4ae4a94cae118303c12c4d5a4d36706b077db52cb8ad216f35b989195867ee858af1381d2b545e148662fbcabd1b860227cc4dae0f9e98833
 Description: Albert Sans, the Wild OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Wild OS app, the
@@ -7154,20 +8515,20 @@ Description: Wild OS helpers in one process
 
 Package: wildos-settings
 Architecture: amd64
-Version: 0.1.268+r1796
+Version: 0.1.269+r1808
 Priority: optional
 Protected: yes
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 53187
+Installed-Size: 53238
 Depends: libc6 (>= 2.38), libcups2t64 (>= 2.0.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6archive6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilsquick6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6screen8 (>= 4:6.1.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkscreen-bin, libpackagekitqt6-1 (>= 1.1.1), libpolkit-qt6-1-1 (>= 0.200.0), libpwquality1 (>= 1.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libsdl2-2.0-0 (>= 2.24.0), libstdc++6 (>= 11), libudev1 (>= 196), init-system-helpers (>= 1.52), wildos-helpers (>= 0.1.0), pamu2fcfg, wildos-base (>= 0.1.10), wildos-overlays (>= 0.1.3), wildos-speech (>= 0.1.2), wildos-fluent-icons (>= 0.1.3), wildos-proton (>= 0.1.0), wildos-desktop (>= 0.1.51), mokutil, nftables, iproute2, python3, python3-gi, gir1.2-flatpak-1.0, network-manager, network-manager-openvpn, systemd-resolved, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtqml-workerscript, qml6-module-qtcore, qml6-module-org-kde-kirigami, qml6-module-org-kde-kcmutils, qml6-module-org-kde-desktop, qml6-module-org-kde-bluezqt, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-kitemmodels, plasma-nm, plasma-pa, plasma-workspace, plasma-desktop, ddcutil, wildos-branding (>= 0.1.205), gamemode, wildos-ui (>= 0.1.74), wildos-shell (>= 0.1.99), kio6, packagekit, pkexec, unattended-upgrades, cups-client, xkb-data, locales, accountsservice, passwd, fontconfig, sonnet6-plugins, hunspell-en-gb | hunspell-dictionary, pipewire-bin, libpipewire-0.3-modules, libglib2.0-bin, cracklib-runtime
 Recommends: steam-devices, systemsettings, bolt, flatpak, cups, cups-filters, system-config-printer-udev, curl, libnotify-bin, xdg-desktop-portal, baloo6, kactivitymanagerd
-Filename: pool/beta/wildos-settings_0.1.268+r1796_amd64.deb
-Size: 7702112
-MD5sum: 8dad4fe496be9fef6fa3a866336e7b54
-SHA1: 5e44c12092053bbae388f67d5625b7c2a7f69208
-SHA256: af86acbbf3cd175a3577e6e431f7f34b26a02d3cfc4eb79fadd7f75b9c11ed80
-SHA512: 7fa74a1b95afc92c99a623b7a6b90aab54b5d612415869bdba68156cd8ccd564b05359a6fb2402cd4908458fcb3081e6b309b7f4f37e70c66d2d2c6909e501d7
+Filename: pool/beta/wildos-settings_0.1.269+r1808_amd64.deb
+Size: 7718252
+MD5sum: bf81efdb06187b64e353ab7db98a023e
+SHA1: 882b1e2b40da9c0cd54a5a82def3205d558bcb4c
+SHA256: 496775ec21114018c76ace2868198e5e2525b7534fd0d66e72b2447370a353a5
+SHA512: 923966123686c3b99a22956e87228f869ee473dfc8cfdc04e4ad81d0a4bf5f8f0b1cc511b8631a720b810f20a28eda9f11b311d8a6972b95762e0c4768c4fa40
 Description: Wild OS Settings
  The Settings app of Wild OS, laid out and worded the way Windows 11
  Settings is: system, devices, network, personalisation, apps, Windows apps,
