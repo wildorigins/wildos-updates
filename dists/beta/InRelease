@@ -1,0 +1,47 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 i386
+Codename: beta
+Components: main
+Date: Sat, 19 Dec 2026 13:59:06 +0000
+Valid-Until: Sat, 02 Jan 2027 13:59:06 +0000
+Description: Wild OS updates (beta)
+Label: Wild OS
+Origin: Wild OS
+Suite: beta
+MD5Sum:
+ 2b2e7f0c5117969459d83e3990e3f9d1           440147 main/binary-amd64/Packages
+ e9d9d24d3a2b5318ce6fb6db0443ce4c           118385 main/binary-amd64/Packages.gz
+ a938f763948ae9e4380e656b926e9803            96040 main/binary-amd64/Packages.xz
+ dc29200a2eea0c38f87e4f460b8d9c82            74094 main/binary-i386/Packages
+ 430b17c5cfe2b35a87b92b16b4cc04fe            25003 main/binary-i386/Packages.gz
+ 11c7b69bca97818aa9652e4bf73d6ecb            22248 main/binary-i386/Packages.xz
+SHA1:
+ 4457673f3052f498d64f78221467216943e2f0d1           440147 main/binary-amd64/Packages
+ d3ed3585f415e95a5ba065f5bacbba7b95bc8e48           118385 main/binary-amd64/Packages.gz
+ 5f4c46cec400470248cce35b40d715237ecdc7d4            96040 main/binary-amd64/Packages.xz
+ 16064d9a34ffa038e36fbad8ff1ff4f6aea46aee            74094 main/binary-i386/Packages
+ 53626a9075727586d14e0c0a74fec4df43229070            25003 main/binary-i386/Packages.gz
+ 811ec81e7c2aeb415b5c83396b0558d1c26c8592            22248 main/binary-i386/Packages.xz
+SHA256:
+ 627ccbe44234473348d45d313e0c8b1fddb253b0406dabedc5e2e42acf3084b2           440147 main/binary-amd64/Packages
+ ed9d720bd8f833391cd233bf09fba456355aa1468fd39553bf7b0f907db7399b           118385 main/binary-amd64/Packages.gz
+ 710bf30b8313cecdc3396c7b5531834f431a097490ad43a6209236c3ab10db55            96040 main/binary-amd64/Packages.xz
+ 3d20b229842b3ad5ef09bc470dc43eca126342f2e5c9dded8f720f6e81c9b456            74094 main/binary-i386/Packages
+ 478a7343895199963fb86dd0ac6596782f4d207e1299a1d0ed6630a365de9ec6            25003 main/binary-i386/Packages.gz
+ ff32d034b843ecb71d9965f84ed698d234396d68b36a93e3748cdb4b69a4413a            22248 main/binary-i386/Packages.xz
+SHA512:
+ ff989f7d9e924d1ad073dffbb12ec13d666f493cca4f33a8e0add8fb72ba67a8beee07b3e9e38b98b23f2f5f56dee20d89faa0961c8ec26cd428d6018d916e77           440147 main/binary-amd64/Packages
+ 5855fa81cfaa45fb115aefb7e25447afeaeab151916fba2b31d05dc2ccb4555db7d4449469e7d878445a3b24af0e08cb1e65cfb60a383693d13db922bc8ac643           118385 main/binary-amd64/Packages.gz
+ 3fdde602c6b921a3e7f1782bff869d9f71bd8b93779f033599408b5dc994532704e94a2db63fbff59e56cb830ebe87deda26baef82c09e779e08ba9493ff9f0f            96040 main/binary-amd64/Packages.xz
+ f0bb5f451e070f83487a6b2a7bf94e76b4ecd1a744a32367798a9c2725f1ea8d6149b10dec5100cf9ef6785b3b820c5af032ed8d9a2de2b09a42dd12eb953abe            74094 main/binary-i386/Packages
+ 2cdfbc2afde297d3e7fa62e0d91015b4c71e35de21043ee96fb797823f4ef32d1d6e1595d6ddb53233b6997f3baa049c2a5c46c05ebf78071a0084ebdfd72655            25003 main/binary-i386/Packages.gz
+ 9107caaaea31cc4f4f55c6d7aa49cdb13ea8203ef6dcd7da02573a1ec6283b651d6dc46a518f04ba2473331f89b936ea76b9bf21e4c514d7e54220b725452ebc            22248 main/binary-i386/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTyF1Mkz7cW+FTMw5Dx2QHERAcNzgUCayaNqgAKCRDx2QHERAcN
+znyxAQC8nZ1z78SHwR2KMv7UmWFLNcMebQjF3R+TLoa0HauSMQEA06NhSjBT4RpQ
+zi7cESD4JBczeKNFNRpjP3IA+QSz2gA=
+=Vr5q
+-----END PGP SIGNATURE-----
