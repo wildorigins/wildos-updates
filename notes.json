@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 1806,
+   "commit": "d5a642f24e0d31f028240e3f0754bf3b8244e9d1",
+   "date": "2026-12-19T15:13:24Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Windows mode's Windows desktop button shows again",
+     "packages": [
+      "wildos-ui"
+     ]
+    }
+   ]
+  },
+  {
    "build": 1805,
    "commit": "508ff1e1b05f6d86dd3961349d72d9ce3323487b",
    "date": "2026-12-19T14:59:42Z",
@@ -1583,20 +1597,6 @@
      "text": "Reports about Windows mode include its recent launches and connection log",
      "packages": [
       "wildos-report"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1654,
-   "commit": "037c31b91d8e9ffe8eafdaeb131d1f047ce2591c",
-   "date": "2026-12-17T16:58:18Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Wild OS apps' windows no longer show a dark square round their rounded corners",
-     "packages": [
-      "wildos-ui"
      ]
     }
    ]
