@@ -2,6 +2,29 @@
  "version": 1,
  "builds": [
   {
+   "build": 2131,
+   "commit": "cdf82d92200eb2a2b3036dda2566294fed68510d",
+   "date": "2026-12-26T21:11:47Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Base: ddcutil from backports, 2.2.0 froze powerdevil when a screen came back (D362)",
+     "packages": [
+      "wildos-base"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Ui, settings, quick settings: headphones that reconnect by themselves show as connected (#598), long power mode names are cut short (D362)",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings",
+      "wildos-ui"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2129,
    "commit": "4b60df38b0a8fe860e7d52cb6ce4357dc01c335d",
    "date": "2026-12-26T20:40:31Z",
@@ -1556,38 +1579,6 @@
      "text": "Starting up no longer waits half a minute for a USB keyboard that doesn't answer",
      "packages": [
       "wildos-startup"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1962,
-   "commit": "8932c50506ded77055675d4547f9bf866df7d306",
-   "date": "2026-12-22T15:09:16Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Five more screen savers: Sunset, Drift, Night sky, Contours and Tide",
-     "packages": [
-      "wildos-settings",
-      "wildos-shell"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Settings > Keyboard can turn off the message shown when Caps Lock or Num Lock changes",
-     "packages": [
-      "wildos-overlays",
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Clipboard history shows copied picture files, deletes with one click, searches as you type and is easy to find",
-     "packages": [
-      "wildos-branding",
-      "wildos-overlays",
-      "wildos-settings"
      ]
     }
    ]
