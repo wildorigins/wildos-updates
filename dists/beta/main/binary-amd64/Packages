@@ -1248,7 +1248,7 @@ Description: Screenshot capture utility
 
 Package: kio-extras-data
 Architecture: all
-Version: 4:25.04.3-1+wildos3
+Version: 4:25.04.3-1+wildos4
 Priority: optional
 Section: kde
 Source: kio-extras
@@ -1257,12 +1257,12 @@ Installed-Size: 6103
 Depends: perl:any
 Breaks: kio-extras (<< 4:24.12.2-2~), kio-mtp (<< 0.75+git20140304-1ubuntu1~)
 Replaces: kio-extras (<< 4:24.12.2-2~), kio-mtp (<< 0.75+git20140304-1ubuntu1~)
-Filename: pool/beta/kio-extras-data_25.04.3-1+wildos3_all.deb
-Size: 1172576
-MD5sum: ce3000705276ccab7b996cd7c11e6654
-SHA1: 94be9ad0de03543c20bfaf76cf1bace26d222cbd
-SHA256: 164ed6cbd06bbd3c45dc8cb24132450df5e6c2b5d23d1cfcb38eb175dcb1c74c
-SHA512: 489b1e4d1eab7af9956066f14bbde14edf63b95cc43974a031af0af56de3f120b3e60cbffbaea1f446eecf954a5a8bcf210361881999967a9b60a8ab56275336
+Filename: pool/beta/kio-extras-data_25.04.3-1+wildos4_all.deb
+Size: 1172320
+MD5sum: 86c2294524c8eabd4a6ce18ed3ab6790
+SHA1: 1e337a0d36ed027f0f8d9d534525d3f7e736a7c1
+SHA256: b9be3af21e6e7ee2304d1fd6662bc07213d4d45cba9203837181b19d6f9966f7
+SHA512: 03cbe930d78e102c668de555243d7b860951cbb84d4ec4b9d45494368d033f2ed76c07beb0aa2d48c4da60b643f94f5c3444637be3824b7106a390e54a08c677
 Homepage: https://invent.kde.org/network/kio-extras
 Description: Extra functionality for kioslaves data files
  A kioslave is a plugin designed to be intimately familiar with a certain
@@ -1275,21 +1275,21 @@ Description: Extra functionality for kioslaves data files
 
 Package: kio-extras
 Architecture: amd64
-Version: 4:25.04.3-1+wildos3
+Version: 4:25.04.3-1+wildos4
 Priority: optional
 Section: kde
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 3168
-Depends: kio-extras-data (= 4:25.04.3-1+wildos3), kio6, libappimage1.0abi1t64 (>= 1.0.4-3~), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libimobiledevice-1.0-6 (>= 1.3.0), libkdsoap-qt6-2 (>= 2.2.0), libkdsoapwsdiscoveryclient0 (>= 0.4.0), libkexiv2qt6-0 (>= 24.05.1), libkf6archive6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6dnssd6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6syntaxhighlighting6 (>= 6.0.0), libkf6textwidgets6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.3.0), libmtp9t64 (>= 1.1.21), libopenexr-3-1-30 (>= 3.2.12), libphonon4qt6-4t64 (>= 4:4.12.0), libplasmaactivities6 (>= 6.0.5), libplasmaactivitiesstats1 (>= 6.1.0), libplist-2.0-4 (>= 2.3.0), libproxy1v5 (>= 0.5.3), libqt6core5compat6 (>= 6.6.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.5.0+dfsg~), libqt6network6 (>= 6.5.0+dfsg~), libqt6sql6 (>= 6.5.0+dfsg~), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.5.0+dfsg~), libsmbclient0 (>= 2:4.12.0+dfsg), libssh-4 (>= 0.11.1), libstdc++6 (>= 14), libtag2 (>= 2.0), libtirpc3t64 (>= 1.0.2), libxcursor1 (>> 1.1.2), phonon4qt6
+Depends: kio-extras-data (= 4:25.04.3-1+wildos4), kio6, libappimage1.0abi1t64 (>= 1.0.4-3~), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libimobiledevice-1.0-6 (>= 1.3.0), libkdsoap-qt6-2 (>= 2.2.0), libkdsoapwsdiscoveryclient0 (>= 0.4.0), libkexiv2qt6-0 (>= 24.05.1), libkf6archive6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6dnssd6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6syntaxhighlighting6 (>= 6.0.0), libkf6textwidgets6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.3.0), libmtp9t64 (>= 1.1.21), libopenexr-3-1-30 (>= 3.2.12), libphonon4qt6-4t64 (>= 4:4.12.0), libplasmaactivities6 (>= 6.0.5), libplasmaactivitiesstats1 (>= 6.1.0), libplist-2.0-4 (>= 2.3.0), libproxy1v5 (>= 0.5.3), libqt6core5compat6 (>= 6.6.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.5.0+dfsg~), libqt6network6 (>= 6.5.0+dfsg~), libqt6sql6 (>= 6.5.0+dfsg~), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.5.0+dfsg~), libsmbclient0 (>= 2:4.12.0+dfsg), libssh-4 (>= 0.11.1), libstdc++6 (>= 14), libtag2 (>= 2.0), libtirpc3t64 (>= 1.0.2), libxcursor1 (>> 1.1.2), phonon4qt6
 Recommends: libkf6kcmutils-bin, systemsettings
 Breaks: kio (<< 5.115.0-7~), kio-extras-data (<< 4:24.12.2-2~)
 Replaces: kio (<< 5.115.0-7~), kio-extras-data (<< 4:24.12.2-2~)
-Filename: pool/beta/kio-extras_25.04.3-1+wildos3_amd64.deb
-Size: 688432
-MD5sum: bc0468b6203767bfb2d9d3a95b369dc5
-SHA1: a6937300cca1f0b80bf157010282a55f3cbb41e1
-SHA256: c434b4717d0057e4fd44d360a50d050838b3b10bb9842c1076899b22d151bb41
-SHA512: 02e3f29c8e62b6a47af2141d8a89516c9312419e1882d91866b8e578f67f598c333f0a8c5a66da88a34ee0a2e71d99ed3df224f82821e3d36ef67ba66e91ab75
+Filename: pool/beta/kio-extras_25.04.3-1+wildos4_amd64.deb
+Size: 689164
+MD5sum: b216c7b1e2cca0c387ebd56293ff515b
+SHA1: 7e5269a7d0c66585f4d1642211f19c069da45b3c
+SHA256: 4a69a9b9558e8163fa29ce2c524ffaf54cae0cc31b613dca31f880967ffc33f6
+SHA512: 535f31b25deaedc0a30cb7310a075b1b4c3cf78306f6f64e02e699e27a8e1c51f2d3ff699e33e37f7fcdff00aced1c6a4a48a7499076473181b18a646c733486
 Homepage: https://invent.kde.org/network/kio-extras
 Description: Extra functionality for kioslaves
  A kioslave is a plugin designed to be intimately familiar with a certain

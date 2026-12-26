@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 2118,
+   "commit": "dfad7d9c4415de5b88de717e4596331b8d1091cb",
+   "date": "2026-12-26T18:10:43Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Copying to or from a Windows share asks for the login when it needs one, and a failed copy leaves no empty file behind (#535)",
+     "packages": [
+      "kio-extras"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2117,
    "commit": "c2531f51cad0667723a077a9b557ee613172ae17",
    "date": "2026-12-26T16:25:23Z",
@@ -1655,125 +1669,6 @@
      "packages": [
       "calamares",
       "wildos-installer"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1939,
-   "commit": "27fbc0c5f628aaa09b1074ed8d9935c44b80d169",
-   "date": "2026-12-22T11:23:56Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "The installer is translated into German, Spanish, Italian, Portuguese and Catalan",
-     "packages": [
-      "wildos-installer"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "The installer is translated into Dutch, Swedish, Danish, Norwegian, Finnish and Estonian",
-     "packages": [
-      "wildos-installer"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "The installer is translated into Turkish, Arabic, Indonesian, Malay, Filipino and Lithuanian",
-     "packages": [
-      "wildos-installer"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "The installer is translated into Japanese, Korean, Chinese, Thai and Vietnamese",
-     "packages": [
-      "wildos-installer"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "The installer is translated into Polish, Czech, Slovak, Slovenian, Croatian and Serbian",
-     "packages": [
-      "wildos-installer"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "The installer is translated into Russian, Ukrainian, Bulgarian, Romanian, Hungarian and Greek",
-     "packages": [
-      "wildos-installer"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "The installer is translated into Hindi, Bengali, Marathi, Tamil, Telugu and Latvian",
-     "packages": [
-      "wildos-installer"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Wild OS asks whether a new network is your home, work or public, and Work is a choice of its own",
-     "packages": [
-      "wildos-branding",
-      "wildos-files",
-      "wildos-settings",
-      "wildos-setup",
-      "wildos-system-dialogs",
-      "wildos-ui",
-      "wildos-welcome"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The installer's error messages read properly in Romanian and Bulgarian",
-     "packages": [
-      "wildos-installer"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The installer's error messages read properly in Hindi",
-     "packages": [
-      "wildos-installer"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Files closes cleanly when it is told to quit with a window open",
-     "packages": [
-      "wildos-files"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The sign-in, lock and start-up screens, Mail and every other app follow your language",
-     "packages": [
-      "wildos-backup",
-      "wildos-base",
-      "wildos-branding",
-      "wildos-capture",
-      "wildos-cooler",
-      "wildos-edgewidgets",
-      "wildos-files",
-      "wildos-installs",
-      "wildos-link",
-      "wildos-mail",
-      "wildos-notes",
-      "wildos-overlays",
-      "wildos-pdf",
-      "wildos-portal",
-      "wildos-rdp",
-      "wildos-recovery",
-      "wildos-report",
-      "wildos-settings",
-      "wildos-setup",
-      "wildos-store",
-      "wildos-system-dialogs",
-      "wildos-ui",
-      "wildos-winmode"
      ]
     }
    ]
