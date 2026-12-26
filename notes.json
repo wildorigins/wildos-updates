@@ -2,6 +2,46 @@
  "version": 1,
  "builds": [
   {
+   "build": 2111,
+   "commit": "4f4b038c6499433f2bad6e5849a0d5c3b715c86d",
+   "date": "2026-12-26T12:33:48Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Today's new wording in every language",
+     "packages": [
+      "wildos-branding",
+      "wildos-mail",
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Office's Options list has roomier rows and a rounded selection",
+     "packages": [
+      "libreoffice",
+      "wildos-office"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Files, Run and the Open and Save windows take paths as Windows writes them",
+     "packages": [
+      "wildos-files",
+      "wildos-overlays",
+      "wildos-portal"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Speakers plugged into a Dell XPS 13 9310 no longer hiss between sounds (#564)",
+     "packages": [
+      "wildos-desktop"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2107,
    "commit": "19354fefaa885578bc912c31304cc994104a0926",
    "date": "2026-12-26T12:14:46Z",
@@ -1981,21 +2021,6 @@
      "text": "LibreOffice Draw in \"Open with\" is called Wild OS Office Draw",
      "packages": [
       "wildos-desktop"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1889,
-   "commit": "5b06530b3e3e9728f0d974a380948cc52f96f473",
-   "date": "2026-12-21T11:44:00Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Rewind leaves installed Steam games out of its versions",
-     "packages": [
-      "wildos-files",
-      "wildos-recovery"
      ]
     }
    ]
