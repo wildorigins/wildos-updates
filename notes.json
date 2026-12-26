@@ -2,6 +2,21 @@
  "version": 1,
  "builds": [
   {
+   "build": 2105,
+   "commit": "b679fac47056a6f6b869c527f5651762f2a9d7c7",
+   "date": "2026-12-26T11:04:21Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Labels leave the pointer to the row under them, and Mail's settings fit a small window (D362)",
+     "packages": [
+      "wildos-mail",
+      "wildos-ui"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2104,
    "commit": "9dc74539d0e0be0b3f85350458e89f3facb38d5f",
    "date": "2026-12-26T10:56:09Z",
@@ -2028,57 +2043,6 @@
      "text": "Reports about Windows mode show the Windows screen setup stopped on",
      "packages": [
       "wildos-report"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1879,
-   "commit": "f406162db30dd14ef29a761da102be7a300f572c",
-   "date": "2026-12-21T10:55:01Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Music CDs open in Files as Audio CD, a file per song to play or copy to Music",
-     "packages": [
-      "wildos-files"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Resizing a window by its top or bottom edge no longer makes it full height",
-     "packages": [
-      "wildos-shell"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Capture no longer opens a new snip after a restart",
-     "packages": [
-      "wildos-shell"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "\"mount -t ntfs3\" works, with the kernel's NTFS driver",
-     "packages": [
-      "wildos-base",
-      "wildos-startup"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Windows apps open on PCs where Windows waits for Wild OS to speak first",
-     "packages": [
-      "wildos-rdp",
-      "wildos-winmode"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "An app whose shortcut starts another program counts as open when that program's window shows",
-     "packages": [
-      "wildos-rdp"
      ]
     }
    ]
