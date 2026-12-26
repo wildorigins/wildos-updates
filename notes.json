@@ -2,6 +2,55 @@
  "version": 1,
  "builds": [
   {
+   "build": 2127,
+   "commit": "658d0b029b0894edfd5f9e87a5226be669cb74e8",
+   "date": "2026-12-26T20:05:28Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "The empty space left of a centred Start no longer opens it, from 6y6oH (#594)",
+     "packages": [
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The Store opens once however often it is clicked, and closing it while it loads doesn't crash it (#593)",
+     "packages": [
+      "wildos-store"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Notes' list of notebooks comes back after it was hidden (#591)",
+     "packages": [
+      "wildos-notes"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Uninstalling an AppImage removes its desktop shortcut (#575)",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Network drives can be renamed, and shares with a space in their name connect (#535)",
+     "packages": [
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Opening a network drive whose computer is off says so within seconds (#535)",
+     "packages": [
+      "wildos-files"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2120,
    "commit": "144ed5ccf10533b9f5d3f3fbd90060bb1fb43a45",
    "date": "2026-12-26T19:11:12Z",
@@ -1662,21 +1711,6 @@
      "text": "Start's pinned apps and the clock's calendar no longer race ahead when you scroll on a touchpad",
      "packages": [
       "wildos-branding"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1943,
-   "commit": "8d1f4647ed19de05f10a06c001196da732db3b7a",
-   "date": "2026-12-22T12:44:03Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Choosing where to install no longer draws extra boxes around the choices",
-     "packages": [
-      "calamares",
-      "wildos-installer"
      ]
     }
    ]
