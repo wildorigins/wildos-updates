@@ -1,0 +1,2120 @@
+{
+ "version": 1,
+ "builds": [
+  {
+   "build": 2100,
+   "commit": "41b4ee84a1d89688ad9cc98b16bdb4edd2e04378",
+   "date": "2026-12-26T09:02:28Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "The password prompt is no longer hidden when the picture is duplicated to a second screen (#576)",
+     "packages": [
+      "wildos-system-dialogs"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2099,
+   "commit": "02fe72f8f68d10a3418e6b089273afc6095d2a66",
+   "date": "2026-12-26T08:50:52Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Lockscreen: keep battery icon light on dark glass pill in Light mode",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Driver-check: install iio-sensor-proxy on PCs with IIO sensors (#568)",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Dragging files to another tab no longer closes Files (#572), removing an app removes its desktop shortcut (#575), and command bars show their hover in light mode (D362)",
+     "packages": [
+      "wildos-branding",
+      "wildos-files",
+      "wildos-mail",
+      "wildos-rdp",
+      "wildos-settings",
+      "wildos-store",
+      "wildos-ui"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2096,
+   "commit": "c0359b48456f98f9d346d524483a8d52b8484d22",
+   "date": "2026-12-25T16:36:54Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Remote signs in with one SSH connection, and its Reconnect bar comes up",
+     "packages": [
+      "wildos-remote"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Extensions in the File menu of Write, Tables and Slides, and Java support for them once Java is installed",
+     "packages": [
+      "wildos-office"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Finer display scale and text sizes, notifications that stay until dismissed, and File sharing installs beside a running update",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Pop-ups are placed again whenever their window is made afresh, so they never take the keyboard",
+     "packages": [
+      "wildos-overlays"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Restarting Windows from its desktop is not reported as a crash",
+     "packages": [
+      "wildos-rdp"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2091,
+   "commit": "bd17626caf8989836f01805b4c9c549de97c9971",
+   "date": "2026-12-25T15:57:29Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Store: Steam has its own icon before it is installed",
+     "packages": [
+      "wildos-store"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2090,
+   "commit": "2e15b8d391156088548ca4d7603ef31bcdb8073c",
+   "date": "2026-12-25T13:26:54Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "The Store's Library is called Installed in Chinese",
+     "packages": [
+      "wildos-store"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Task Manager shows each graphics card with its own figures and apps",
+     "packages": [
+      "wildos-taskmanager"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Falcones2401, scorpion81 and suiang join the contributors",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2087,
+   "commit": "9c7fe871c535db7bfc49e74e876fcf811f889149",
+   "date": "2026-12-25T13:12:10Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Start's icons are drawn while the PC is quiet after signing in",
+     "packages": [
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Win+R opens a Run box, based on the one by falcones2401 (#301)",
+     "packages": [
+      "wildos-branding",
+      "wildos-overlays",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2085,
+   "commit": "cdf3abc7759f4ca2548c55e01126973894c7fa11",
+   "date": "2026-12-25T12:30:14Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Sign-in without waiting for the network, file names indexed first, Settings titles follow the way in",
+     "packages": [
+      "baloo",
+      "wildos-base",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2083,
+   "commit": "7c29d8a4ec595f15d01d1f72ff5a36abdf906238",
+   "date": "2026-12-25T12:03:38Z",
+   "items": []
+  },
+  {
+   "build": 2080,
+   "commit": "cf308cf6fba35e9e331ba0c3a986987405f95228",
+   "date": "2026-12-25T11:30:10Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Adding an OpenVPN file no longer leads to a Key Password box when its key has no password",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2079,
+   "commit": "05d360be3674924746ea7ff3d51668bf60f0c7fe",
+   "date": "2026-12-25T11:26:56Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Search finds files from the first sign-in, signed Windows programs show their maker, the installer no longer calls an empty disk an old install, and fixes for #529 #538 #546 #553",
+     "packages": [
+      "calamares",
+      "wildos-appbridge",
+      "wildos-branding",
+      "wildos-desktop-view",
+      "wildos-files",
+      "wildos-mail",
+      "wildos-portal",
+      "wildos-settings",
+      "wildos-setup",
+      "wildos-shell",
+      "wildos-ui",
+      "wildos-welcome",
+      "wildos-winmode"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2078,
+   "commit": "8eaf5387fd381583388bd516f194f7f069f5e0b5",
+   "date": "2026-12-24T18:52:36Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Wild OS apps open sooner",
+     "packages": [
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Mail opens sooner",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Settings opens sooner",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2075,
+   "commit": "1383bf2723781a567aa168da1a290b9e7d1382bc",
+   "date": "2026-12-24T17:25:43Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Music and Voice open faster and use less memory",
+     "packages": [
+      "wildos-music",
+      "wildos-voice"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "The buttons at the top of Updates stay on one row",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2073,
+   "commit": "0ecb27256ef0d486185afa24a75e3e6ee2148a2c",
+   "date": "2026-12-24T17:20:42Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Edge widgets come in small and large sizes, chosen from the right-click menu, and the moving Weather sky uses far less of the processor",
+     "packages": [
+      "wildos-edgewidgets"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2072,
+   "commit": "744c193c1473f191f149b3a5ad42f54ff0ce0e7f",
+   "date": "2026-12-24T17:11:59Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Mail lets the processor sleep while it is open",
+     "packages": [
+      "wildos-mail"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2071,
+   "commit": "de2b3e92a828cbcdda6ad2672402bbf9c3d25d48",
+   "date": "2026-12-24T17:06:38Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "The cooler's screen uses a fraction of the processor it did",
+     "packages": [
+      "wildos-cooler"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2070,
+   "commit": "a43a007173b9f942899a5052caf0a056001ad48f",
+   "date": "2026-12-24T17:00:06Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Steadier MediaTek Wi-Fi, and lighter copies to USB drives",
+     "packages": [
+      "wildos-base"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The cooler's screen stops retrying when it keeps failing",
+     "packages": [
+      "wildos-cooler"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2067,
+   "commit": "5f817b65d466abf803a256a2549e1632dede2eb9",
+   "date": "2026-12-24T16:52:29Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Edge widgets have a colour for each reading, a moving sky for the weather and more at a glance",
+     "packages": [
+      "wildos-edgewidgets",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2066,
+   "commit": "d49d4618d0838467c158c6335486f74070b1ca06",
+   "date": "2026-12-24T16:45:10Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Heroic and Lutris games get the same speed-ups as Steam games",
+     "packages": [
+      "wildos-proton"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2065,
+   "commit": "786c5d1043bdbf263dbb115b08ce2d744be49d07",
+   "date": "2026-12-24T16:37:25Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Problem reports say what went wrong even without the report file",
+     "packages": [
+      "wildos-report"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "First setup gets a second try instead of a black screen",
+     "packages": [
+      "wildos-setup"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Latvian amounts use the right form of the word",
+     "packages": [
+      "wildos-branding",
+      "wildos-cooler",
+      "wildos-desktop-view",
+      "wildos-files",
+      "wildos-mail",
+      "wildos-recovery",
+      "wildos-settings",
+      "wildos-terminal"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The taskbar no longer slows down the longer you stay signed in",
+     "packages": [
+      "wildos-branding"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2058,
+   "commit": "c358e0ea62fbb91a33405d0d1049792fbdb8c551",
+   "date": "2026-12-24T16:16:13Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Games opens its menu from a controller, and speaks your language",
+     "packages": [
+      "wildos-games",
+      "wildos-settings",
+      "wildos-store"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2057,
+   "commit": "a19ff7e2056ce4fc0d6796ea3cfe314eceee3c2c",
+   "date": "2026-12-24T16:04:49Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Fewer hold-ups when memory runs short",
+     "packages": [
+      "wildos-base"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Games get large memory pages while they run",
+     "packages": [
+      "wildos-base",
+      "wildos-proton"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Open apps leave the processor asleep when idle",
+     "packages": [
+      "wildos-archive",
+      "wildos-backup",
+      "wildos-capture",
+      "wildos-cooler",
+      "wildos-music",
+      "wildos-notes",
+      "wildos-pdf",
+      "wildos-report",
+      "wildos-videos",
+      "wildos-voice"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Bluetooth turns off cleanly, and VPNs ask for a username",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2053,
+   "commit": "914af1195ecddfcc2523c94ba519966d4c32763a",
+   "date": "2026-12-24T15:38:35Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Games can stay smooth while the PC is busy",
+     "packages": [
+      "wildos-proton",
+      "wildos-scx-lavd",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2052,
+   "commit": "2ac5c69d0acbc40ca070880df31d0bc8165f70ac",
+   "date": "2026-12-24T15:36:15Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Games has pictures on its Store page",
+     "packages": [
+      "wildos-games",
+      "wildos-store"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2051,
+   "commit": "8a533e54f20021003b45c66a2fb97abaf2a510bd",
+   "date": "2026-12-24T15:23:46Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Games is on the Store's Play page before you install it",
+     "packages": [
+      "wildos-store"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2049,
+   "commit": "9d3836116fecc4bfc5134511a5e6f46bcbd86059",
+   "date": "2026-12-24T15:00:44Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Games puts your games from every launcher in one place",
+     "packages": [
+      "wildos-games",
+      "wildos-settings",
+      "wildos-store"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2048,
+   "commit": "4ea27aa7da5929609e1604ad31f5eb58e01e7cca",
+   "date": "2026-12-24T14:00:06Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Mail folders open and close, and a right click on a sender adds them to your contacts",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Quick settings has a Dark mode button",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Search can sit beside Start on the taskbar",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings",
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Wi-Fi uses the channels allowed in your country",
+     "packages": [
+      "wildos-base"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Windows games run on a newer Proton",
+     "packages": [
+      "wildos-proton"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Settings says why Wild OS has its own Proton",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "A folder's Sharing page links to Settings when file sharing isn't installed yet",
+     "packages": [
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Videos shows a long chapter title in full when you point at it",
+     "packages": [
+      "wildos-videos"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Automatic updates install whenever the PC is locked",
+     "packages": [
+      "wildos-settings",
+      "wildos-system-dialogs"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Older laptops join Wi-Fi they saved before without forgetting it first",
+     "packages": [
+      "wildos-base"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Quick settings drops the Cast button, and a right click on a Wi-Fi network shows Forget",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Moving files within a network share is instant instead of copying each one",
+     "packages": [
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "A malformed shortcut request from an app no longer crashes the desktop",
+     "packages": [
+      "kglobalaccel"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2034,
+   "commit": "fb9ea5c7dd1ba267eb35d16f2e7a7110b00576d3",
+   "date": "2026-12-24T10:11:43Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Copy as path in more of Files' menus",
+     "packages": [
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Disks no longer crashes when free space was moved",
+     "packages": [
+      "kpmcore"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2032,
+   "commit": "466b53aabad3690edd70195ed702bccbbeb5a9c5",
+   "date": "2026-12-24T09:55:03Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Pin apps to Start from the Store, and a clearer word on sandboxes",
+     "packages": [
+      "wildos-store"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "\"Show start-up messages\" on the USB stick stops at a crash",
+     "packages": [
+      "wildos-live"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The lock screen goes back to the screen saver, and the screen follows Power",
+     "packages": [
+      "wildos-branding",
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Apps keep their own icon when the icon set only has another app's",
+     "packages": [
+      "wildos-fluent-icons"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2028,
+   "commit": "765ee6370f3ff47eff776e43efef0f50d75fe2f3",
+   "date": "2026-12-24T09:39:09Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Turning off \"Set time automatically\" now lasts through updates",
+     "packages": [
+      "wildos-base"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Older laptops can join Wi-Fi that takes both WPA2 and WPA3",
+     "packages": [
+      "plasma-nm"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "A webcam lent to Windows mode shows as in use by Windows, not broken",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The pointer disappears while the screen saver runs",
+     "packages": [
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Windows mode can update its own upkeep script inside Windows",
+     "packages": [
+      "wildos-winmode"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2023,
+   "commit": "a447a1df33b421b462b190d9657948d6359f3e48",
+   "date": "2026-12-23T22:59:07Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "ArtCraft's apps can be installed from the Store",
+     "packages": [
+      "wildos-store"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2022,
+   "commit": "ab426e0f1df91f6211a2b351710275d2180cce3d",
+   "date": "2026-12-23T22:32:00Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "A video can be your desktop background",
+     "packages": [
+      "wildos-settings",
+      "wildos-shell"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2021,
+   "commit": "ebb6068c19e217de299e3d55bd4927e6fd31fe75",
+   "date": "2026-12-23T18:51:54Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "One screen no longer ends up with two taskbars when the desktop is slow to start",
+     "packages": [
+      "wildos-branding"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2020,
+   "commit": "c8978f651e1b3f0f4f71a26e25d7cb71ae61249f",
+   "date": "2026-12-23T18:50:14Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Pictures in Files keep their previews instead of drawing them again every time on a new account",
+     "packages": [
+      "kio"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The Wi-Fi page in quick settings no longer draws its message over the network cable ports",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Installing beside Windows on another disk keeps start-up files on the right disk",
+     "packages": [
+      "calamares",
+      "wildos-installer"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "A TPM that never starts no longer adds three minutes to start-up",
+     "packages": [
+      "wildos-base"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "A fingerprint that isn't recognised at sign-in can be tried again straight away",
+     "packages": [
+      "wildos-branding",
+      "wildos-desktop"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Intel laptops no longer slow to a crawl under load when they need thermald",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 2013,
+   "commit": "ee8854cecde8307987e5903880176b3522a3d776",
+   "date": "2026-12-23T18:35:55Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Look at attachments without leaving Mail",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Open attached emails in Mail, drag attachments out, and ask before links in PDFs",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Find words in the message being read",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Mail says when a link or a sender isn't what it seems",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Groups of people you can email in one go",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Name someone with @ in a message",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Typing mistakes put right as you write",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Pictures in a message can be made bigger and smaller",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Mute a conversation in Mail",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Save a search in Mail and keep it in the folder pane",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Signed and encrypted email in Mail (OpenPGP)",
+     "packages": [
+      "wildos-mail",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Replying in Mail works the way it does in Outlook",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Forwarding takes attachments along, and right-clicking while writing opens one menu",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "PDF pages sit in the middle of the preview in Files",
+     "packages": [
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "A menu no longer takes its app down while its rows are being changed",
+     "packages": [
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Answering a message can't fetch anything from the web",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Undo in Mail puts messages back on servers that move them in one step",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Menus close when what you pick changes the menu itself",
+     "packages": [
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Mail's new words in every language, and the Archive folder's name",
+     "packages": [
+      "wildos-mail",
+      "wildos-ui"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1993,
+   "commit": "0abe357a35792e638779720312167d26513d4ec6",
+   "date": "2026-12-23T10:45:48Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Escape at the lock screen goes back to the clock instead of turning the monitor off",
+     "packages": [
+      "kscreenlocker"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The taskbar no longer restarts when an app with a taskbar corner icon closes",
+     "packages": [
+      "plasma-workspace",
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Right-clicking a desktop widget opens its menu and keeps it open",
+     "packages": [
+      "wildos-edgewidgets"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Turning Transparency effects off makes menus, Start and flyouts solid too",
+     "packages": [
+      "kvantum",
+      "wildos-branding",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Installing or updating software no longer takes the keyboard away from what you are typing in",
+     "packages": [
+      "wildos-system-dialogs"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Clicking Terminal's title bar no longer stops you typing until you click inside the window",
+     "packages": [
+      "wildos-remote",
+      "wildos-terminal"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Firefox and other apps no longer stay dark after you cancel an Open or Save dialog",
+     "packages": [
+      "wildos-portal"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1986,
+   "commit": "1f2f9cf939207def647352154482334ff10b8284",
+   "date": "2026-12-23T10:15:15Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "A VPN can be removed in Settings",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Windows shares you add to /etc/fstab mount at start-up and with \"sudo mount -a\"",
+     "packages": [
+      "wildos-base"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The Best performance power mode's memory setting is applied at every start",
+     "packages": [
+      "wildos-base"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Windows mode setup no longer stops on Windows' language page",
+     "packages": [
+      "wildos-winmode"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "A Windows tray icon's menu no longer opens inside a large black window",
+     "packages": [
+      "wildos-rdp"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Apps installed for everyone update even when they need a new runtime",
+     "packages": [
+      "wildos-desktop"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "More mobile hotspots ask to be allowed when plugged in over USB",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "A blocked USB device is always asked about, even right after another one",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "An account without a password no longer gets stuck at the lock screen",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The lock screen of an account without a password no longer unlocks by itself",
+     "packages": [
+      "wildos-desktop"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1976,
+   "commit": "dccc28a022b0fae17105557d8ca76d36458cf025",
+   "date": "2026-12-22T22:58:17Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Press Tab to see your password while unlocking the disk at start-up",
+     "packages": [
+      "wildos-branding",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "The Navigator in Write opens on the left, like Word's, and one click jumps to a heading",
+     "packages": [
+      "wildos-office"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1974,
+   "commit": "61a4f488ada4d7a50886a98e8b5b4dbfbefb5d0c",
+   "date": "2026-12-22T17:36:34Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Hindi and Marathi typing suggests matching words as you type in English letters",
+     "packages": [
+      "fcitx5-varnam",
+      "wildos-phonetic",
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Settings can find out why the internet, sound or updates don't work, and fix it",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings",
+      "wildos-system-dialogs"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Typing suggestions look like Wild OS and follow dark mode",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Flatpak apps no longer fail to start at sign-in",
+     "packages": [
+      "flatpak",
+      "wildos-base"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1970,
+   "commit": "e0216f177a530dcef7efe3f0ef5ba346499af728",
+   "date": "2026-12-22T16:24:51Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Locking the screen checks for updates, and the lock screen says if they will install while you're away",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings",
+      "wildos-system-dialogs"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Shared clipboard now works between linked devices, and is on for each one unless you switch it off",
+     "packages": [
+      "wildos-link",
+      "wildos-overlays"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1967,
+   "commit": "35eeff63b43b53fda1a13547e7cbbff1842570f5",
+   "date": "2026-12-22T16:06:48Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Choose what the lock screen shows, with the weather as a new choice",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Docker's files stay out of restore points",
+     "packages": [
+      "wildos-recovery"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Bluetooth battery levels no longer go missing",
+     "packages": [
+      "wildos-desktop"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Starting up no longer waits half a minute for a USB keyboard that doesn't answer",
+     "packages": [
+      "wildos-startup"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1962,
+   "commit": "8932c50506ded77055675d4547f9bf866df7d306",
+   "date": "2026-12-22T15:09:16Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Five more screen savers: Sunset, Drift, Night sky, Contours and Tide",
+     "packages": [
+      "wildos-settings",
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Settings > Keyboard can turn off the message shown when Caps Lock or Num Lock changes",
+     "packages": [
+      "wildos-overlays",
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Clipboard history shows copied picture files, deletes with one click, searches as you type and is easy to find",
+     "packages": [
+      "wildos-branding",
+      "wildos-overlays",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1959,
+   "commit": "b8b4b748ff4c6e761b91f0de60b5ae73951eb900",
+   "date": "2026-12-22T14:48:56Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Turn an Ethernet port off, or choose which one is used first, in Settings and quick settings",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Mail shows and changes an account's server settings, and says what is wrong when a server can't be reached",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "The menu on the maximise button shows only the kind of layout the desktop is using, with a cog for the other",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Linking two PCs no longer waits for ever when the network isn't marked as Home",
+     "packages": [
+      "wildos-link",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1955,
+   "commit": "f054915e17043669e4367e9b95abc66b1752f92d",
+   "date": "2026-12-22T14:00:19Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Choose how see-through the taskbar is, in Settings, Personalisation, Taskbar",
+     "packages": [
+      "wildos-settings",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Open the whole Windows desktop from Start or the taskbar",
+     "packages": [
+      "wildos-branding",
+      "wildos-winmode"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Stop one Windows app going online, in Settings, Windows apps",
+     "packages": [
+      "wildos-settings",
+      "wildos-winmode"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "You can choose to have no password on your account",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings",
+      "wildos-setup",
+      "wildos-startup",
+      "wildos-ui",
+      "wildos-welcome"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Accounts without a password are kept to this PC",
+     "packages": [
+      "wildos-desktop"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Admin prompts wait for Yes when the account has no password",
+     "packages": [
+      "wildos-system-dialogs"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "The copy window is small, and can be minimised to the taskbar",
+     "packages": [
+      "wildos-branding",
+      "wildos-desktop-view",
+      "wildos-files",
+      "wildos-launch",
+      "wildos-overlays"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Windows apps that hide in the notification area show in the tray",
+     "packages": [
+      "wildos-rdp",
+      "wildos-winmode"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Desktop widgets: an edge that is full scrolls while you edit it too",
+     "packages": [
+      "wildos-edgewidgets"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Middle click closes a tab and opens a folder in a new tab again in Files and the other Wild OS apps",
+     "packages": [
+      "wildos-files",
+      "wildos-shell",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The mouse wheel zooms, changes the volume and scrolls again in the places that had stopped answering it",
+     "packages": [
+      "wildos-branding",
+      "wildos-capture",
+      "wildos-edgewidgets",
+      "wildos-files",
+      "wildos-mail",
+      "wildos-music",
+      "wildos-pdf",
+      "wildos-settings",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Start's pinned apps and the clock's calendar no longer race ahead when you scroll on a touchpad",
+     "packages": [
+      "wildos-branding"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1943,
+   "commit": "8d1f4647ed19de05f10a06c001196da732db3b7a",
+   "date": "2026-12-22T12:44:03Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Choosing where to install no longer draws extra boxes around the choices",
+     "packages": [
+      "calamares",
+      "wildos-installer"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1941,
+   "commit": "9429dcb4391af33f5476430e2305865c1b36a261",
+   "date": "2026-12-22T11:44:47Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "The installer starts in Arabic, and Tamil text fits its pages",
+     "packages": [
+      "calamares",
+      "wildos-installer"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1939,
+   "commit": "27fbc0c5f628aaa09b1074ed8d9935c44b80d169",
+   "date": "2026-12-22T11:23:56Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "The installer is translated into German, Spanish, Italian, Portuguese and Catalan",
+     "packages": [
+      "wildos-installer"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "The installer is translated into Dutch, Swedish, Danish, Norwegian, Finnish and Estonian",
+     "packages": [
+      "wildos-installer"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "The installer is translated into Turkish, Arabic, Indonesian, Malay, Filipino and Lithuanian",
+     "packages": [
+      "wildos-installer"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "The installer is translated into Japanese, Korean, Chinese, Thai and Vietnamese",
+     "packages": [
+      "wildos-installer"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "The installer is translated into Polish, Czech, Slovak, Slovenian, Croatian and Serbian",
+     "packages": [
+      "wildos-installer"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "The installer is translated into Russian, Ukrainian, Bulgarian, Romanian, Hungarian and Greek",
+     "packages": [
+      "wildos-installer"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "The installer is translated into Hindi, Bengali, Marathi, Tamil, Telugu and Latvian",
+     "packages": [
+      "wildos-installer"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Wild OS asks whether a new network is your home, work or public, and Work is a choice of its own",
+     "packages": [
+      "wildos-branding",
+      "wildos-files",
+      "wildos-settings",
+      "wildos-setup",
+      "wildos-system-dialogs",
+      "wildos-ui",
+      "wildos-welcome"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The installer's error messages read properly in Romanian and Bulgarian",
+     "packages": [
+      "wildos-installer"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The installer's error messages read properly in Hindi",
+     "packages": [
+      "wildos-installer"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Files closes cleanly when it is told to quit with a window open",
+     "packages": [
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The sign-in, lock and start-up screens, Mail and every other app follow your language",
+     "packages": [
+      "wildos-backup",
+      "wildos-base",
+      "wildos-branding",
+      "wildos-capture",
+      "wildos-cooler",
+      "wildos-edgewidgets",
+      "wildos-files",
+      "wildos-installs",
+      "wildos-link",
+      "wildos-mail",
+      "wildos-notes",
+      "wildos-overlays",
+      "wildos-pdf",
+      "wildos-portal",
+      "wildos-rdp",
+      "wildos-recovery",
+      "wildos-report",
+      "wildos-settings",
+      "wildos-setup",
+      "wildos-store",
+      "wildos-system-dialogs",
+      "wildos-ui",
+      "wildos-winmode"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1927,
+   "commit": "b508576d278746ed0e2fe6824a8d65a8ed5e2d11",
+   "date": "2026-12-22T10:58:30Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Drag with the right button to choose Copy, Move or Create shortcuts, and undo new items on the desktop",
+     "packages": [
+      "wildos-desktop-view",
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Wild OS tells you when a network isn't giving your PC an address, and lets you try again",
+     "packages": [
+      "wildos-branding",
+      "wildos-settings",
+      "wildos-system-dialogs",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "The installer can speak every language Wild OS does, with a language button on its first page",
+     "packages": [
+      "calamares",
+      "wildos-branding",
+      "wildos-installer",
+      "wildos-live"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Language, Table of Contents and other ribbon buttons in Write, Tables and Slides open their menus instead of crashing",
+     "packages": [
+      "wildos-office"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Approving a driver for Secure Boot says what went wrong when it didn't work",
+     "packages": [
+      "wildos-report",
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Write, Tables and Slides are in your language all the way through, not just the ribbon",
+     "packages": [
+      "wildos-office"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Shutting down while Wild OS installs drivers or parts of Office in the background no longer blocks later updates",
+     "packages": [
+      "wildos-office",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1919,
+   "commit": "bfacfe2eacd996ef54833b7a5b5514e34b6062be",
+   "date": "2026-12-22T10:04:35Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Create shortcut is in the right-click menu of the desktop, files and folders",
+     "packages": [
+      "wildos-desktop-view",
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Windows apps can have a coloured border, so you can tell them from the same app in Wild OS",
+     "packages": [
+      "wildos-settings",
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "You can have one wallpaper for light mode and another for dark mode",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "The Goodix 27c6:5395 fingerprint reader in laptops like the Dell Precision 5540 and XPS 15 7590 can be set up",
+     "packages": [
+      "libfprint",
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Terminal starts in the Wild OS colours on new accounts",
+     "packages": [
+      "wildos-remote",
+      "wildos-terminal"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Built-in 4G and 5G modems can connect, and older games find game controllers",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "A PDF printer shows the folder it saves to, with a button to open it",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Reports include the graphics card's firmware and what it did in earlier start-ups",
+     "packages": [
+      "wildos-report"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Shortcuts to web pages get a proper sized icon instead of a tiny one",
+     "packages": [
+      "wildos-desktop-view",
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Print in Terminal's right-click menu is no longer right under Paste",
+     "packages": [
+      "wildos-terminal"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The FaceTime HD camera in 2013 to 2017 Macs starts once its driver is installed",
+     "packages": [
+      "wildos-facetimehd-dkms"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Brave, Chrome and Chromium are readable on Radeon HD 5000 and 6000 graphics",
+     "packages": [
+      "wildos-desktop"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Wi-Fi gives its address back when it disconnects, and problem reports show how the network stands",
+     "packages": [
+      "wildos-report",
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Remote desktops fill the window and the monitor they're on",
+     "packages": [
+      "wildos-rdp",
+      "wildos-remote"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "An AMD graphics card that failed to start is also put right from safe graphics",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Dragging folders in Files' sidebar moves the one you picked up, to where the line shows",
+     "packages": [
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Quick settings makes room for the music card, so the volume and brightness sliders stay in reach",
+     "packages": [
+      "wildos-branding",
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The taskbar underglow no longer blocks clicks on the icons below it",
+     "packages": [
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "\"Num Lock on\" no longer shows every time you sign in",
+     "packages": [
+      "wildos-overlays"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Report a problem keeps long translations inside their boxes",
+     "packages": [
+      "wildos-report"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1899,
+   "commit": "41bad2fc0c6e8adebf71e98ae00db32bfd68ecde",
+   "date": "2026-12-22T09:43:32Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Terminal has text, background and prompt colours of your own",
+     "packages": [
+      "wildos-remote",
+      "wildos-settings",
+      "wildos-terminal",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Windows mode setup says why it is stuck at 25% instead of trying for hours",
+     "packages": [
+      "wildos-winmode"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The mouse wheel scrolls folders in Files' List view",
+     "packages": [
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Files asks for a password when a NAS hides a shared folder from guests",
+     "packages": [
+      "kio-extras"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Wi-Fi with Broadcom's own driver connects again on Macs and PCs whose chip won't take a private address",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Vietnamese, Chinese, Japanese and Korean typing works in Windows apps",
+     "packages": [
+      "wildos-rdp"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1893,
+   "commit": "31ca2277421ed9d5e882fe57982fa2b3b8606e34",
+   "date": "2026-12-21T13:13:39Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Starting a game no longer asks to close your Windows apps",
+     "packages": [
+      "wildos-proton",
+      "wildos-settings",
+      "wildos-winmode"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1892,
+   "commit": "675f4cefbccec96ff092f5ed6b0ee938161a0952",
+   "date": "2026-12-21T12:58:31Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Terminal deletes or types over text selected in the command line",
+     "packages": [
+      "wildos-terminal"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1891,
+   "commit": "595d8c864af05b10cfcdbe2fe295ce16a8ca6456",
+   "date": "2026-12-21T12:53:28Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Write, Tables and Slides are Wild OS Office throughout, with no LibreOffice name or links left",
+     "packages": [
+      "libreoffice",
+      "wildos-office"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "LibreOffice Draw in \"Open with\" is called Wild OS Office Draw",
+     "packages": [
+      "wildos-desktop"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1889,
+   "commit": "5b06530b3e3e9728f0d974a380948cc52f96f473",
+   "date": "2026-12-21T11:44:00Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Rewind leaves installed Steam games out of its versions",
+     "packages": [
+      "wildos-files",
+      "wildos-recovery"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1888,
+   "commit": "b44472d8eca5c6e273e3ded73162a903c4338c12",
+   "date": "2026-12-21T11:18:45Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Files show the icon of the app that opens them",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Long file names on the desktop no longer cover the icon below",
+     "packages": [
+      "wildos-desktop-view"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1886,
+   "commit": "1e017612dd88a87faa4cbef3f920c036835fbd7b",
+   "date": "2026-12-21T11:07:00Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Apps installed for everyone update without the administrator password",
+     "packages": [
+      "wildos-desktop"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The EgisTec EH575 fingerprint reader in Acer Swift laptops recognises a swiped finger at sign-in",
+     "packages": [
+      "libfprint"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "A finger just set up in Settings works on the lock screen straight away",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "A fingerprint reader that gets a driver in an update works without restarting the PC",
+     "packages": [
+      "wildos-desktop"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Full screen opens on the monitor the window is on, with two monitors",
+     "packages": [
+      "qt6-wayland"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Windows mode setup says where a stuck Windows install stopped, and tries again",
+     "packages": [
+      "wildos-winmode"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Reports about Windows mode show the Windows screen setup stopped on",
+     "packages": [
+      "wildos-report"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1879,
+   "commit": "f406162db30dd14ef29a761da102be7a300f572c",
+   "date": "2026-12-21T10:55:01Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Music CDs open in Files as Audio CD, a file per song to play or copy to Music",
+     "packages": [
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Resizing a window by its top or bottom edge no longer makes it full height",
+     "packages": [
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Capture no longer opens a new snip after a restart",
+     "packages": [
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "\"mount -t ntfs3\" works, with the kernel's NTFS driver",
+     "packages": [
+      "wildos-base",
+      "wildos-startup"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Windows apps open on PCs where Windows waits for Wild OS to speak first",
+     "packages": [
+      "wildos-rdp",
+      "wildos-winmode"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "An app whose shortcut starts another program counts as open when that program's window shows",
+     "packages": [
+      "wildos-rdp"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1872,
+   "commit": "031ac3c345339a3a5924ca0ee5748a124fc6d964",
+   "date": "2026-12-21T10:38:35Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Installed pointer themes can be chosen in Settings, Accessibility",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Laptop speakers keep playing when a monitor is plugged in over HDMI",
+     "packages": [
+      "wildos-desktop"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1870,
+   "commit": "473e39821a47b3241e845548fa9c7a55c75c9b76",
+   "date": "2026-12-20T21:23:18Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Wi-Fi can use a new private address every time it connects again",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Crash reports include where the app stopped, without saving any of its memory",
+     "packages": [
+      "kcrash",
+      "wildos-report",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The Updates icon's window keeps Check now and Install beside the title again",
+     "packages": [
+      "wildos-ui"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1867,
+   "commit": "c964fd36b5fdd19c75bb845a5af0ced2e71e0f47",
+   "date": "2026-12-20T21:09:59Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "The Synaptics fingerprint reader in HP G6 laptops like the ZBook 17 G6 can be set up",
+     "packages": [
+      "libfprint",
+      "wildos-validity-data"
+     ]
+    }
+   ]
+  },
+  {
+   "build": 1866,
+   "commit": "805899f0f8d7c9a50d683a0a6eaf84f203ae90a4",
+   "date": "2026-12-20T18:42:56Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "The safe graphics line in Devices is translated in every language",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "The NVIDIA driver steps and kept back updates are translated in every language",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Safe graphics no longer makes the graphics card look broken",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  }
+ ]
+}
