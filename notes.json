@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 2117,
+   "commit": "c2531f51cad0667723a077a9b557ee613172ae17",
+   "date": "2026-12-26T16:25:23Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Any app can be hidden from Start, and brought back from the end of All apps",
+     "packages": [
+      "wildos-branding"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2116,
    "commit": "b62becbca9ea2b3b4e1b5aba8247eef561de01e5",
    "date": "2026-12-26T15:57:46Z",
@@ -1760,71 +1774,6 @@
       "wildos-system-dialogs",
       "wildos-ui",
       "wildos-winmode"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1927,
-   "commit": "b508576d278746ed0e2fe6824a8d65a8ed5e2d11",
-   "date": "2026-12-22T10:58:30Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Drag with the right button to choose Copy, Move or Create shortcuts, and undo new items on the desktop",
-     "packages": [
-      "wildos-desktop-view",
-      "wildos-files"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Wild OS tells you when a network isn't giving your PC an address, and lets you try again",
-     "packages": [
-      "wildos-branding",
-      "wildos-settings",
-      "wildos-system-dialogs",
-      "wildos-ui"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "The installer can speak every language Wild OS does, with a language button on its first page",
-     "packages": [
-      "calamares",
-      "wildos-branding",
-      "wildos-installer",
-      "wildos-live"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Language, Table of Contents and other ribbon buttons in Write, Tables and Slides open their menus instead of crashing",
-     "packages": [
-      "wildos-office"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Approving a driver for Secure Boot says what went wrong when it didn't work",
-     "packages": [
-      "wildos-report",
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Write, Tables and Slides are in your language all the way through, not just the ribbon",
-     "packages": [
-      "wildos-office"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Shutting down while Wild OS installs drivers or parts of Office in the background no longer blocks later updates",
-     "packages": [
-      "wildos-office",
-      "wildos-settings"
      ]
     }
    ]
