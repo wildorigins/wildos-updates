@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 2104,
+   "commit": "9dc74539d0e0be0b3f85350458e89f3facb38d5f",
+   "date": "2026-12-26T10:56:09Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Mail: changing folder leaves nothing selected behind (D362)",
+     "packages": [
+      "wildos-mail"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2103,
    "commit": "325c27e1cb4b2c3403b0de85b7ac085421906847",
    "date": "2026-12-26T09:58:29Z",
@@ -2065,27 +2079,6 @@
      "text": "An app whose shortcut starts another program counts as open when that program's window shows",
      "packages": [
       "wildos-rdp"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1872,
-   "commit": "031ac3c345339a3a5924ca0ee5748a124fc6d964",
-   "date": "2026-12-21T10:38:35Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Installed pointer themes can be chosen in Settings, Accessibility",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Laptop speakers keep playing when a monitor is plugged in over HDMI",
-     "packages": [
-      "wildos-desktop"
      ]
     }
    ]
