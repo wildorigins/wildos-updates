@@ -8531,18 +8531,18 @@ Description: Wild OS App Bridge for Windows programs
 
 Package: wildos-archive
 Architecture: amd64
-Version: 0.1.15+r2057
+Version: 0.1.16+r2101
 Priority: optional
 Section: utils
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 2316
 Depends: libarchive13t64 (>= 3.4.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), wildos-ui (>= 0.1.16), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, qt6-svg-plugins, 7zip, unar
-Filename: pool/beta/wildos-archive_0.1.15+r2057_amd64.deb
-Size: 491332
-MD5sum: 96a71cb0791fc7f474c365daa9817114
-SHA1: dba8227459ea8f37cb3173be72e99415e7d7f465
-SHA256: d5ceb7263c507e8a82ea048c28e426af046f632103b9f412768ba9b98967f14f
-SHA512: c465a04080394c1167179a17eca0e41f278dade7b7d4b6386cecf5d7b06b9217a213e7211b22a9955e056f4e0261fd04dd857939f361b0c7acd44475c2a706f0
+Filename: pool/beta/wildos-archive_0.1.16+r2101_amd64.deb
+Size: 491108
+MD5sum: 8ae7711a8859db1dd345dcd1da8a2f4e
+SHA1: 114caad5aeaa6a6db00a68cadfb7a1f2a402da85
+SHA256: 586f0fe8fb90272c79d5d3cca3efa9ca472d02f46a9c1a6a705bf1344923385b
+SHA512: 3a2e2d03309bbc7a7c97533e13c56eef7d583a0dffe5ceeb741ec83c6b5d617d071384554b9f3a1d7b660826595aa9f31283b8047133c60de02f01d3def0a334
 Description: Wild OS Archive
  Archive opens ZIP, 7z, RAR and TAR archives and GZ, XZ, BZ2 and ZST
  files, on libarchive. Browse an archive's folders with picture
@@ -8554,18 +8554,18 @@ Description: Wild OS Archive
 
 Package: wildos-backup
 Architecture: amd64
-Version: 0.1.21+r2057
+Version: 0.1.22+r2101
 Priority: optional
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 3397
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6dbusaddons6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6keychain1 (>= 0.13.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), init-system-helpers (>= 1.52), restic, udisks2, pkexec, wildos-ui (>= 0.1.86), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, qt6-svg-plugins
-Filename: pool/beta/wildos-backup_0.1.21+r2057_amd64.deb
-Size: 635800
-MD5sum: db81751ae358c703f084c84796b64bc3
-SHA1: 2a8c9a256130df7eda0ef91c03cbe1777d4b1e4b
-SHA256: e748264f2813a8457a8e5bd8373c76c1e29e9baf0ddf6701b5e7e1dfceb20c37
-SHA512: 7dc3511e878c0a7855a855cbc864390fda7801f39f7ed1efdf598d3052167613129009fef252bf970ae59d2a277ce7b94593428e436a361da4b00823125c8ff6
+Filename: pool/beta/wildos-backup_0.1.22+r2101_amd64.deb
+Size: 636100
+MD5sum: 6595533ed4814883d2ed9013a44ec0a7
+SHA1: 8b5734e537023d1a73b0a65f6f7c8c1753636c50
+SHA256: c7bbc3d9eb5da8cb6ee009ea75a4ad50f9dd72e741568b31b5be058e476b9bbb
+SHA512: 82b60d90cadda691d12b7ad20ea9313be801b02c372affb46b08b6db1b62baeeb17b512c06b193cb8fc23c8a291ca5dbbcb1ad99d2fa272346ddb8a119291df2
 Description: Wild OS Backup
  Backup keeps encrypted copies of your files on your own external drive,
  with restic. Every day at a time you choose it backs up your home
@@ -9062,18 +9062,18 @@ Description: Wild OS live session
 
 Package: wildos-mail
 Architecture: amd64
-Version: 0.2.67+r2099
+Version: 0.2.68+r2101
 Priority: optional
 Section: mail
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 21712
+Installed-Size: 21724
 Depends: libc6 (>= 2.38), libcamel-1.2-64t64 (>= 3.52.3), libebook-1.2-21t64 (>= 3.17), libebook-contacts-1.2-4t64 (>= 3.16.2), libecal-2.0-3 (>= 3.33.4), libedataserver-1.2-27t64 (>= 3.45.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libgpgme11t64 (>= 1.23.2), libical3t64 (>= 3.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6statusnotifieritem6 (>= 6.0.0), liblitehtml0t64 (>= 0.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.7.2), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libsoup-3.0-0 (>= 2.39.3), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), evolution-data-server-camel-providers, evolution-data-server-core, evolution-ews-core (>= 3.56.1-1+wildos2), pst-utils, bubblewrap, gpg, gpg-agent, pinentry-qt | pinentry-gnome3 | pinentry-gtk2 | pinentry-x11, wildos-ui (>= 0.1.93), evolution-data-server-common, dconf-gsettings-backend | gsettings-backend, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-pdf, qml6-module-qtqml-workerscript, sonnet6-plugins, fonts-noto-core
-Filename: pool/beta/wildos-mail_0.2.67+r2099_amd64.deb
-Size: 3903844
-MD5sum: cbd1f3af8cffc3c695c1fc6d4c67adc7
-SHA1: 297dbe4878cd5cfe402be305c93d7b3d09ae5ae9
-SHA256: 5e791a1d0b9313c894fc7d9a1a1d39571d3c2e8fbce5a24892b8d708dd577980
-SHA512: 84353125d9e63509266a45e489ac6ae8506a1c951ac82b5a7fc9928b6c985ca8f25e5bd6813cc4d7d86cc2fa88059f08e73634a70dd34d8b6493ce7759c24809
+Filename: pool/beta/wildos-mail_0.2.68+r2101_amd64.deb
+Size: 3908776
+MD5sum: 0e338e697fa8913fd02d7d8b93739aa3
+SHA1: 7bba4bb2c6bd8dbe60345072979db510ba4ffeb9
+SHA256: e4cb5e33d0e4fe660df02d3c71f563188b0d922c414a8f0ca0afdec8a675e331
+SHA512: fbc4f49f6591956d66c0b88fd774b1115632405d7279eefde0d4ce74c2aad03af06013ba25536b91f6a42621028eaca8d7dd41cab841a8b07f87f0455a84a767
 Description: Wild OS Mail
  Email for Wild OS on evolution-data-server's mail engine: IMAP and SMTP
  accounts kept on the PC for offline reading, messages drawn without
@@ -9090,18 +9090,18 @@ Description: Wild OS Mail
 
 Package: wildos-music
 Architecture: amd64
-Version: 0.1.20+r2075
+Version: 0.1.21+r2101
 Priority: optional
 Section: sound
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 2140
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6multimedia6 (>= 6.6.1), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), libtag2 (>= 2.0), wildos-ui (>= 0.1.54), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
-Filename: pool/beta/wildos-music_0.1.20+r2075_amd64.deb
-Size: 467256
-MD5sum: ad9cd5442ed74b019e885dd5ae13c310
-SHA1: 81a0a0c32e416afd516b2ab521dde76cb28d96a5
-SHA256: 9ac88a0d4bf8489a762362cb1e1580c0024ccdf84469fc50c109ed57f707e35a
-SHA512: eacbe1c1ac48fd7866d245951055814548cd838f3e9f33f0c3c362854ce47f77700f46d50b16a5a99068bdd9eda9a0b4c95cd1b0e68df2ca9ba809911be0e1a6
+Filename: pool/beta/wildos-music_0.1.21+r2101_amd64.deb
+Size: 468104
+MD5sum: 40e66eaf0f030eea426b06d3282ab827
+SHA1: c9aab420a68159ac846d0b5c63f519720e22eb90
+SHA256: df3a097b0dc7f5440a1a73fa5b15c8d92cc9fb2c5fa6635d172d28c8b98d1913
+SHA512: ebbca11ec6b2596e871d6b64e11839c4494d9b8ce2b21a3bdda75757074d7700bfead185f49d423549e1ff0a9aac1beb644015fcfb139befce294d5969209301
 Description: Wild OS Music
  Music plays the songs in the Music folder in your home folder: by song,
  album, artist or folder, with playlists, liked songs and a mini player
@@ -9186,19 +9186,19 @@ Description: Wild OS pop-ups: clipboard history, emoji and Run
 
 Package: wildos-pdf
 Architecture: amd64
-Version: 0.1.30+r2057
+Version: 0.1.31+r2101
 Priority: optional
 Section: graphics
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 1967
+Installed-Size: 1971
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpoppler-qt6-3t64 (>= 22.11.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6keychain1 (>= 0.13.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libspeechd2 (>= 0.7.1), libstdc++6 (>= 5), wildos-ui (>= 0.1.86), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, fonts-dancingscript, fonts-liberation, speech-dispatcher
 Breaks: wildos-speech (<< 0.1.3)
-Filename: pool/beta/wildos-pdf_0.1.30+r2057_amd64.deb
-Size: 441932
-MD5sum: 03415b4539005c512fbd43657b0713f6
-SHA1: c4f0133db82b57ee7ed5f04019cc525a223394ab
-SHA256: a6eba58748902a4fa7ca1886a7c08e426b78b3798a4867f238b60fc3b087797e
-SHA512: 50d5b4db32c96faaef3215f588c3d32666d3dded4832e4c253968d5a25d54fade71de9ff96c15f10e95866ee5272d6787acabffed44a9e152b4ec6ee9d9b8958
+Filename: pool/beta/wildos-pdf_0.1.31+r2101_amd64.deb
+Size: 442108
+MD5sum: 20bb9781001a4bdf8daf1a0357c82e04
+SHA1: 09fbc82b7d803ab9661a85889618f7b112137f32
+SHA256: c5508b68df5ef84a52e139aabe4642b4220905fc225d01b7bfce8aa5ffcc9073
+SHA512: b48c0e8237c21256fcc8994534a6cf9a0415d8fa697e538b1909d05abeb33a808ebe27de64029f7a766b7141bab9829586b08cdd56389183d446c4275bb4b65d
 Description: Wild OS PDF
  PDF reads, fills in and signs PDF files, on Poppler, the engine Okular and
  Evince draw with. Highlight text, draw and type on pages, fill in
