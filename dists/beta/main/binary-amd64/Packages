@@ -8598,7 +8598,7 @@ Description: Wild OS base system
 
 Package: wildos-branding
 Architecture: all
-Version: 0.1.303+r2099
+Version: 0.1.304+r2103
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
@@ -8606,12 +8606,12 @@ Installed-Size: 95617
 Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.90), wildos-shell (>= 0.1.115), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.29), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth, plymouth-label, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
 Conflicts: plasma-welcome
-Filename: pool/beta/wildos-branding_0.1.303+r2099_all.deb
-Size: 43125844
-MD5sum: d417cbe0f451d2ac5c264687a5beb134
-SHA1: 91e9cf85e82c47afc3cc6ef989bd9d54a79f1fe6
-SHA256: 8429758b61fd0e378ef3098dda5ce81c844963d9bf63e94cd2e5b8d7a83c694b
-SHA512: 96314d61f04b486bcdebb93a674738f94207d410ac3bbff37da44377d0fa66f2085d053c9234de4e8fd3ef159a328ae656b3c1a6aa0f9f8836ebe245671f9563
+Filename: pool/beta/wildos-branding_0.1.304+r2103_all.deb
+Size: 43125556
+MD5sum: 9ac8f7cb21160ae1493ea2e4ac1935a3
+SHA1: d581b57bf5b738aafecbe36594bca700d89655fc
+SHA256: 09ca74beaea340f6484918e0f2908007e9bd7e3f244c4b126d2352385fc94a20
+SHA512: 0dcbcd177213d44d325528c16c91443df3e76d2b07281c09637517e54aa757af4e4c271bb58d23ea74360fc49d32ddd3302b61d0c6b3ba5157dae8d316b2f1ac
 Description: Wild OS look and feel
  The Wild OS desktop as drawn in the Wild OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -8844,7 +8844,7 @@ Description: Fluent icon theme, yellow, for Wild OS
 
 Package: wildos-fonts
 Architecture: all
-Version: 0.1.303+r2099
+Version: 0.1.304+r2103
 Multi-Arch: foreign
 Priority: optional
 Section: x11
@@ -8852,12 +8852,12 @@ Source: wildos-branding
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 305
 Depends: fontconfig
-Filename: pool/beta/wildos-fonts_0.1.303+r2099_all.deb
-Size: 125392
-MD5sum: 42734625483041a4963a2fffb6a1852c
-SHA1: eb6b2ba5a823276e3c68c4591b78d87027322510
-SHA256: cd145a9f06f065f716005811942238fd8074818f8d15aeb6d5a21b2c5f1ee95e
-SHA512: 5334aff13cec0724ba6f94530bc401959ec31d3b0ffdca1731c01a75fbe987a2d85fabb0eac995da62c57dcd5f4346038e683643996ffabb4fe5b4fc40f5678f
+Filename: pool/beta/wildos-fonts_0.1.304+r2103_all.deb
+Size: 125488
+MD5sum: d645a261b0a041a75907ab69dc967ae2
+SHA1: 0db94f1ff3bc047c96b94026f73314c4ab2ef646
+SHA256: eeadd8c5f756c885b5e754ec41417cd6234d66484c7c76691963f13188c07d7e
+SHA512: 778cbf8449741bd3040fbfff9c832c4a27bb579dc612eeecdc1544327330c913fd67aa915346ef2e119d55da99ec15147e5c1528ce27c6ab3196f8b30c80a972
 Description: Albert Sans, the Wild OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Wild OS app, the
@@ -9062,18 +9062,18 @@ Description: Wild OS live session
 
 Package: wildos-mail
 Architecture: amd64
-Version: 0.2.69+r2102
+Version: 0.2.70+r2103
 Priority: optional
 Section: mail
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 21724
 Depends: libc6 (>= 2.38), libcamel-1.2-64t64 (>= 3.52.3), libebook-1.2-21t64 (>= 3.17), libebook-contacts-1.2-4t64 (>= 3.16.2), libecal-2.0-3 (>= 3.33.4), libedataserver-1.2-27t64 (>= 3.45.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libgpgme11t64 (>= 1.23.2), libical3t64 (>= 3.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6statusnotifieritem6 (>= 6.0.0), liblitehtml0t64 (>= 0.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.7.2), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libsoup-3.0-0 (>= 2.39.3), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), evolution-data-server-camel-providers, evolution-data-server-core, evolution-ews-core (>= 3.56.1-1+wildos2), pst-utils, bubblewrap, gpg, gpg-agent, pinentry-qt | pinentry-gnome3 | pinentry-gtk2 | pinentry-x11, wildos-ui (>= 0.1.93), evolution-data-server-common, dconf-gsettings-backend | gsettings-backend, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-pdf, qml6-module-qtqml-workerscript, sonnet6-plugins, fonts-noto-core
-Filename: pool/beta/wildos-mail_0.2.69+r2102_amd64.deb
-Size: 3906632
-MD5sum: fadb2fcbb013e9f88f79f358975c8f48
-SHA1: 5fd5893fbafffa2819a6c86213e35e0097102301
-SHA256: fe09f6b5d5f3d2e68243e9200dbd2f0981e74ee186405c41cc777abeecc1f813
-SHA512: 72d6c23f5b49769534b0c4140a5ab9daecee4854b6c4cb29e66ddd4f7bdc5b1bdc7fa736811aee568208c5375d423fcd01d203d750c1f4cec463155fc494fcd3
+Filename: pool/beta/wildos-mail_0.2.70+r2103_amd64.deb
+Size: 3905644
+MD5sum: 5b43a95202167877c821d3c163f418c4
+SHA1: b409fc9a7ec6857dbb6974c5ea30f8a0133e355c
+SHA256: 5ed3848d8162c29e726b4cb5cf95255968e2d7cc608714f78b6058b8c1230229
+SHA512: f213011724d23336f7c3fe68930b7262c368fecd57b0352d0af0919cc6f3aa30cf86c9c075d17287c94b8f9af243ae95048577503ea595d224c41414295a5d5b
 Description: Wild OS Mail
  Email for Wild OS on evolution-data-server's mail engine: IMAP and SMTP
  accounts kept on the PC for offline reading, messages drawn without
