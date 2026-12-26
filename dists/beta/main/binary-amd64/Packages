@@ -1248,7 +1248,7 @@ Description: Screenshot capture utility
 
 Package: kio-extras-data
 Architecture: all
-Version: 4:25.04.3-1+wildos2
+Version: 4:25.04.3-1+wildos3
 Priority: optional
 Section: kde
 Source: kio-extras
@@ -1257,12 +1257,12 @@ Installed-Size: 6103
 Depends: perl:any
 Breaks: kio-extras (<< 4:24.12.2-2~), kio-mtp (<< 0.75+git20140304-1ubuntu1~)
 Replaces: kio-extras (<< 4:24.12.2-2~), kio-mtp (<< 0.75+git20140304-1ubuntu1~)
-Filename: pool/beta/kio-extras-data_25.04.3-1+wildos2_all.deb
-Size: 1172560
-MD5sum: fea8457af2758dfb264650b74a11ff8a
-SHA1: 83a83a1626d6dab33a4a323046a1d0be93fc62a6
-SHA256: 47954714b6806a08ef6068c243e28c679a40d2a3d9a1d67c8aa44c55254c8f2d
-SHA512: d7174158c807bf5fcf710225f9cd2b4e912a33472306f1ff215630fc5aa9ec318834f6ff7e7873de3917f3828c9fff712058986344ac7df94b6d9740ef98da56
+Filename: pool/beta/kio-extras-data_25.04.3-1+wildos3_all.deb
+Size: 1172576
+MD5sum: ce3000705276ccab7b996cd7c11e6654
+SHA1: 94be9ad0de03543c20bfaf76cf1bace26d222cbd
+SHA256: 164ed6cbd06bbd3c45dc8cb24132450df5e6c2b5d23d1cfcb38eb175dcb1c74c
+SHA512: 489b1e4d1eab7af9956066f14bbde14edf63b95cc43974a031af0af56de3f120b3e60cbffbaea1f446eecf954a5a8bcf210361881999967a9b60a8ab56275336
 Homepage: https://invent.kde.org/network/kio-extras
 Description: Extra functionality for kioslaves data files
  A kioslave is a plugin designed to be intimately familiar with a certain
@@ -1275,21 +1275,21 @@ Description: Extra functionality for kioslaves data files
 
 Package: kio-extras
 Architecture: amd64
-Version: 4:25.04.3-1+wildos2
+Version: 4:25.04.3-1+wildos3
 Priority: optional
 Section: kde
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 3168
-Depends: kio-extras-data (= 4:25.04.3-1+wildos2), kio6, libappimage1.0abi1t64 (>= 1.0.4-3~), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libimobiledevice-1.0-6 (>= 1.3.0), libkdsoap-qt6-2 (>= 2.2.0), libkdsoapwsdiscoveryclient0 (>= 0.4.0), libkexiv2qt6-0 (>= 24.05.1), libkf6archive6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6dnssd6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6syntaxhighlighting6 (>= 6.0.0), libkf6textwidgets6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.3.0), libmtp9t64 (>= 1.1.21), libopenexr-3-1-30 (>= 3.2.12), libphonon4qt6-4t64 (>= 4:4.12.0), libplasmaactivities6 (>= 6.0.5), libplasmaactivitiesstats1 (>= 6.1.0), libplist-2.0-4 (>= 2.3.0), libproxy1v5 (>= 0.5.3), libqt6core5compat6 (>= 6.6.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.5.0+dfsg~), libqt6network6 (>= 6.5.0+dfsg~), libqt6sql6 (>= 6.5.0+dfsg~), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.5.0+dfsg~), libsmbclient0 (>= 2:4.12.0+dfsg), libssh-4 (>= 0.11.1), libstdc++6 (>= 14), libtag2 (>= 2.0), libtirpc3t64 (>= 1.0.2), libxcursor1 (>> 1.1.2), phonon4qt6
+Depends: kio-extras-data (= 4:25.04.3-1+wildos3), kio6, libappimage1.0abi1t64 (>= 1.0.4-3~), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libimobiledevice-1.0-6 (>= 1.3.0), libkdsoap-qt6-2 (>= 2.2.0), libkdsoapwsdiscoveryclient0 (>= 0.4.0), libkexiv2qt6-0 (>= 24.05.1), libkf6archive6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6dnssd6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6syntaxhighlighting6 (>= 6.0.0), libkf6textwidgets6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.3.0), libmtp9t64 (>= 1.1.21), libopenexr-3-1-30 (>= 3.2.12), libphonon4qt6-4t64 (>= 4:4.12.0), libplasmaactivities6 (>= 6.0.5), libplasmaactivitiesstats1 (>= 6.1.0), libplist-2.0-4 (>= 2.3.0), libproxy1v5 (>= 0.5.3), libqt6core5compat6 (>= 6.6.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.5.0+dfsg~), libqt6network6 (>= 6.5.0+dfsg~), libqt6sql6 (>= 6.5.0+dfsg~), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.5.0+dfsg~), libsmbclient0 (>= 2:4.12.0+dfsg), libssh-4 (>= 0.11.1), libstdc++6 (>= 14), libtag2 (>= 2.0), libtirpc3t64 (>= 1.0.2), libxcursor1 (>> 1.1.2), phonon4qt6
 Recommends: libkf6kcmutils-bin, systemsettings
 Breaks: kio (<< 5.115.0-7~), kio-extras-data (<< 4:24.12.2-2~)
 Replaces: kio (<< 5.115.0-7~), kio-extras-data (<< 4:24.12.2-2~)
-Filename: pool/beta/kio-extras_25.04.3-1+wildos2_amd64.deb
-Size: 689784
-MD5sum: 7da37bd55a61ec7235b086c246f186b0
-SHA1: 475231f6528bf516c23513cbd15d7126e99682f0
-SHA256: 0ba6ffbde4aa35370521eac259e9faad3b4aba98c2aa711589ac7033acc07172
-SHA512: c1a1a4f0b123f221d06c63be636659b9022a6a6047d58290d100985e8d68881628153bdca14b26e30ff729368749efb7868156095c86bd945a37687e3fd4d29b
+Filename: pool/beta/kio-extras_25.04.3-1+wildos3_amd64.deb
+Size: 688432
+MD5sum: bc0468b6203767bfb2d9d3a95b369dc5
+SHA1: a6937300cca1f0b80bf157010282a55f3cbb41e1
+SHA256: c434b4717d0057e4fd44d360a50d050838b3b10bb9842c1076899b22d151bb41
+SHA512: 02e3f29c8e62b6a47af2141d8a89516c9312419e1882d91866b8e578f67f598c333f0a8c5a66da88a34ee0a2e71d99ed3df224f82821e3d36ef67ba66e91ab75
 Homepage: https://invent.kde.org/network/kio-extras
 Description: Extra functionality for kioslaves
  A kioslave is a plugin designed to be intimately familiar with a certain
@@ -1302,7 +1302,7 @@ Description: Extra functionality for kioslaves
 
 Package: kio6
 Architecture: amd64
-Version: 6.13.0-6+wildos4
+Version: 6.13.0-6+wildos5
 Priority: optional
 Section: libs
 Source: kf6-kio
@@ -1310,12 +1310,12 @@ Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 14500
 Depends: kded6, kwallet6, libacl1 (>= 2.2.23), libc6 (>= 2.38), libkf6archive6 (>= 6.13.0~), libkf6authcore6 (>= 6.13.0~), libkf6configcore6 (>= 6.13.0~), libkf6coreaddons6 (>= 6.13.0~), libkf6crash6 (>= 6.13.0~), libkf6dbusaddons6 (>= 6.13.0~), libkf6doctools6 (>= 6.13.0~), libkf6i18n6 (>= 6.13.0~), libkf6kiocore6 (>= 6.0.0), libkf6kiogui6 (>= 6.3.0), libkf6service-bin, libkf6service6 (>= 6.13.0~), libkf6solid6 (>= 6.13.0~), libkf6wallet6 (>= 6.13.0~), libkf6widgetsaddons6 (>= 6.13.0~), libkf6windowsystem6 (>= 6.13.0~), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.6.0~), libqt6gui6 (>= 6.6.0~), libqt6network6 (>= 6.8.2), libqt6widgets6 (>= 6.6.0~), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 13.1), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), qt6-base-private-abi (= 6.8.2)
 Recommends: switcheroo-control, systemsettings
-Filename: pool/beta/kio6_6.13.0-6+wildos4_amd64.deb
-Size: 2150592
-MD5sum: 5f847e74f317f6b7344c49560c7e09c3
-SHA1: 313afe8f2705aa0954a3662df431afe8a1a5ec9b
-SHA256: c7eaedff181a4658f545e5c1ba61ee492d589e30d45e02f5a8041e7d3bd2c87a
-SHA512: 55811025382439f82d3747460cd52bdc4999739723b61cc00b544b9b802e42af74710874f51645941708c0849158595150a4e10d5b15a910ac341cf8e46c3a30
+Filename: pool/beta/kio6_6.13.0-6+wildos5_amd64.deb
+Size: 2149700
+MD5sum: e98e16e3fa9a3906388798c28fc160be
+SHA1: f750e922a5de83c3e02d6ec83780f5de238906a8
+SHA256: f25f746dfd8eeb49928bd8b3a6cea65048aa77ba8308f79be1612fad4c5b6f44
+SHA512: b20bbc123ae790eae8116fb6335a74633be0007ba659d66283aaf4ae594681013f271e5b723d29691c6d81c7147de3ec8d4e219c7c58d109ddcaf5eab87ccab0
 Homepage: https://invent.kde.org/frameworks/kio
 Description: resource and network access abstraction
  KDE Input/Output framework provides a single API for
@@ -2547,20 +2547,20 @@ Description: Configurable global shortcut support
 
 Package: libkf6kio-dev
 Architecture: amd64
-Version: 6.13.0-6+wildos4
+Version: 6.13.0-6+wildos5
 Priority: optional
 Section: libdevel
 Source: kf6-kio
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 992
-Depends: libkf6bookmarks-dev (>= 6.13.0~), libkf6completion-dev (>= 6.13.0~), libkf6config-dev (>= 6.13.0~), libkf6coreaddons-dev (>= 6.13.0~), libkf6itemviews-dev (>= 6.13.0~), libkf6jobwidgets-dev (>= 6.13.0~), libkf6service-dev (>= 6.13.0~), libkf6solid-dev (>= 6.13.0~), libkf6widgetsaddons-dev (>= 6.13.0~), libkf6windowsystem-dev (>= 6.13.0~), qt6-base-dev (>= 6.6.0~), libc6 (>= 2.4), libkf6kiofilewidgets6 (= 6.13.0-6+wildos4), libkf6kiowidgets6 (= 6.13.0-6+wildos4), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.6.0~), libstdc++6 (>= 5), libkf6kiocore6 (= 6.13.0-6+wildos4), libkf6kiogui6 (= 6.13.0-6+wildos4)
-Recommends: libkf6kio-doc (= 6.13.0-6+wildos4)
-Filename: pool/beta/libkf6kio-dev_6.13.0-6+wildos4_amd64.deb
-Size: 178272
-MD5sum: 472f8e6f4cee5cf6b2eb0468f9bff8ce
-SHA1: 5bb4decb677226698b313bc76d2343993d1e691a
-SHA256: de2473e3cec8d4eefc490448aebf8aee042f99c32af41fe8bf81680e5243b00f
-SHA512: e425d732772c7ee8f9e1e2f4f6281effcaefb8ae84ddf3f54f9dbb9f61170cf0310cf1ff8e155800225f6f67e150b9b60b535de27057bc9c0752d024c95d96b8
+Depends: libkf6bookmarks-dev (>= 6.13.0~), libkf6completion-dev (>= 6.13.0~), libkf6config-dev (>= 6.13.0~), libkf6coreaddons-dev (>= 6.13.0~), libkf6itemviews-dev (>= 6.13.0~), libkf6jobwidgets-dev (>= 6.13.0~), libkf6service-dev (>= 6.13.0~), libkf6solid-dev (>= 6.13.0~), libkf6widgetsaddons-dev (>= 6.13.0~), libkf6windowsystem-dev (>= 6.13.0~), qt6-base-dev (>= 6.6.0~), libc6 (>= 2.4), libkf6kiofilewidgets6 (= 6.13.0-6+wildos5), libkf6kiowidgets6 (= 6.13.0-6+wildos5), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.6.0~), libstdc++6 (>= 5), libkf6kiocore6 (= 6.13.0-6+wildos5), libkf6kiogui6 (= 6.13.0-6+wildos5)
+Recommends: libkf6kio-doc (= 6.13.0-6+wildos5)
+Filename: pool/beta/libkf6kio-dev_6.13.0-6+wildos5_amd64.deb
+Size: 178264
+MD5sum: 60a1aface4162df6333d0bb8c30ab60b
+SHA1: 23f2b4a91e7195b8317714e128f5dfb948462159
+SHA256: cf658ba35e4f3e3be038deaf6c8b324e7bb80cb6d150afb49d52958e85acf25e
+SHA512: 3b05568d052d750d4d6c9b7d911794988ca2f4d46a3cc62194bc1fd432c042cafb6d29113bd385346c892957d6a7ab4c07a2f2523ff4e8c497850ab72fb44bf7
 Homepage: https://invent.kde.org/frameworks/kio
 Description: resource and network access abstraction (development files)
  KDE Input/Output framework provides a single API for
@@ -2573,19 +2573,19 @@ Description: resource and network access abstraction (development files)
 
 Package: libkf6kio-doc
 Architecture: all
-Version: 6.13.0-6+wildos4
+Version: 6.13.0-6+wildos5
 Multi-Arch: foreign
 Priority: optional
 Section: doc
 Source: kf6-kio
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 3456
-Filename: pool/beta/libkf6kio-doc_6.13.0-6+wildos4_all.deb
-Size: 1861312
-MD5sum: a6467c769277ee952e5d1106a47bbde7
-SHA1: 2ca0abd4fdf67f4c34ebbb5653d5e626e2a09e3e
-SHA256: b9091ebfd43a65dca591ec7afd566a38ee90606365af43c0ef51e73be481ebee
-SHA512: e8227128ca661c6e003e7eeee84d73a9f858a4d5ddf0531c2cf326d559581e95d3f3fe5b6a5b5a8262469ec03cfacac131b2f27a3812e13a1ed36c4127e00a82
+Filename: pool/beta/libkf6kio-doc_6.13.0-6+wildos5_all.deb
+Size: 1861088
+MD5sum: 0914b16e7f09521b80baf43a588fc99d
+SHA1: b4abb19124814911092a8379e9bd8c783aaaf02c
+SHA256: 363dbfc57bed5b2af6f56c7460d8997e0d8a3acb1117f4ffab0a394704d47cc5
+SHA512: 76af26afd4813188e8d722228003e332e553aafbec87e63036c5256c50690449e81617496c6b6646648b9ea1fdefee17f660d93b72818053d63365464661ad9a
 Homepage: https://invent.kde.org/frameworks/kio
 Description: resource and network access abstraction (documentation)
  KDE Input/Output framework provides a single API for
@@ -2598,7 +2598,7 @@ Description: resource and network access abstraction (documentation)
 
 Package: libkf6kiocore6
 Architecture: amd64
-Version: 6.13.0-6+wildos4
+Version: 6.13.0-6+wildos5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -2606,12 +2606,12 @@ Source: kf6-kio
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1745
 Depends: libacl1 (>= 2.2.23), libc6 (>= 2.38), libkf6authcore6 (>= 6.13.0~), libkf6configcore6 (>= 6.13.0~), libkf6coreaddons6 (>= 6.13.0~), libkf6crash6 (>= 6.13.0~), libkf6i18n6 (>= 6.13.0~), libkf6service-bin, libkf6service6 (>= 6.13.0~), libmount1 (>= 2.24.2), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6network6 (>= 6.8.2), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 11)
-Filename: pool/beta/libkf6kiocore6_6.13.0-6+wildos4_amd64.deb
-Size: 510112
-MD5sum: 45676f11440f4f80148d8de5a042b10c
-SHA1: 1a3b3e1d50afd5367f82aabf15c2447f42154013
-SHA256: d874e9249b10f159838055849b78b25d1771884fc8e4f8ef89b2a4402f3276ec
-SHA512: c03b66dceb9217ce62e2b613d97cb54a95cd9223ea8abdcffff369a11c0f45e913ba54b713c661149034e199b3db54151e5c2e673979f91e5327423f3fb1e442
+Filename: pool/beta/libkf6kiocore6_6.13.0-6+wildos5_amd64.deb
+Size: 510092
+MD5sum: 1998160bb80b29edd1dbf4fd56b32095
+SHA1: 125c772246bbef32b970449fed815ae0b4b279c8
+SHA256: 74d38e5e40f8f2b880f79c287143befce2bf478c73f82cba4bd3703d25fb8fd0
+SHA512: 0d6b527f34694b91442357eb9b4db8f93cd34589d7c162c54ad031ffe0eddcae2e4d8a55a1097bf503adc553405b99a62d942327183a403ebc8718185192abd8
 Homepage: https://invent.kde.org/frameworks/kio
 Description: resource and network access abstraction (KIO core library)
  KDE Input/Output framework provides a single API for
@@ -2624,7 +2624,7 @@ Description: resource and network access abstraction (KIO core library)
 
 Package: libkf6kiofilewidgets6
 Architecture: amd64
-Version: 6.13.0-6+wildos4
+Version: 6.13.0-6+wildos5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -2632,12 +2632,12 @@ Source: kf6-kio
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1266
 Depends: libc6 (>= 2.14), libkf6bookmarks6 (>= 6.13.0~), libkf6bookmarkswidgets6 (>= 6.13.0~), libkf6colorscheme6 (>= 6.13.0~), libkf6completion6 (>= 6.13.0~), libkf6configcore6 (>= 6.13.0~), libkf6configgui6 (>= 6.13.0~), libkf6coreaddons6 (>= 6.13.0~), libkf6guiaddons6 (>= 6.13.0~), libkf6i18n6 (>= 6.13.0~), libkf6iconthemes6 (>= 6.13.0~), libkf6iconwidgets6 (>= 6.13.0~), libkf6itemviews6 (>= 6.13.0~), libkf6kiocore6 (>= 6.8.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.13.0-4~), libkf6solid6 (>= 6.13.0~), libkf6widgetsaddons6 (>= 6.13.0~), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6widgets6 (>= 6.6.0~), libqt6xml6 (>= 6.6.0~), libstdc++6 (>= 5)
-Filename: pool/beta/libkf6kiofilewidgets6_6.13.0-6+wildos4_amd64.deb
-Size: 356600
-MD5sum: 4d4ad73f9418e4cf4be64af3789d7cf6
-SHA1: 1d5fbf5502338a36bb19a1dfbe37e4cf1241d7b9
-SHA256: ffa291ec2ceb83b9ae6b535f04c7f6dbfb76b1b54c688b52aec79ff24ffb2c86
-SHA512: ad3438e411d5d4efa2ee0dfa2d6638e45113775d2f00afeccc32fd954b7c91ddebb67580d74722b75685dcc2a6b7b9b3cd5c837cb8134810a9e8fe07fb855452
+Filename: pool/beta/libkf6kiofilewidgets6_6.13.0-6+wildos5_amd64.deb
+Size: 358044
+MD5sum: 47807ce3f71b0636df8018e37c2b0d14
+SHA1: 27e4d6cca7b86ce0c4c07a2bbac5424b63fe4314
+SHA256: e8d4e91eec0e0de95820ff594fa03fcaf3a3053b55516a26f2fa7882b6c12c34
+SHA512: 44325321fde228777ae62cb36215b84a16c65d0045f84afbc9fc0f4b7bcf8c22621a021dbcabba61a4a9e3fa81a0d9963fdc0b358ed3323a975b357ac1c14009
 Homepage: https://invent.kde.org/frameworks/kio
 Description: resource and network access abstraction (KIO file widgets library)
  KDE Input/Output framework provides a single API for
@@ -2650,7 +2650,7 @@ Description: resource and network access abstraction (KIO file widgets library)
 
 Package: libkf6kiogui6
 Architecture: amd64
-Version: 6.13.0-6+wildos4
+Version: 6.13.0-6+wildos5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -2658,12 +2658,12 @@ Source: kf6-kio
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 559
 Depends: libc6 (>= 2.34), libkf6configcore6 (>= 6.13.0~), libkf6coreaddons6 (>= 6.13.0~), libkf6i18n6 (>= 6.13.0~), libkf6kiocore6 (>= 6.13.0-4~), libkf6service-bin, libkf6service6 (>= 6.13.0~), libkf6solid6 (>= 6.13.0~), libkf6windowsystem6 (>= 6.13.0~), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.6.0~), libstdc++6 (>= 5)
-Filename: pool/beta/libkf6kiogui6_6.13.0-6+wildos4_amd64.deb
-Size: 160192
-MD5sum: c97abe2aa17261c24ee218385b754751
-SHA1: 10260ae407b0c64c4c4ea2b165da4de8a012bfaa
-SHA256: 7ed64dd5893a1a9d92496e11600af387d142d58501fdcd12b97d4ce8880b929d
-SHA512: f344fdc278cf583be6a40e91b8f82e4056b7c28012bf7ba832305e0b85e400ad5b13010558f70b95bfb72be6a2d48432204d63e67670dda1307a50d116bd408c
+Filename: pool/beta/libkf6kiogui6_6.13.0-6+wildos5_amd64.deb
+Size: 160096
+MD5sum: e21f9240ff8f55850d34f84442f52ca8
+SHA1: d039cb006ed8d7cd72348cf0ba05cc8e5bcd9c0f
+SHA256: 7a703f0fffedac54992d96ff04e6b5ba8dc68ff110b4518aa141a151df259ce6
+SHA512: 86d671cf73ab99131056cd12a1c2d1ce23b6bb6625da6b5c16dadecb37a6322b718ff83d3f8c0e62a481f90b52d470cc422bb4f2d86f7261d1b97aa91fd6013d
 Homepage: https://invent.kde.org/frameworks/kio
 Description: resource and network access abstraction (KIO gui library)
  KDE Input/Output framework provides a single API for
@@ -2676,7 +2676,7 @@ Description: resource and network access abstraction (KIO gui library)
 
 Package: libkf6kiowidgets6
 Architecture: amd64
-Version: 6.13.0-6+wildos4
+Version: 6.13.0-6+wildos5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -2684,12 +2684,12 @@ Source: kf6-kio
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1343
 Depends: libc6 (>= 2.33), libkf6colorscheme6 (>= 6.13.0~), libkf6completion6 (>= 6.13.0~), libkf6configcore6 (>= 6.13.0~), libkf6coreaddons6 (>= 6.13.0~), libkf6guiaddons6 (>= 6.13.0~), libkf6i18n6 (>= 6.13.0~), libkf6iconthemes6 (>= 6.13.0~), libkf6iconwidgets6 (>= 6.13.0~), libkf6jobwidgets6 (>= 6.13.0~), libkf6kiocore6 (>= 6.13.0-4~), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.13.0~), libkf6widgetsaddons6 (>= 6.13.0~), libkf6windowsystem6 (>= 6.13.0~), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.6.0~), libqt6gui6 (>= 6.8.2), libqt6network6 (>= 6.6.0~), libqt6widgets6 (>= 6.6.0~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2)
-Filename: pool/beta/libkf6kiowidgets6_6.13.0-6+wildos4_amd64.deb
-Size: 385504
-MD5sum: b7665708a2b1dc57a9955f1ab1618b5b
-SHA1: cba20a9d919ea57b662263c88a1c2cad58c11c2a
-SHA256: f94118c378d4c1cd2a835482581dcfbbb54f26691c7e0fffc8e09d4f9ba860ae
-SHA512: 76481e4abafc23dde06b5836831ebc8cb924abdd4a20b7e47de87974bdf766787232cd0f5fd0a33a2ebd201241cdb6528f3d74a34a66c2b49f2f9716ae9d03d3
+Filename: pool/beta/libkf6kiowidgets6_6.13.0-6+wildos5_amd64.deb
+Size: 385152
+MD5sum: ea58ff43eec664c4db5fce8ad77445f3
+SHA1: cdba16e1536dd8629476b19db5eb25b5f1dad933
+SHA256: 7674cf035fb5f656e00dc3513a3063d2d377923701a96d6de4448975c4461e9b
+SHA512: 36fed981c9f149f46c70f6b734613f73d1153747cb94a25c19c028a92465eadbf4fbd9067bf4ec1c3d3ebf01d76d1430b8710c34a544d48ffd8fb10cd246716c
 Homepage: https://invent.kde.org/frameworks/kio
 Description: resource and network access abstraction (KIO widgets library)
  KDE Input/Output framework provides a single API for

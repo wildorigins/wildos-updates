@@ -2,6 +2,21 @@
  "version": 1,
  "builds": [
   {
+   "build": 2114,
+   "commit": "4ba261c33d5e20265a8410ce19a5f682745d68a6",
+   "date": "2026-12-26T15:00:35Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Files on a Windows share ask for the login when they need one, and cancelling the password window keeps the saved one (#535)",
+     "packages": [
+      "kio",
+      "kio-extras"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2113,
    "commit": "3b45581124dfaf652caab9487b5f495186550965",
    "date": "2026-12-26T13:22:35Z",
@@ -1997,22 +2012,6 @@
      "text": "Vietnamese, Chinese, Japanese and Korean typing works in Windows apps",
      "packages": [
       "wildos-rdp"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1893,
-   "commit": "31ca2277421ed9d5e882fe57982fa2b3b8606e34",
-   "date": "2026-12-21T13:13:39Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Starting a game no longer asks to close your Windows apps",
-     "packages": [
-      "wildos-proton",
-      "wildos-settings",
-      "wildos-winmode"
      ]
     }
    ]

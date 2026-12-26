@@ -365,7 +365,7 @@ Description: Helper scripts useful for Linux Distributions
 
 Package: kio-extras-data
 Architecture: all
-Version: 4:25.04.3-1+wildos2
+Version: 4:25.04.3-1+wildos3
 Priority: optional
 Section: kde
 Source: kio-extras
@@ -374,12 +374,12 @@ Installed-Size: 6103
 Depends: perl:any
 Breaks: kio-extras (<< 4:24.12.2-2~), kio-mtp (<< 0.75+git20140304-1ubuntu1~)
 Replaces: kio-extras (<< 4:24.12.2-2~), kio-mtp (<< 0.75+git20140304-1ubuntu1~)
-Filename: pool/beta/kio-extras-data_25.04.3-1+wildos2_all.deb
-Size: 1172560
-MD5sum: fea8457af2758dfb264650b74a11ff8a
-SHA1: 83a83a1626d6dab33a4a323046a1d0be93fc62a6
-SHA256: 47954714b6806a08ef6068c243e28c679a40d2a3d9a1d67c8aa44c55254c8f2d
-SHA512: d7174158c807bf5fcf710225f9cd2b4e912a33472306f1ff215630fc5aa9ec318834f6ff7e7873de3917f3828c9fff712058986344ac7df94b6d9740ef98da56
+Filename: pool/beta/kio-extras-data_25.04.3-1+wildos3_all.deb
+Size: 1172576
+MD5sum: ce3000705276ccab7b996cd7c11e6654
+SHA1: 94be9ad0de03543c20bfaf76cf1bace26d222cbd
+SHA256: 164ed6cbd06bbd3c45dc8cb24132450df5e6c2b5d23d1cfcb38eb175dcb1c74c
+SHA512: 489b1e4d1eab7af9956066f14bbde14edf63b95cc43974a031af0af56de3f120b3e60cbffbaea1f446eecf954a5a8bcf210361881999967a9b60a8ab56275336
 Homepage: https://invent.kde.org/network/kio-extras
 Description: Extra functionality for kioslaves data files
  A kioslave is a plugin designed to be intimately familiar with a certain
@@ -484,19 +484,19 @@ Description: Configurable global shortcut support (documentation)
 
 Package: libkf6kio-doc
 Architecture: all
-Version: 6.13.0-6+wildos4
+Version: 6.13.0-6+wildos5
 Multi-Arch: foreign
 Priority: optional
 Section: doc
 Source: kf6-kio
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 3456
-Filename: pool/beta/libkf6kio-doc_6.13.0-6+wildos4_all.deb
-Size: 1861312
-MD5sum: a6467c769277ee952e5d1106a47bbde7
-SHA1: 2ca0abd4fdf67f4c34ebbb5653d5e626e2a09e3e
-SHA256: b9091ebfd43a65dca591ec7afd566a38ee90606365af43c0ef51e73be481ebee
-SHA512: e8227128ca661c6e003e7eeee84d73a9f858a4d5ddf0531c2cf326d559581e95d3f3fe5b6a5b5a8262469ec03cfacac131b2f27a3812e13a1ed36c4127e00a82
+Filename: pool/beta/libkf6kio-doc_6.13.0-6+wildos5_all.deb
+Size: 1861088
+MD5sum: 0914b16e7f09521b80baf43a588fc99d
+SHA1: b4abb19124814911092a8379e9bd8c783aaaf02c
+SHA256: 363dbfc57bed5b2af6f56c7460d8997e0d8a3acb1117f4ffab0a394704d47cc5
+SHA512: 76af26afd4813188e8d722228003e332e553aafbec87e63036c5256c50690449e81617496c6b6646648b9ea1fdefee17f660d93b72818053d63365464661ad9a
 Homepage: https://invent.kde.org/frameworks/kio
 Description: resource and network access abstraction (documentation)
  KDE Input/Output framework provides a single API for
