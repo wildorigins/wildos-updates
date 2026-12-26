@@ -9062,18 +9062,18 @@ Description: Wild OS live session
 
 Package: wildos-mail
 Architecture: amd64
-Version: 0.2.72+r2105
+Version: 0.2.73+r2107
 Priority: optional
 Section: mail
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 21740
-Depends: libc6 (>= 2.38), libcamel-1.2-64t64 (>= 3.52.3), libebook-1.2-21t64 (>= 3.17), libebook-contacts-1.2-4t64 (>= 3.16.2), libecal-2.0-3 (>= 3.33.4), libedataserver-1.2-27t64 (>= 3.45.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libgpgme11t64 (>= 1.23.2), libical3t64 (>= 3.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6statusnotifieritem6 (>= 6.0.0), liblitehtml0t64 (>= 0.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.7.2), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libsoup-3.0-0 (>= 2.39.3), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), evolution-data-server-camel-providers, evolution-data-server-core, evolution-ews-core (>= 3.56.1-1+wildos2), pst-utils, bubblewrap, gpg, gpg-agent, pinentry-qt | pinentry-gnome3 | pinentry-gtk2 | pinentry-x11, wildos-ui (>= 0.1.93), evolution-data-server-common, dconf-gsettings-backend | gsettings-backend, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-pdf, qml6-module-qtqml-workerscript, sonnet6-plugins, fonts-noto-core
-Filename: pool/beta/wildos-mail_0.2.72+r2105_amd64.deb
-Size: 3911104
-MD5sum: 8974ebf7a261691f580df2896f946cc9
-SHA1: 774bc5d8de29f459a8e19b23d385e222995f17e0
-SHA256: 64dad9cf31eadc0a25614aed6cd42e8127f89c6bf14c22333cc9460d9601bf28
-SHA512: 37b0a6dfabeacc4fcfa8493221058a9e739a13d20457586ef74d30d6d939ce65832452d69a118fea5637b4421a82d1a227486fce3ef6f805988b3c010eb56c13
+Installed-Size: 21873
+Depends: libc6 (>= 2.38), libcamel-1.2-64t64 (>= 3.52.3), libebook-1.2-21t64 (>= 3.17), libebook-contacts-1.2-4t64 (>= 3.16.2), libecal-2.0-3 (>= 3.33.4), libedataserver-1.2-27t64 (>= 3.45.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libgpgme11t64 (>= 1.23.2), libical3t64 (>= 3.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6statusnotifieritem6 (>= 6.0.0), liblitehtml0t64 (>= 0.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.7.2), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libsoup-3.0-0 (>= 2.39.3), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), evolution-data-server-camel-providers, evolution-data-server-core, evolution-ews-core (>= 3.56.1-1+wildos2), pst-utils, bubblewrap, gpg, gpg-agent, pinentry-qt | pinentry-gnome3 | pinentry-gtk2 | pinentry-x11, wildos-ui (>= 0.1.98), evolution-data-server-common, dconf-gsettings-backend | gsettings-backend, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-pdf, qml6-module-qtqml-workerscript, sonnet6-plugins, fonts-noto-core
+Filename: pool/beta/wildos-mail_0.2.73+r2107_amd64.deb
+Size: 3928472
+MD5sum: d1322b3593c9c222f14a7721655ff428
+SHA1: c0c7fbee0825f89118c7bb516b0ab3066b84d315
+SHA256: 312ab0b344381e4c27ac38c18b9d85d29cf05e0e1bd4933305faf3b3ccb1d271
+SHA512: 259a32538580bb51df8a961fb4a239217657ba9ea16dfa759db3e77ea118ab046e840fb2d114b3381f42521a02be557b622265e9b786be235227f44dd1559137
 Description: Wild OS Mail
  Email for Wild OS on evolution-data-server's mail engine: IMAP and SMTP
  accounts kept on the PC for offline reading, messages drawn without
