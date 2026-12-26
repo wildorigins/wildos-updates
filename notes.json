@@ -2,6 +2,29 @@
  "version": 1,
  "builds": [
   {
+   "build": 2120,
+   "commit": "144ed5ccf10533b9f5d3f3fbd90060bb1fb43a45",
+   "date": "2026-12-26T19:11:12Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "One click on the taskbar works with Start open, also over a full screen game (#589)",
+     "packages": [
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Files doesn't close by itself while previews load, and a shared folder that takes no more connections says so (#535)",
+     "packages": [
+      "kio-extras",
+      "wildos-desktop-view",
+      "wildos-files"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2118,
    "commit": "dfad7d9c4415de5b88de717e4596331b8d1091cb",
    "date": "2026-12-26T18:10:43Z",
@@ -1651,21 +1674,6 @@
     {
      "category": "fixed",
      "text": "Choosing where to install no longer draws extra boxes around the choices",
-     "packages": [
-      "calamares",
-      "wildos-installer"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1941,
-   "commit": "9429dcb4391af33f5476430e2305865c1b36a261",
-   "date": "2026-12-22T11:44:47Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "The installer starts in Arabic, and Tamil text fits its pages",
      "packages": [
       "calamares",
       "wildos-installer"

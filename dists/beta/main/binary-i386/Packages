@@ -365,7 +365,7 @@ Description: Helper scripts useful for Linux Distributions
 
 Package: kio-extras-data
 Architecture: all
-Version: 4:25.04.3-1+wildos4
+Version: 4:25.04.3-1+wildos5
 Priority: optional
 Section: kde
 Source: kio-extras
@@ -374,12 +374,12 @@ Installed-Size: 6103
 Depends: perl:any
 Breaks: kio-extras (<< 4:24.12.2-2~), kio-mtp (<< 0.75+git20140304-1ubuntu1~)
 Replaces: kio-extras (<< 4:24.12.2-2~), kio-mtp (<< 0.75+git20140304-1ubuntu1~)
-Filename: pool/beta/kio-extras-data_25.04.3-1+wildos4_all.deb
-Size: 1172320
-MD5sum: 86c2294524c8eabd4a6ce18ed3ab6790
-SHA1: 1e337a0d36ed027f0f8d9d534525d3f7e736a7c1
-SHA256: b9be3af21e6e7ee2304d1fd6662bc07213d4d45cba9203837181b19d6f9966f7
-SHA512: 03cbe930d78e102c668de555243d7b860951cbb84d4ec4b9d45494368d033f2ed76c07beb0aa2d48c4da60b643f94f5c3444637be3824b7106a390e54a08c677
+Filename: pool/beta/kio-extras-data_25.04.3-1+wildos5_all.deb
+Size: 1172500
+MD5sum: f0ba7d41851d0bb9a6f49ea57f468515
+SHA1: 400132732f545baf0b8a399f92126a34c1957f05
+SHA256: 202165ada74c089d97be9bb0c8295fe07e6b6b9636d59ff68dc7758989d8c47a
+SHA512: 2b02bec6c22ec32aa5fd025b350acadca99021af44603f03177ad9a85c56988da6518eaedcfb9f33b403887c429d56ce4e1d7152ec8f65bfa0973b76396c7413
 Homepage: https://invent.kde.org/network/kio-extras
 Description: Extra functionality for kioslaves data files
  A kioslave is a plugin designed to be intimately familiar with a certain
