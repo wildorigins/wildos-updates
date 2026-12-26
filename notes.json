@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 2112,
+   "commit": "b4728cb8c0cd14d482873f88d48eb27bbf4e76b8",
+   "date": "2026-12-26T12:45:08Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Mail's message list keeps its gap on the left in a small window (D362)",
+     "packages": [
+      "wildos-mail"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2111,
    "commit": "4f4b038c6499433f2bad6e5849a0d5c3b715c86d",
    "date": "2026-12-26T12:33:48Z",
@@ -1999,28 +2013,6 @@
      "text": "Terminal deletes or types over text selected in the command line",
      "packages": [
       "wildos-terminal"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1891,
-   "commit": "595d8c864af05b10cfcdbe2fe295ce16a8ca6456",
-   "date": "2026-12-21T12:53:28Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Write, Tables and Slides are Wild OS Office throughout, with no LibreOffice name or links left",
-     "packages": [
-      "libreoffice",
-      "wildos-office"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "LibreOffice Draw in \"Open with\" is called Wild OS Office Draw",
-     "packages": [
-      "wildos-desktop"
      ]
     }
    ]
