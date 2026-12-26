@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 2113,
+   "commit": "3b45581124dfaf652caab9487b5f495186550965",
+   "date": "2026-12-26T13:22:35Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "6y6oH joins the contributors (#564)",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2112,
    "commit": "b4728cb8c0cd14d482873f88d48eb27bbf4e76b8",
    "date": "2026-12-26T12:45:08Z",
@@ -1999,20 +2013,6 @@
       "wildos-proton",
       "wildos-settings",
       "wildos-winmode"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1892,
-   "commit": "675f4cefbccec96ff092f5ed6b0ee938161a0952",
-   "date": "2026-12-21T12:58:31Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Terminal deletes or types over text selected in the command line",
-     "packages": [
-      "wildos-terminal"
      ]
     }
    ]

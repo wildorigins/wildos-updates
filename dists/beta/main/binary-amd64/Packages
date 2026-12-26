@@ -9504,20 +9504,20 @@ Description: Wild OS helpers in one process
 
 Package: wildos-settings
 Architecture: amd64
-Version: 0.1.338+r2111
+Version: 0.1.339+r2113
 Priority: optional
 Protected: yes
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 57599
+Installed-Size: 57600
 Depends: libc6 (>= 2.38), libcups2t64 (>= 2.0.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6archive6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilsquick6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6screen8 (>= 4:6.1.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkscreen-bin, libpackagekitqt6-1 (>= 1.1.1), libpolkit-qt6-1-1 (>= 0.200.0), libpwquality1 (>= 1.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libsdl2-2.0-0 (>= 2.24.0), libstdc++6 (>= 11), libudev1 (>= 196), init-system-helpers (>= 1.52), wildos-helpers (>= 0.1.0), pamu2fcfg, wildos-base (>= 0.1.10), wildos-overlays (>= 0.1.27), wildos-speech (>= 0.1.2), wildos-fluent-icons (>= 0.1.3), wildos-proton (>= 0.1.9), wildos-desktop (>= 0.1.51), mokutil, nftables, iproute2, python3, python3-gi, gir1.2-flatpak-1.0, python3-apt, network-manager, network-manager-openvpn, systemd-resolved, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtqml-workerscript, qml6-module-qtcore, qml6-module-org-kde-kirigami, qml6-module-org-kde-kcmutils, qml6-module-org-kde-desktop, qml6-module-org-kde-bluezqt, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-kitemmodels, plasma-nm, plasma-pa, plasma-workspace, plasma-desktop, ddcutil, wildos-branding (>= 0.1.282), gamemode, wildos-ui (>= 0.1.90), wildos-shell (>= 0.1.122), kio6, packagekit, pkexec, unattended-upgrades, cups-client, xkb-data, locales, accountsservice, passwd, fontconfig, sonnet6-plugins, hunspell-en-gb | hunspell-dictionary, pipewire-bin, libpipewire-0.3-modules, libglib2.0-bin, cracklib-runtime
 Recommends: steam-devices, systemsettings, bolt, flatpak, cups, cups-filters, system-config-printer-udev, curl, libnotify-bin, xdg-desktop-portal, baloo6, kactivitymanagerd
-Filename: pool/beta/wildos-settings_0.1.338+r2111_amd64.deb
-Size: 8377364
-MD5sum: 68f24afd8a5eb9c86d4cd39d54ed0b93
-SHA1: 9d7399a67b73ec9fc9b87dfdb0d27aeb5dcb64a5
-SHA256: c9b9f3261ed84dc1633f49b8a1b890fd4e24a6df7ef875a924e86540d93eb59e
-SHA512: fa9360b2de199e679cb960413fa90894dd5b7dd0ac50a59f97811a5694d9e02f6f6993f6cda582c09b73e1bffae858feff09c2676eb71a28b75520968252ee4d
+Filename: pool/beta/wildos-settings_0.1.339+r2113_amd64.deb
+Size: 8378708
+MD5sum: 0efb0a69208c9a64f52144e4b2422dcb
+SHA1: ef0392d7cfce2a0d514a9e91a1cc7131f128e11a
+SHA256: ff38ff0777f955031d0918e9d8b6d8a221de5d47e6d2c88c6a05a814e2bdaf36
+SHA512: e78d4ba50afbf2c655a0007f00401165e10947d3045064a762b834db56ea00183d8ab3391460cfd7c5dcb8b16a1629dc396a5abd8c907833e7d2670c8c9a5232
 Description: Wild OS Settings
  The Settings app of Wild OS, laid out and worded the way Windows 11
  Settings is: system, devices, network, personalisation, apps, Windows apps,
