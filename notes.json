@@ -2,6 +2,22 @@
  "version": 1,
  "builds": [
   {
+   "build": 2106,
+   "commit": "5d0e6d291d886c407067d23417fc018d85939996",
+   "date": "2026-12-26T12:06:26Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "VPNs keep their password and can connect automatically, Office tick boxes and Options, and Capture first in Start for screenshot",
+     "packages": [
+      "wildos-branding",
+      "wildos-office",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2105,
    "commit": "b679fac47056a6f6b869c527f5651762f2a9d7c7",
    "date": "2026-12-26T11:04:21Z",
@@ -1987,62 +2003,6 @@
      "text": "Long file names on the desktop no longer cover the icon below",
      "packages": [
       "wildos-desktop-view"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1886,
-   "commit": "1e017612dd88a87faa4cbef3f920c036835fbd7b",
-   "date": "2026-12-21T11:07:00Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Apps installed for everyone update without the administrator password",
-     "packages": [
-      "wildos-desktop"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The EgisTec EH575 fingerprint reader in Acer Swift laptops recognises a swiped finger at sign-in",
-     "packages": [
-      "libfprint"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "A finger just set up in Settings works on the lock screen straight away",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "A fingerprint reader that gets a driver in an update works without restarting the PC",
-     "packages": [
-      "wildos-desktop"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Full screen opens on the monitor the window is on, with two monitors",
-     "packages": [
-      "qt6-wayland"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Windows mode setup says where a stuck Windows install stopped, and tries again",
-     "packages": [
-      "wildos-winmode"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Reports about Windows mode show the Windows screen setup stopped on",
-     "packages": [
-      "wildos-report"
      ]
     }
    ]
