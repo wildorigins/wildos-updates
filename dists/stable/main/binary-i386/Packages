@@ -365,7 +365,7 @@ Description: Helper scripts useful for Linux Distributions
 
 Package: kio-extras-data
 Architecture: all
-Version: 4:25.04.3-1+wildos2
+Version: 4:25.04.3-1+wildos3
 Priority: optional
 Section: kde
 Source: kio-extras
@@ -374,12 +374,12 @@ Installed-Size: 6103
 Depends: perl:any
 Breaks: kio-extras (<< 4:24.12.2-2~), kio-mtp (<< 0.75+git20140304-1ubuntu1~)
 Replaces: kio-extras (<< 4:24.12.2-2~), kio-mtp (<< 0.75+git20140304-1ubuntu1~)
-Filename: pool/stable/kio-extras-data_25.04.3-1+wildos2_all.deb
-Size: 1172560
-MD5sum: fea8457af2758dfb264650b74a11ff8a
-SHA1: 83a83a1626d6dab33a4a323046a1d0be93fc62a6
-SHA256: 47954714b6806a08ef6068c243e28c679a40d2a3d9a1d67c8aa44c55254c8f2d
-SHA512: d7174158c807bf5fcf710225f9cd2b4e912a33472306f1ff215630fc5aa9ec318834f6ff7e7873de3917f3828c9fff712058986344ac7df94b6d9740ef98da56
+Filename: pool/stable/kio-extras-data_25.04.3-1+wildos3_all.deb
+Size: 1172576
+MD5sum: ce3000705276ccab7b996cd7c11e6654
+SHA1: 94be9ad0de03543c20bfaf76cf1bace26d222cbd
+SHA256: 164ed6cbd06bbd3c45dc8cb24132450df5e6c2b5d23d1cfcb38eb175dcb1c74c
+SHA512: 489b1e4d1eab7af9956066f14bbde14edf63b95cc43974a031af0af56de3f120b3e60cbffbaea1f446eecf954a5a8bcf210361881999967a9b60a8ab56275336
 Homepage: https://invent.kde.org/network/kio-extras
 Description: Extra functionality for kioslaves data files
  A kioslave is a plugin designed to be intimately familiar with a certain
@@ -484,19 +484,19 @@ Description: Configurable global shortcut support (documentation)
 
 Package: libkf6kio-doc
 Architecture: all
-Version: 6.13.0-6+wildos4
+Version: 6.13.0-6+wildos5
 Multi-Arch: foreign
 Priority: optional
 Section: doc
 Source: kf6-kio
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 3456
-Filename: pool/stable/libkf6kio-doc_6.13.0-6+wildos4_all.deb
-Size: 1861312
-MD5sum: a6467c769277ee952e5d1106a47bbde7
-SHA1: 2ca0abd4fdf67f4c34ebbb5653d5e626e2a09e3e
-SHA256: b9091ebfd43a65dca591ec7afd566a38ee90606365af43c0ef51e73be481ebee
-SHA512: e8227128ca661c6e003e7eeee84d73a9f858a4d5ddf0531c2cf326d559581e95d3f3fe5b6a5b5a8262469ec03cfacac131b2f27a3812e13a1ed36c4127e00a82
+Filename: pool/stable/libkf6kio-doc_6.13.0-6+wildos5_all.deb
+Size: 1861088
+MD5sum: 0914b16e7f09521b80baf43a588fc99d
+SHA1: b4abb19124814911092a8379e9bd8c783aaaf02c
+SHA256: 363dbfc57bed5b2af6f56c7460d8997e0d8a3acb1117f4ffab0a394704d47cc5
+SHA512: 76af26afd4813188e8d722228003e332e553aafbec87e63036c5256c50690449e81617496c6b6646648b9ea1fdefee17f660d93b72818053d63365464661ad9a
 Homepage: https://invent.kde.org/frameworks/kio
 Description: resource and network access abstraction (documentation)
  KDE Input/Output framework provides a single API for
@@ -703,7 +703,7 @@ Description: library for system monitoring - data files
 
 Package: libreoffice-uiconfig-base
 Architecture: all
-Version: 4:26.8.3.1-0+deb13u1+wildos20
+Version: 4:26.8.3.1-0+deb13u1+wildos21
 Priority: optional
 Section: misc
 Source: libreoffice
@@ -711,12 +711,12 @@ Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
 Installed-Size: 1105
 Breaks: libreoffice-base (<< 4:7.6.0~beta1), libreoffice-base-nogui (<< 4:7.6.0~beta1), libreoffice-common (<< 4:7.6.0~beta1)
 Replaces: libreoffice-base (<< 4:7.6.0~beta1), libreoffice-base-nogui (<< 4:7.6.0~beta1), libreoffice-common (<< 4:7.6.0~beta1)
-Filename: pool/stable/libreoffice-uiconfig-base_26.8.3.1-0+deb13u1+wildos20_all.deb
-Size: 93356
-MD5sum: ec6bdbbdb961fa893bc61bd60287d8a8
-SHA1: 72bb95882def2e33a7d01d36ba1cc90eb00db983
-SHA256: 45025a8f03138e970eb941f0466f10ea69537adafabd68bec0078e3a38d554ff
-SHA512: 96805a78f1c20f4f4933fdc09d57ad217067528402780441bb4bcdfc085e8095236ad90f2a06b6014c21e19af39b44b2312ddfc585469b6bc4bd00dfc2eaf5cf
+Filename: pool/stable/libreoffice-uiconfig-base_26.8.3.1-0+deb13u1+wildos21_all.deb
+Size: 93352
+MD5sum: 1bc73ddc1af2292735430567036b6526
+SHA1: 8ecde7bc1395fabd84262a9ebe9f313ce969fec9
+SHA256: b68fa19cb9fc9455ed54592b5350a18d509315669919aaf0ed3824e9e2178bb4
+SHA512: f79c0df7063d36112ab2eaf23d89c901d1a27e1a79e2d8a94ed9de9dd6f72f0f87de7ab87e35b2cbee8d6fb4e1ad9f2f0e389115f3cd5e628649c4a5b029b550
 Homepage: http://www.libreoffice.org
 Description: UI data ("config") for LibreOffice Base
  LibreOffice is a full-featured office productivity suite that provides
@@ -731,7 +731,7 @@ Description: UI data ("config") for LibreOffice Base
 
 Package: libreoffice-uiconfig-calc
 Architecture: all
-Version: 4:26.8.3.1-0+deb13u1+wildos20
+Version: 4:26.8.3.1-0+deb13u1+wildos21
 Priority: optional
 Section: misc
 Source: libreoffice
@@ -739,12 +739,12 @@ Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
 Installed-Size: 5874
 Breaks: libreoffice-calc (<< 4:7.6.0~beta1), libreoffice-calc-nogui (<< 4:7.6.0~beta1), libreoffice-common (<< 4:7.6.0~beta1)
 Replaces: libreoffice-calc (<< 4:7.6.0~beta1), libreoffice-calc-nogui (<< 4:7.6.0~beta1), libreoffice-common (<< 4:7.6.0~beta1)
-Filename: pool/stable/libreoffice-uiconfig-calc_26.8.3.1-0+deb13u1+wildos20_all.deb
-Size: 225560
-MD5sum: 97a26c0bca44b45465cce51c4eba3a35
-SHA1: 26eac9c7448d1d666607c6d7480d438167b4482b
-SHA256: fcf59817cffffd16955361490e85da4e1581bfa0f6a1bd2bf3ecb9041dc5d920
-SHA512: 1206d806d69359f66021ff3e796348719591ba03002740eee4bf9af8b4fde26e4210505134859143f399fc06160a6b9d6df41fcc306c62db2b34feae7b5988b2
+Filename: pool/stable/libreoffice-uiconfig-calc_26.8.3.1-0+deb13u1+wildos21_all.deb
+Size: 225556
+MD5sum: 79c204e561eb07c68f9ab99633fc7ba0
+SHA1: bde0ae45ebbc6edd41d2d806148e101f8c816d55
+SHA256: 2d46957052fefd02167cd4cecf3e9606c4b852a218dc29627526c8e252205d2d
+SHA512: 86a295f00e3583e39b526f5c7484269716ca9bd390090839267c3ebc3d28d2ff9fabac291afe42531f1e12f3b19d85c72e5238f94f5bb67cb5c28c6f949a9564
 Homepage: http://www.libreoffice.org
 Description: UI data ("config") for LibreOffice Calc
  LibreOffice is a full-featured office productivity suite that provides
@@ -759,7 +759,7 @@ Description: UI data ("config") for LibreOffice Calc
 
 Package: libreoffice-uiconfig-draw
 Architecture: all
-Version: 4:26.8.3.1-0+deb13u1+wildos20
+Version: 4:26.8.3.1-0+deb13u1+wildos21
 Priority: optional
 Section: misc
 Source: libreoffice
@@ -767,12 +767,12 @@ Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
 Installed-Size: 3730
 Breaks: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-draw (<< 4:7.6.0~beta1), libreoffice-draw-nogui (<< 4:7.6.0~beta1)
 Replaces: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-draw (<< 4:7.6.0~beta1), libreoffice-draw-nogui (<< 4:7.6.0~beta1)
-Filename: pool/stable/libreoffice-uiconfig-draw_26.8.3.1-0+deb13u1+wildos20_all.deb
-Size: 126064
-MD5sum: bc8d37aa7875918634e3f945b5b1ed82
-SHA1: 611d736ab746eb8821718016e18b611115a39b9a
-SHA256: 85dce2678cfdc1f0927137000ddbb2f673e78548d20d0a6f657e6bb19785716b
-SHA512: f841d4c92678730eb1c367de7acba231313a28536866e333b5b1c7194a909d616f7b5a34ca850516237ad9660da4ec8a9bac92b185dc167b14d58bacf2956ce9
+Filename: pool/stable/libreoffice-uiconfig-draw_26.8.3.1-0+deb13u1+wildos21_all.deb
+Size: 126052
+MD5sum: 49957dc78e25621d9d6e3ad5dfb175cd
+SHA1: a6674b5b4e0cb834e1d4f6f21f8d0505508ebbba
+SHA256: 06ce72aa48b8a3ab3d25319dff9ba0f6ad9aaf80c6298226c3d0c71810064f0e
+SHA512: 73c4535a94ede2e380f2da4f2f1a8f3f470db82977f40fb2353e6c0fa0970d6609c9c0db339b5b054fe221a815407332e0e2b87a65fdbb6bd2c72dacb4833e9d
 Homepage: http://www.libreoffice.org
 Description: UI data ("config") for LibreOffice Draw
  LibreOffice is a full-featured office productivity suite that provides
@@ -787,7 +787,7 @@ Description: UI data ("config") for LibreOffice Draw
 
 Package: libreoffice-uiconfig-impress
 Architecture: all
-Version: 4:26.8.3.1-0+deb13u1+wildos20
+Version: 4:26.8.3.1-0+deb13u1+wildos21
 Priority: optional
 Section: misc
 Source: libreoffice
@@ -795,12 +795,12 @@ Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
 Installed-Size: 5379
 Breaks: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-draw (<< 4:7.6.0~rc1), libreoffice-draw-nogui (<< 4:7.6.0~rc1), libreoffice-impress (<< 4:7.6.0~rc1), libreoffice-impress-nogui (<< 4:7.6.0~rc1)
 Replaces: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-draw (<< 4:7.6.0~rc1), libreoffice-draw-nogui (<< 4:7.6.0~rc1), libreoffice-impress (<< 4:7.6.0~rc1), libreoffice-impress-nogui (<< 4:7.6.0~rc1)
-Filename: pool/stable/libreoffice-uiconfig-impress_26.8.3.1-0+deb13u1+wildos20_all.deb
+Filename: pool/stable/libreoffice-uiconfig-impress_26.8.3.1-0+deb13u1+wildos21_all.deb
 Size: 185448
-MD5sum: 3259756e9d2ff92eb2d6da6d21793c2a
-SHA1: 7f2445d5719b3172bc9bfaf2597d7c7c7ceb0b8e
-SHA256: 53b1b5d029907537d812e00cd1041bbea4947dbf6dd12bae3f6b299c90c7bec4
-SHA512: 88de90fabdef869db115c710e81e54c7e2e07e1a4a0617857fefbfe95ec17c0c7904e1d87048e60f9277f42aba4b3b85e8da09536777f4ba2bd05d8ff968262f
+MD5sum: 03698f8bbb9cc1757b9b06ba276a3784
+SHA1: 022116aebb03a37a55f1c337aa6e13589c6be95f
+SHA256: ab6530cf4b1532a8de6e296cc7a6213b667146032ba1e44756e181a31290fa9b
+SHA512: eceac6132e38e2bf6c03fc5925e4a4ae6d904e92997f61f065c9ae9ce60b51a4cb3bf96abc16b9bc48fe5d9d138600542c52925894115422e20e1e644174c347
 Homepage: http://www.libreoffice.org
 Description: UI data ("config") for LibreOffice Impress
  LibreOffice is a full-featured office productivity suite that provides
@@ -815,7 +815,7 @@ Description: UI data ("config") for LibreOffice Impress
 
 Package: libreoffice-uiconfig-math
 Architecture: all
-Version: 4:26.8.3.1-0+deb13u1+wildos20
+Version: 4:26.8.3.1-0+deb13u1+wildos21
 Priority: optional
 Section: misc
 Source: libreoffice
@@ -823,12 +823,12 @@ Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
 Installed-Size: 441
 Breaks: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-math (<< 4:7.6.0~beta1), libreoffice-math-nogui (<< 4:7.6.0~beta1)
 Replaces: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-math (<< 4:7.6.0~beta1), libreoffice-math-nogui (<< 4:7.6.0~beta1)
-Filename: pool/stable/libreoffice-uiconfig-math_26.8.3.1-0+deb13u1+wildos20_all.deb
-Size: 67436
-MD5sum: 2ad09ae7513adeec9925797de346224e
-SHA1: 865836295596a9a1b60e85e21e9c2e045cff5d12
-SHA256: c7f017b735b6074c113739e904f6561122186c4d65ddaa252256716563d958ce
-SHA512: 5d5bb35a9ce483d4e7e73cd9261de908c1957e5537eaaa4a47452d327961e04a55fd82ae16eab05c5f4edaedcd617b52558e1850379951343f2279c8a2850dcc
+Filename: pool/stable/libreoffice-uiconfig-math_26.8.3.1-0+deb13u1+wildos21_all.deb
+Size: 67452
+MD5sum: 01f62ea668fa36b0010a0e5bd1403404
+SHA1: 76bf444732d618985a83d23ad970080dc755080c
+SHA256: 9d5a12b9bd6ad500235e6de25aaf48a50acda1b505461a0ef2eb70d608650c6b
+SHA512: b2450959635df95d54df0d2e132156f945d15977638c61bfe6d3ae5983c52a5e60cb6b32d2bd056e0c5406473f43f287c3c7b04bbfb2684819319dc6e12f963e
 Homepage: http://www.libreoffice.org
 Description: UI data ("config") for LibreOffice Math
  LibreOffice is a full-featured office productivity suite that provides
@@ -843,7 +843,7 @@ Description: UI data ("config") for LibreOffice Math
 
 Package: libreoffice-uiconfig-writer
 Architecture: all
-Version: 4:26.8.3.1-0+deb13u1+wildos20
+Version: 4:26.8.3.1-0+deb13u1+wildos21
 Priority: optional
 Section: misc
 Source: libreoffice
@@ -851,12 +851,12 @@ Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
 Installed-Size: 8851
 Breaks: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-writer (<< 4:7.6.0~beta1), libreoffice-writer-nogui (<< 4:7.6.0~beta1)
 Replaces: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-writer (<< 4:7.6.0~beta1), libreoffice-writer-nogui (<< 4:7.6.0~beta1)
-Filename: pool/stable/libreoffice-uiconfig-writer_26.8.3.1-0+deb13u1+wildos20_all.deb
-Size: 297868
-MD5sum: 920c63ff4c12221945fecff0af64b1d4
-SHA1: cdf8607b16f65718066cdc2c551a0975ac947222
-SHA256: f39ec59d0fa436d068f2e56eeaee981044c8afbf8996e7e94a1863a3cdea860c
-SHA512: 9ffa13421010adf93beae24b64ccb9b1c954cf1c21fa96cc1959b5edf59008e685010f85b83a758133f2c4576918f1847a32579001fd768ad6b24bd8ba981807
+Filename: pool/stable/libreoffice-uiconfig-writer_26.8.3.1-0+deb13u1+wildos21_all.deb
+Size: 297876
+MD5sum: cd0938a327f454b53a80263b36789236
+SHA1: ac2749a45ce50680e0b54e425214f4e32a448905
+SHA256: ff9a8575f2361d5146aa17166f1cf9f3533786ba4ab728726dc792bdb1b4ff38
+SHA512: addb1f14e39809b3203fdc7e8b2894355e6628b4cdc2965ff53cfeb76aad1c1eca278eea8e50fbe7433002742ed80cf138520263c783757f6534e8d69be830f7
 Homepage: http://www.libreoffice.org
 Description: UI data ("config") for LibreOffice Writer
  LibreOffice is a full-featured office productivity suite that provides
@@ -1476,18 +1476,18 @@ Description: Misc usability improvements
 
 Package: wildos-base
 Architecture: all
-Version: 0.1.52+r2085
+Version: 0.1.53+r2115
 Priority: optional
 Section: metapackages
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 228
+Installed-Size: 231
 Depends: kicksecure-baremetal-cli, security-misc-desktop, network-manager, sudo, login, ntfs-3g, polkitd, locales, systemd-zram-generator, systemd-oomd, systemd-timesyncd, iw, wireless-regdb, tzdata, wildos-zlib-ng
-Filename: pool/stable/wildos-base_0.1.52+r2085_all.deb
-Size: 48028
-MD5sum: 7c7acadc4d4aeea5efe0ed7ae0c4ef61
-SHA1: d22aded9d0f982552ec4b17563aacd73a95e8eab
-SHA256: e7ab397792b01dfce3f431e044040841be6994e8b9e280f68f52d28087c20146
-SHA512: e7f303708eb9f1637cdfd066cfc7cf2d2e947b123c645e446456f530ba67fabe48899b72bcc7f721804f4d99498fb5253190d44a1056c26799b1090890b56781
+Filename: pool/stable/wildos-base_0.1.53+r2115_all.deb
+Size: 48280
+MD5sum: d6698cfdb8f6ced8e4d684d838aa8198
+SHA1: 3bb997016f474487fce03271e602be8bb32df7fe
+SHA256: ff5810519c6f3a85608fcde07563a3bc728b959ef14651c1e6fe90f8ce327eb1
+SHA512: 7a8f6b86c4c7a48d317ac35c202ad3e6a7c5d9546fec5fbe1a0ec3504e94b2443614c57ce1fc47da6600dd522d2d44f6a98495b666cb1d9913304ed0ff88100a
 Description: Wild OS base system
  Identity and security layer of Wild OS. Pulls in the Kicksecure hardening
  packages (kernel and sysctl hardening, AppArmor profiles, secure time sync,
@@ -1495,20 +1495,20 @@ Description: Wild OS base system
 
 Package: wildos-branding
 Architecture: all
-Version: 0.1.302+r2096
+Version: 0.1.306+r2117
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 95617
+Installed-Size: 95646
 Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.90), wildos-shell (>= 0.1.115), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.29), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth, plymouth-label, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
 Conflicts: plasma-welcome
-Filename: pool/stable/wildos-branding_0.1.302+r2096_all.deb
-Size: 43125208
-MD5sum: 843085c3d604a9f00445eb6a44dd7198
-SHA1: fa74cb58088301b0df134fd07aead200891a63a2
-SHA256: 0e5494e1ad385e86f8a39fdad5a0afda531bfc0b7b5c0cec6ca3dfc77e03d94b
-SHA512: 9d2b4cae2acae08c3ffbf0b4c06bc6601b6d7b58137d3715565bf7aa2882167499a399a8fa28f34b52087b7d7bc5113e31f192bb4ff47061901e9f8fcccbb2f2
+Filename: pool/stable/wildos-branding_0.1.306+r2117_all.deb
+Size: 43128216
+MD5sum: df561b589ce50f8de9a6170760697f00
+SHA1: c412b682a26f150499957fd7212bf71415f5f408
+SHA256: ad965dc2118c5333cebee58b0728b6cbb6b06212203122001ced9e9c2027e239
+SHA512: 2f316ca086974baa13794134ce731ccf2a80961716aee25394da1e3a1ef8779d5b2a9bd6e846b94bcef5e41477cb4c85715edcd193846a6a18a3c744367bff0e
 Description: Wild OS look and feel
  The Wild OS desktop as drawn in the Wild OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -1520,20 +1520,20 @@ Description: Wild OS look and feel
 
 Package: wildos-desktop
 Architecture: all
-Version: 0.1.86+r2020
+Version: 0.1.87+r2111
 Priority: optional
 Section: metapackages
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 292
+Installed-Size: 297
 Depends: init-system-helpers (>= 1.52), wildos-base, wildos-branding, wildos-shell, wildos-ui, wildos-desktop-view, wildos-system-dialogs (>= 0.1.42), libpam-u2f, wildos-settings (>= 0.1.54), wildos-protect, wildos-edgewidgets, wildos-link (>= 0.1.1), wildos-files (>= 0.1.13), wildos-store, wildos-welcome, wildos-appbridge, wildos-winmode, wildos-launch, wildos-lighting, wildos-setup (>= 0.1.15), wildos-portal, wildos-taskmanager, wildos-recovery, wildos-startup, wildos-report, wildos-overlays (>= 0.1.3), wildos-speech, wildos-installs, kde-plasma-desktop, plasma-workspace, kwin-wayland, sddm, sddm-theme-breeze, kde-config-sddm, xdg-desktop-portal-kde, plasma-nm, plasma-pa, bluedevil, powerdevil, kscreen, systemsettings, kinfocenter, kde-config-gtk-style, breeze-gtk-theme, pipewire-audio, pipewire-pulse, libcanberra-pulse, wireplumber, fonts-noto-core, fonts-noto-color-emoji, usbguard-notifier, libfuse2t64, python3, python3-dbus, python3-gi, geoclue-2.0, xdg-user-dirs, fastfetch, libqca-qt6-plugins, fprintd, libpam-fprintd, wildos-validity-data
 Recommends: maliit-keyboard, orca, speech-dispatcher-espeak-ng, wildos-mail, wildos-write, wildos-tables, wildos-slides, wildos-remote, wildos-pdf, wildos-capture, wildos-notes, wildos-music, wildos-videos, wildos-archive, wildos-voice, wildos-backup, wildos-terminal, dolphin, kwrite, okular, gwenview, kde-spectacle, kcalc, kpat, plasma-systemmonitor, partitionmanager, ffmpegthumbs, kwalletmanager, kde-config-flatpak, flatpak, brave-browser, keepassxc, print-manager, cups, system-config-printer-udev
 Conflicts: desktop-base, konqueror, kup-backup, lxqt-notificationd, sddm-theme-debian-breeze, xwaylandvideobridge
-Filename: pool/stable/wildos-desktop_0.1.86+r2020_all.deb
-Size: 61932
-MD5sum: 9996fa716c0cdc7c814debf97376f2d8
-SHA1: 7f357041b170c6a4ad8ce89927c237fbcecb1cc5
-SHA256: 44289f2130fdb85f6007cd172b342254a45e8fd0028941988a01b817bb452c52
-SHA512: d1cf826fb58ee8699e72d5e67bc0f1aa668bf80ee5d5ebe760c600b386459457cb7c25e26c1cd300b6769928d23863d9e9d6f6ba8cf3fa25c61f9e6ed2f2c197
+Filename: pool/stable/wildos-desktop_0.1.87+r2111_all.deb
+Size: 63284
+MD5sum: e548b9957edd8922440409689f722f91
+SHA1: 0de72531b03bf8d1102fca1b1ff80ae2fbb7d3e6
+SHA256: 7a2dc22b5d9e523cc3400985915a930e42c217e3e71888b4cbbffb3e3a990535
+SHA512: 6d9812e86b2ac25bdad1a7df0bd2b4fcf97bcfe4ebaddeed2e9cf1c5df5dff09f7c5547a9abfb6470900874cfc357577e8aa108c60f9da51ae689e8a6b1daee9
 Description: Wild OS desktop
  KDE Plasma 6 on Wayland with the Wild OS default application set: file
  manager, terminal, document and image viewers, the Wild OS Store with Flathub,
@@ -1584,7 +1584,7 @@ Description: Fluent icon theme, yellow, for Wild OS
 
 Package: wildos-fonts
 Architecture: all
-Version: 0.1.302+r2096
+Version: 0.1.306+r2117
 Multi-Arch: foreign
 Priority: optional
 Section: x11
@@ -1592,12 +1592,12 @@ Source: wildos-branding
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 305
 Depends: fontconfig
-Filename: pool/stable/wildos-fonts_0.1.302+r2096_all.deb
-Size: 125300
-MD5sum: 76a46c9fd46ee5af00012c9e83a78eb1
-SHA1: 46465a619d91d55289c0604ff9df81235820fc93
-SHA256: af66b2af4b9ac69ac0b18542b78d4f53c0f21a5af52bacbb3c1070fd1d8d5587
-SHA512: 74b22283259f6ad8a8308f09cc8bc59b47a94bea6f838c1f706c267fab0a31478bf753d4d9b11a319801695e1f15959fc64e035528e73db6c45df7c79b0d5205
+Filename: pool/stable/wildos-fonts_0.1.306+r2117_all.deb
+Size: 125632
+MD5sum: 5ba34298f4deb8fa39f9631417b3cba4
+SHA1: 133587aff3234a172a80bb7ce28b42cc4ef8c0a0
+SHA256: bf2eb3ef8b8eb85ad5aaf14dbb054c7e3bd72b0f79d39eeb1ae538b90c16f863
+SHA512: 27412ac52ea0a81c9189af25b011662b6610b8b0f0781b28f20df166706ce16d74c03280587da5ace00ce33a4ea663c02fbed0a1918d9e570396eb29fa6b2480
 Description: Albert Sans, the Wild OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Wild OS app, the
@@ -1725,40 +1725,40 @@ Description: Wild OS handler for Windows programs
 
 Package: wildos-slides
 Architecture: all
-Version: 0.1.28+r2096
+Version: 0.1.31+r2116
 Priority: optional
 Section: editors
 Source: wildos-office
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 63
+Installed-Size: 64
 Depends: wildos-office (>= 0.1.6), libreoffice-impress
-Filename: pool/stable/wildos-slides_0.1.28+r2096_all.deb
-Size: 14264
-MD5sum: ce76a11b43a3d469147e4364c3fd41e9
-SHA1: febf4698c588e8255deca0fe9632b17726876192
-SHA256: ac329ecae19ae4d1b050852ad9025de6c9e7d5a60dbed1fe1d7fb5d0cab351d4
-SHA512: 26b4353aa33225d73ebbacdfeedea84a3788698c60a8c6538dd4057dc5600e527ade30e7da3bde39836b4681e1fcebfbc0c6f037400defab1b0e6c07a129005e
+Filename: pool/stable/wildos-slides_0.1.31+r2116_all.deb
+Size: 14412
+MD5sum: b04b82fd729434ea3e3078581056d8eb
+SHA1: 4e10c9f4a4963f7029787ffe6d612050689cb4c8
+SHA256: dcb8bcb5699e39a66eed4e23496880b6196c9a386466b9c409f68662ee8893ae
+SHA512: cc5624ee8b03cbf584fb381a2b2cb3b46125fcfece70b669db7d6d1472c035089539c2290778b5f72d7873095d849046fb634eb75b313865908653bb708c22af
 Description: Wild OS Slides
  Presentations for Wild OS, part of Wild OS Office. PowerPoint files open
  with it and save back as .pptx.
 
 Package: wildos-tables
 Architecture: all
-Version: 0.1.28+r2096
+Version: 0.1.31+r2116
 Priority: optional
 Section: editors
 Source: wildos-office
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 31
+Installed-Size: 32
 Depends: wildos-office (>= 0.1.6), libreoffice-calc
 Breaks: wildos-office (<< 0.1.4~)
 Replaces: wildos-office (<< 0.1.4~)
-Filename: pool/stable/wildos-tables_0.1.28+r2096_all.deb
-Size: 10296
-MD5sum: 0743d22810a5beaa833cacbd9933270d
-SHA1: 66fcc7fe76e0dba00460e3b4b821d408ef4e67a5
-SHA256: a10b7952ae4ae82545ae0e94d33a236a016b6bdcd5fbe704a5e6e80ae40b5b14
-SHA512: df44536b38bf0038736983ccfb56f1748080aaa13523cbfb443ca053ad6e8a522d301b9fc624a836455970c9a8cd942d0bbfab90eb39ea843bc5c911e3cd1e60
+Filename: pool/stable/wildos-tables_0.1.31+r2116_all.deb
+Size: 10444
+MD5sum: 7c002d7d3b329e85ea2251d9167aa79a
+SHA1: d0ed510e3e3d9f493410e6eb113e609cd60e90f5
+SHA256: db1003327b8befba4d8f8ee78ea710cc7dc7cf3f52eba107d83c04fd11d6a1eb
+SHA512: 2a1388fc1afa46da344e4da536c90b56958d0c82290c96347d1bc5d3a862c0fc7fc28b3e768b957b5c905f4836cde58c82e729ce725e4a9969d79c9e511ab333
 Description: Wild OS Tables
  Spreadsheets for Wild OS, part of Wild OS Office. Excel files open with
  it and save back as .xlsx.
@@ -1810,21 +1810,21 @@ Description: Wild OS Windows mode, the virtual PC it runs on
 
 Package: wildos-write
 Architecture: all
-Version: 0.1.28+r2096
+Version: 0.1.31+r2116
 Priority: optional
 Section: editors
 Source: wildos-office
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 33
+Installed-Size: 34
 Depends: wildos-office (>= 0.1.6), libreoffice-writer
 Breaks: wildos-office (<< 0.1.4~)
 Replaces: wildos-office (<< 0.1.4~)
-Filename: pool/stable/wildos-write_0.1.28+r2096_all.deb
-Size: 10448
-MD5sum: cfef4ddb9797505b1b495f3a249749be
-SHA1: 1c3e663d38cde0fe75e69458d6e607da7c039f65
-SHA256: d687d872730436834d45379ca9b30ddb5de2f9165aecc7f5145e43a6621e80ee
-SHA512: d99fb70c88822799a741c82840036377ca609c1f8f11aef458f5ed0a1e0a65b8ea1c019ea77df22454295592ff4f11ccb23b8f59514761fd92ee8c0fcfd92c6f
+Filename: pool/stable/wildos-write_0.1.31+r2116_all.deb
+Size: 10604
+MD5sum: 1faabe43b24efe581ee471ef4e2bc70b
+SHA1: 65d373705b9b5c7ed67e3e9b1659dfd44028161f
+SHA256: 58a207436469223c6debf500a2dd6c3c023d1718ea7c45769b3858f542f32e00
+SHA512: 7321ea297e04d93014734bc0130b70e8fc7b84663a0374c11d9bdefbe447b8c08037bb0f27b20924dffbd7a781f4fd502eeedc42b1554866093984db6b3556ca
 Description: Wild OS Write
  Documents for Wild OS, part of Wild OS Office. Word files open with it
  and save back as .docx.
