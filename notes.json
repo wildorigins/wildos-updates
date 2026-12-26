@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 2128,
+   "commit": "1d5dc66eb90672218c5e7fad4d6e919f2218a429",
+   "date": "2026-12-26T20:12:07Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Win+1 to Win+9 count only the taskbar buttons that show, from 6y6oH (#596)",
+     "packages": [
+      "wildos-branding"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2127,
    "commit": "658d0b029b0894edfd5f9e87a5226be669cb74e8",
    "date": "2026-12-26T20:05:28Z",
@@ -1597,120 +1611,6 @@
      "packages": [
       "wildos-link",
       "wildos-settings"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1955,
-   "commit": "f054915e17043669e4367e9b95abc66b1752f92d",
-   "date": "2026-12-22T14:00:19Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Choose how see-through the taskbar is, in Settings, Personalisation, Taskbar",
-     "packages": [
-      "wildos-settings",
-      "wildos-ui"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Open the whole Windows desktop from Start or the taskbar",
-     "packages": [
-      "wildos-branding",
-      "wildos-winmode"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Stop one Windows app going online, in Settings, Windows apps",
-     "packages": [
-      "wildos-settings",
-      "wildos-winmode"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "You can choose to have no password on your account",
-     "packages": [
-      "wildos-branding",
-      "wildos-settings",
-      "wildos-setup",
-      "wildos-startup",
-      "wildos-ui",
-      "wildos-welcome"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Accounts without a password are kept to this PC",
-     "packages": [
-      "wildos-desktop"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Admin prompts wait for Yes when the account has no password",
-     "packages": [
-      "wildos-system-dialogs"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "The copy window is small, and can be minimised to the taskbar",
-     "packages": [
-      "wildos-branding",
-      "wildos-desktop-view",
-      "wildos-files",
-      "wildos-launch",
-      "wildos-overlays"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Windows apps that hide in the notification area show in the tray",
-     "packages": [
-      "wildos-rdp",
-      "wildos-winmode"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Desktop widgets: an edge that is full scrolls while you edit it too",
-     "packages": [
-      "wildos-edgewidgets"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Middle click closes a tab and opens a folder in a new tab again in Files and the other Wild OS apps",
-     "packages": [
-      "wildos-files",
-      "wildos-shell",
-      "wildos-ui"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The mouse wheel zooms, changes the volume and scrolls again in the places that had stopped answering it",
-     "packages": [
-      "wildos-branding",
-      "wildos-capture",
-      "wildos-edgewidgets",
-      "wildos-files",
-      "wildos-mail",
-      "wildos-music",
-      "wildos-pdf",
-      "wildos-settings",
-      "wildos-ui"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Start's pinned apps and the clock's calendar no longer race ahead when you scroll on a touchpad",
-     "packages": [
-      "wildos-branding"
      ]
     }
    ]

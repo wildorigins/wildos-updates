@@ -4,44 +4,44 @@ Hash: SHA512
 Architectures: amd64 i386
 Codename: beta
 Components: main
-Date: Sat, 26 Dec 2026 20:12:08 +0000
-Valid-Until: Sat, 09 Jan 2027 20:12:08 +0000
+Date: Sat, 26 Dec 2026 20:19:32 +0000
+Valid-Until: Sat, 09 Jan 2027 20:19:32 +0000
 Description: Wild OS updates (beta)
 Label: Wild OS
 Origin: Wild OS
 Suite: beta
 MD5Sum:
- bdd0dca5e8b91bdabf5562467d9046b2           566020 main/binary-amd64/Packages
- 0a0a8e6ca35df29b634064f424aa8498           148531 main/binary-amd64/Packages.gz
- 281eab098e83d28bd91502f6c9dfffd8           119260 main/binary-amd64/Packages.xz
- 50aaf1fbd1ff6a0328026e100dd31b76            86954 main/binary-i386/Packages
- 74760bd42259213c25d19dd6ab5fcae0            29033 main/binary-i386/Packages.gz
- 7b84d7a8e1a2590fa32d1d755b5ae909            25692 main/binary-i386/Packages.xz
+ e9f505106aa7bf8a06c41c044aaac9db           566020 main/binary-amd64/Packages
+ 02ed313752c2f609719523a0b893b20d           148524 main/binary-amd64/Packages.gz
+ ce9257992631c9498a25f0f041b618d7           119252 main/binary-amd64/Packages.xz
+ 62810ba350c366db48b7eb4f1264ff4f            86954 main/binary-i386/Packages
+ fbceb06558d83fef03a2171f2f51f2c7            29029 main/binary-i386/Packages.gz
+ 2a95d86ecb982ef2f59e7a47e3e3f639            25732 main/binary-i386/Packages.xz
 SHA1:
- 4e53cd1ac77eb6641a9655d4844b74c885e155a6           566020 main/binary-amd64/Packages
- 8c55e074def6f5af115fd427fecfc6e726ad69ab           148531 main/binary-amd64/Packages.gz
- c934e632d95d60aaa9bd50539041f119d5df3a9c           119260 main/binary-amd64/Packages.xz
- 47c4ca098a0f8ce4ae6b5da8970299ecd1d5887b            86954 main/binary-i386/Packages
- 999fbebdadde36794713abc7df996054e9d39caf            29033 main/binary-i386/Packages.gz
- 0253d9b0db3c4d238f33fb371ae56ad56457ef61            25692 main/binary-i386/Packages.xz
+ 0d70394a44d21b8d3b8e0c489d2e7479b50963ba           566020 main/binary-amd64/Packages
+ 771c025b5c3badd9eb2e9a4575e0df72b794fe66           148524 main/binary-amd64/Packages.gz
+ 55e971abe33e6ea6aa175778f92c5af7cf1d6c87           119252 main/binary-amd64/Packages.xz
+ 77c4c17512ebf76e1a230a72621207697719aa54            86954 main/binary-i386/Packages
+ 877309b5f55c3e7a0387996c96a1c15ce9b030e2            29029 main/binary-i386/Packages.gz
+ d9eb92f27b178921e269778514ea780b292b9463            25732 main/binary-i386/Packages.xz
 SHA256:
- 38a82fc99d36c9d6d136f1caec166303a5e312c651b32fa54808cf4546e33879           566020 main/binary-amd64/Packages
- 8c53812c095907629e9e400e009fb48864d3d80cd47fb80bd1fdf1a4c6dd7bec           148531 main/binary-amd64/Packages.gz
- 666bef264db22a3b5897d159354331ecb82bfb3ee275e228811886d59fab7c1d           119260 main/binary-amd64/Packages.xz
- 1d64f0f9dea51f06723e5a9942ce4da5986e8cd82cb19ac7ae60f23203b843c2            86954 main/binary-i386/Packages
- 54756d6ea04ef5f1e61199380f6e708ac2cb447dd765d257848c1fe2c24903a4            29033 main/binary-i386/Packages.gz
- 2ae7f25d3348c40a0a9b56a1884ef2d103bb9f40e9efab8de58846a91d276059            25692 main/binary-i386/Packages.xz
+ 8b1aab5d6cb6a63000d158f9c159f3f0fa972e8f44ffeedbfb376ddec94d8bca           566020 main/binary-amd64/Packages
+ 8275377dd5e8e6661e703e3f5c09301207e5b3d26b3591a2700a74b8e96e5d89           148524 main/binary-amd64/Packages.gz
+ 4a752110901221cf2f11ffc3359cd26d20653851a981fb8e1b50ea61fb471f60           119252 main/binary-amd64/Packages.xz
+ 64f1a887d05947a7793c7bc1c4765a88c8cd9749d2539c6cb7c21c9aa546a659            86954 main/binary-i386/Packages
+ 147ea886f3ae5d2d7f5cbca65a2c2a7a26a126ab03d39264b0556ccf8e57347c            29029 main/binary-i386/Packages.gz
+ 48bff3a1efaecd34264f75cf1a00cde7f959c51449d626b0d717e464fd12ff05            25732 main/binary-i386/Packages.xz
 SHA512:
- a4cb0b331f5567c9b45086719d8f8323dad361cdee9bf2abda7c91f1df40cea5cb7551b332710bc40c0cf097dd751aaf8f82b6ce6a887486badcfc86d780f8d2           566020 main/binary-amd64/Packages
- 22488767d38e70094a70c2beb676cde49055e60abd4d909470a13e481a07b9f913448ee8bb88f3e003101abba3a8b236c1409dae1d52b769560b4da4bb6adc4b           148531 main/binary-amd64/Packages.gz
- eded5595b0dadf3c20d7b4de018290b62c9e403357222e7d4c997c472f8c8716a1ddacc629def33e52414d40c314716f176c9dca6b3c192f9bb9d1ed2f64ff3c           119260 main/binary-amd64/Packages.xz
- 43d02562fdfa27ae26ff3a12c2d94de0d1622e515545b5907d8ea410fa344e0d229ff80417b6b9eaa9d1333cda3ac93a21e4595d9bb0fc260ee84398a28d20f9            86954 main/binary-i386/Packages
- 01018fe713597fb7ac57075b78c723b97e98785dbb7e83f672d7366f90f55fa760a8ae5adefc7e2eb6b3b8bb5f9283aa2cb99a6082574e8ccfb693d43ae5db3e            29033 main/binary-i386/Packages.gz
- 49a61d5c7e60b4c035b5ee1d917a1e31d827f17be2a08062ee4d211e6620ddd6e831499603f3c848640f51f1572729522ffb0dd508d052f23e6e78766f6d6a36            25692 main/binary-i386/Packages.xz
+ abdca90a2b5c592c8b08edde8a2a421f40a50c666ec35f01a24ee12284b4f50cc9d81564ed3597b56ebec51a5eddc8b1f69ce453f74740d93d383aea351720e0           566020 main/binary-amd64/Packages
+ 40c5dded747a836b33ff3007ee4c57b2a53771ace666a861c97f0c2cafd4aaf9e2bfe7ea77eab296cfa842c49bd3993225d2fb3191257fb5c12d96d7f222809e           148524 main/binary-amd64/Packages.gz
+ 51b86030c706ab3049de9daed0a9a2fb52a494ad45084b481171c01a2b24799c7e2b28a44f5d1369fb922bf7bf2621438de01c89786d4239f70ba99ff58b75ea           119252 main/binary-amd64/Packages.xz
+ 0f132eab1d8a8e8c838cdbedef535ee1eb367f9fdcc6d5ccd9e9fe7fa5bfde5b9b1f6e386afb035826adf347108ccef59c86a2deba6410472131e3be5edbbf1d            86954 main/binary-i386/Packages
+ ac16fcc0573cf4f6685ccf371dee01097d3e11311f2b550353d856ab48acadc3b13855ff4bc54beb659c0c61c738a45cbf8acf1c1bc68ab29de91c807a4d036e            29029 main/binary-i386/Packages.gz
+ ac179e9de5d203c76a9c625341b60e121fc65064d61f482082bf90e241a49e79c904e2af529919eb122123d7e0acd7e415795c2d8b144949122b4df2f0ea067d            25732 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTyF1Mkz7cW+FTMw5Dx2QHERAcNzgUCazAfmAAKCRDx2QHERAcN
-zpARAQC2KycQbprJqHqKS7OQhtk1MV5OQHxLNn5poDjt9sQODwEAq2Z1Snxy1+2N
-PilKrAJF2NuwlwGOrN4/8KhjbMAtyQc=
-=ac69
+iHUEARYKAB0WIQTyF1Mkz7cW+FTMw5Dx2QHERAcNzgUCazAhVAAKCRDx2QHERAcN
+zgw5AP42c5t3N6+AJqpV0MzrlRHsR9gjs/ek3oWBxpxs2ByNqgEAhNwnNiBEw+9l
+zb/4Gasjw76Y6MMTHpJw03LbO7MQig4=
+=s810
 -----END PGP SIGNATURE-----
