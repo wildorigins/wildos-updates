@@ -9062,18 +9062,18 @@ Description: Wild OS live session
 
 Package: wildos-mail
 Architecture: amd64
-Version: 0.2.68+r2101
+Version: 0.2.69+r2102
 Priority: optional
 Section: mail
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 21724
 Depends: libc6 (>= 2.38), libcamel-1.2-64t64 (>= 3.52.3), libebook-1.2-21t64 (>= 3.17), libebook-contacts-1.2-4t64 (>= 3.16.2), libecal-2.0-3 (>= 3.33.4), libedataserver-1.2-27t64 (>= 3.45.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libgpgme11t64 (>= 1.23.2), libical3t64 (>= 3.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6statusnotifieritem6 (>= 6.0.0), liblitehtml0t64 (>= 0.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.7.2), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libsoup-3.0-0 (>= 2.39.3), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), evolution-data-server-camel-providers, evolution-data-server-core, evolution-ews-core (>= 3.56.1-1+wildos2), pst-utils, bubblewrap, gpg, gpg-agent, pinentry-qt | pinentry-gnome3 | pinentry-gtk2 | pinentry-x11, wildos-ui (>= 0.1.93), evolution-data-server-common, dconf-gsettings-backend | gsettings-backend, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-pdf, qml6-module-qtqml-workerscript, sonnet6-plugins, fonts-noto-core
-Filename: pool/beta/wildos-mail_0.2.68+r2101_amd64.deb
-Size: 3908776
-MD5sum: 0e338e697fa8913fd02d7d8b93739aa3
-SHA1: 7bba4bb2c6bd8dbe60345072979db510ba4ffeb9
-SHA256: e4cb5e33d0e4fe660df02d3c71f563188b0d922c414a8f0ca0afdec8a675e331
-SHA512: fbc4f49f6591956d66c0b88fd774b1115632405d7279eefde0d4ce74c2aad03af06013ba25536b91f6a42621028eaca8d7dd41cab841a8b07f87f0455a84a767
+Filename: pool/beta/wildos-mail_0.2.69+r2102_amd64.deb
+Size: 3906632
+MD5sum: fadb2fcbb013e9f88f79f358975c8f48
+SHA1: 5fd5893fbafffa2819a6c86213e35e0097102301
+SHA256: fe09f6b5d5f3d2e68243e9200dbd2f0981e74ee186405c41cc777abeecc1f813
+SHA512: 72d6c23f5b49769534b0c4140a5ab9daecee4854b6c4cb29e66ddd4f7bdc5b1bdc7fa736811aee568208c5375d423fcd01d203d750c1f4cec463155fc494fcd3
 Description: Wild OS Mail
  Email for Wild OS on evolution-data-server's mail engine: IMAP and SMTP
  accounts kept on the PC for offline reading, messages drawn without
