@@ -2,6 +2,20 @@
  "version": 1,
  "builds": [
   {
+   "build": 2116,
+   "commit": "b62becbca9ea2b3b4e1b5aba8247eef561de01e5",
+   "date": "2026-12-26T15:57:46Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Office's File menu has no empty column before its icons (D362)",
+     "packages": [
+      "wildos-office"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2115,
    "commit": "42c8518758ed7b41c405d19db6b1219544a36011",
    "date": "2026-12-26T15:10:54Z",
@@ -1811,161 +1825,6 @@
      "packages": [
       "wildos-office",
       "wildos-settings"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 1919,
-   "commit": "bfacfe2eacd996ef54833b7a5b5514e34b6062be",
-   "date": "2026-12-22T10:04:35Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Create shortcut is in the right-click menu of the desktop, files and folders",
-     "packages": [
-      "wildos-desktop-view",
-      "wildos-files"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Windows apps can have a coloured border, so you can tell them from the same app in Wild OS",
-     "packages": [
-      "wildos-settings",
-      "wildos-shell"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "You can have one wallpaper for light mode and another for dark mode",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "The Goodix 27c6:5395 fingerprint reader in laptops like the Dell Precision 5540 and XPS 15 7590 can be set up",
-     "packages": [
-      "libfprint",
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Terminal starts in the Wild OS colours on new accounts",
-     "packages": [
-      "wildos-remote",
-      "wildos-terminal"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Built-in 4G and 5G modems can connect, and older games find game controllers",
-     "packages": [
-      "wildos-branding"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "A PDF printer shows the folder it saves to, with a button to open it",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Reports include the graphics card's firmware and what it did in earlier start-ups",
-     "packages": [
-      "wildos-report"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Shortcuts to web pages get a proper sized icon instead of a tiny one",
-     "packages": [
-      "wildos-desktop-view",
-      "wildos-files"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Print in Terminal's right-click menu is no longer right under Paste",
-     "packages": [
-      "wildos-terminal"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The FaceTime HD camera in 2013 to 2017 Macs starts once its driver is installed",
-     "packages": [
-      "wildos-facetimehd-dkms"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Brave, Chrome and Chromium are readable on Radeon HD 5000 and 6000 graphics",
-     "packages": [
-      "wildos-desktop"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Wi-Fi gives its address back when it disconnects, and problem reports show how the network stands",
-     "packages": [
-      "wildos-report",
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Remote desktops fill the window and the monitor they're on",
-     "packages": [
-      "wildos-rdp",
-      "wildos-remote"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "An AMD graphics card that failed to start is also put right from safe graphics",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Dragging folders in Files' sidebar moves the one you picked up, to where the line shows",
-     "packages": [
-      "wildos-files"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Quick settings makes room for the music card, so the volume and brightness sliders stay in reach",
-     "packages": [
-      "wildos-branding",
-      "wildos-shell"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The taskbar underglow no longer blocks clicks on the icons below it",
-     "packages": [
-      "wildos-shell"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "\"Num Lock on\" no longer shows every time you sign in",
-     "packages": [
-      "wildos-overlays"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Report a problem keeps long translations inside their boxes",
-     "packages": [
-      "wildos-report"
      ]
     }
    ]

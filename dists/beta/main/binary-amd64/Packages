@@ -9134,19 +9134,19 @@ Description: Wild OS Notes
 
 Package: wildos-office
 Architecture: amd64
-Version: 0.1.30+r2111
+Version: 0.1.31+r2116
 Priority: optional
 Section: editors
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 6538
+Installed-Size: 6545
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), init-system-helpers (>= 1.52), libreoffice-core, libreoffice-kf6, libreoffice-l10n-en-gb, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-noto-core, fonts-cascadia-code, hunspell-en-gb, hunspell-en-us, wildos-ui (>= 0.1.54), wildos-branding (>= 0.1.184), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-dialogs, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qt6-svg-plugins
 Breaks: wildos-tables (<< 0.1.6~), wildos-write (<< 0.1.6~)
-Filename: pool/beta/wildos-office_0.1.30+r2111_amd64.deb
-Size: 1727668
-MD5sum: 211dfab31d4cf98d5a1b3bb8dafca74b
-SHA1: 0470bbd12353000c088790378eee5b5321198b7d
-SHA256: 0a2498aecf2bdbce488f617c035d3f588d02ff38274a3c8acb62696dfd9f4a02
-SHA512: 2ab5f31256736790fc437e079490342a814afaa4810e5110c3958f3a849aa47277d74a3b5d4963f0abb3ec016defe3592fb8bcb9235d2d31e1fc910990e3693a
+Filename: pool/beta/wildos-office_0.1.31+r2116_amd64.deb
+Size: 1727096
+MD5sum: 2986ee570fedd6d34d98b592da195745
+SHA1: f660c1b2f396c7bb7271733ac33a34d71767dc5f
+SHA256: 59479e1ed5b9785105ee333ffb513437eb41518914dde8fe8e7589423686f77a
+SHA512: 429ae40a4d986c5290c4503b97d4f5f4fcccd8c6a0420e8a58dde5772141c3fdace54b2e3230902ea767c8501e6f758720d1eb189d0db4d3f1b12f990d271ab0
 Description: Wild OS Write, Tables and Slides, the parts all three share
  Documents, spreadsheets and presentations for Wild OS, the Wild OS Office
  apps. Word, Excel and PowerPoint files open with them and save back as
@@ -9634,19 +9634,19 @@ Description: Wild OS changes to Plasma and KWin
 
 Package: wildos-slides
 Architecture: all
-Version: 0.1.30+r2111
+Version: 0.1.31+r2116
 Priority: optional
 Section: editors
 Source: wildos-office
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 63
+Installed-Size: 64
 Depends: wildos-office (>= 0.1.6), libreoffice-impress
-Filename: pool/beta/wildos-slides_0.1.30+r2111_all.deb
-Size: 14380
-MD5sum: c458397662f7fb12ccf5a0c7920cb2e7
-SHA1: 5a8055026ebb2af22b46a3e09095dd028807a522
-SHA256: 0b81c4bd0629d12cda21f553d8d0cc0380763a49dd9e242e88c8ae063a51e570
-SHA512: 0e16347d6f8e1b8d5a0a4c012eb8461cb8a201cb8f3870139fb089d44d184bfd925a0d8b218203928dddd4061653d912b670c589dcd460b600af2f750d93b87b
+Filename: pool/beta/wildos-slides_0.1.31+r2116_all.deb
+Size: 14412
+MD5sum: b04b82fd729434ea3e3078581056d8eb
+SHA1: 4e10c9f4a4963f7029787ffe6d612050689cb4c8
+SHA256: dcb8bcb5699e39a66eed4e23496880b6196c9a386466b9c409f68662ee8893ae
+SHA512: cc5624ee8b03cbf584fb381a2b2cb3b46125fcfece70b669db7d6d1472c035089539c2290778b5f72d7873095d849046fb634eb75b313865908653bb708c22af
 Description: Wild OS Slides
  Presentations for Wild OS, part of Wild OS Office. PowerPoint files open
  with it and save back as .pptx.
@@ -9769,21 +9769,21 @@ Description: Wild OS system dialogs
 
 Package: wildos-tables
 Architecture: all
-Version: 0.1.30+r2111
+Version: 0.1.31+r2116
 Priority: optional
 Section: editors
 Source: wildos-office
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 31
+Installed-Size: 32
 Depends: wildos-office (>= 0.1.6), libreoffice-calc
 Breaks: wildos-office (<< 0.1.4~)
 Replaces: wildos-office (<< 0.1.4~)
-Filename: pool/beta/wildos-tables_0.1.30+r2111_all.deb
-Size: 10408
-MD5sum: 984b813201426fa4b5c21fde06c60d77
-SHA1: a65be7fc325895dcf020a3ae1a8c0d7d5da0bb2e
-SHA256: 07a7ee86a6195644dd9fc286713ed1a003b2b16e71db7cbbad27e561f3c55040
-SHA512: b8c79c5437cfbedb8e8fc2b4ae8fe06374ed3ae0cbc64793b63f980380964988df6605a66405f689aadfe3a739451a049fec41ad2bfd688e262d1e8215f0a749
+Filename: pool/beta/wildos-tables_0.1.31+r2116_all.deb
+Size: 10444
+MD5sum: 7c002d7d3b329e85ea2251d9167aa79a
+SHA1: d0ed510e3e3d9f493410e6eb113e609cd60e90f5
+SHA256: db1003327b8befba4d8f8ee78ea710cc7dc7cf3f52eba107d83c04fd11d6a1eb
+SHA512: 2a1388fc1afa46da344e4da536c90b56958d0c82290c96347d1bc5d3a862c0fc7fc28b3e768b957b5c905f4836cde58c82e729ce725e4a9969d79c9e511ab333
 Description: Wild OS Tables
  Spreadsheets for Wild OS, part of Wild OS Office. Excel files open with
  it and save back as .xlsx.
@@ -10005,21 +10005,21 @@ Description: Wild OS Windows mode
 
 Package: wildos-write
 Architecture: all
-Version: 0.1.30+r2111
+Version: 0.1.31+r2116
 Priority: optional
 Section: editors
 Source: wildos-office
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 33
+Installed-Size: 34
 Depends: wildos-office (>= 0.1.6), libreoffice-writer
 Breaks: wildos-office (<< 0.1.4~)
 Replaces: wildos-office (<< 0.1.4~)
-Filename: pool/beta/wildos-write_0.1.30+r2111_all.deb
-Size: 10556
-MD5sum: 74c5abc5a26354e54d3c15fd22561870
-SHA1: e431f58bfddade0b058f1f7375217a1afbea5631
-SHA256: 02a7204d775387a34830b47da427f6d789c69a8e72a2446bb42e5dbaaebbb5fb
-SHA512: 001330f3a1199bb1f876615d5a50ae4a2e96c74cd50255f8f147cf99882f4be4e5a92b341055a5ca4cbd930ba7915c958f2b24082691d158016f5196a8b2df2b
+Filename: pool/beta/wildos-write_0.1.31+r2116_all.deb
+Size: 10604
+MD5sum: 1faabe43b24efe581ee471ef4e2bc70b
+SHA1: 65d373705b9b5c7ed67e3e9b1659dfd44028161f
+SHA256: 58a207436469223c6debf500a2dd6c3c023d1718ea7c45769b3858f542f32e00
+SHA512: 7321ea297e04d93014734bc0130b70e8fc7b84663a0374c11d9bdefbe447b8c08037bb0f27b20924dffbd7a781f4fd502eeedc42b1554866093984db6b3556ca
 Description: Wild OS Write
  Documents for Wild OS, part of Wild OS Office. Word files open with it
  and save back as .docx.
