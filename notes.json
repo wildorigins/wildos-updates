@@ -2,6 +2,28 @@
  "version": 1,
  "builds": [
   {
+   "build": 2746,
+   "commit": "70879342e01d68fce4028f5b76bf06fed7946068",
+   "date": "2026-12-31T23:28:11Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "The firewall lets linked devices in over your own Tailscale or WireGuard VPN",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "The pointer can move straight from one display to the next, in Settings, Display",
+     "packages": [
+      "wildos-help",
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2735,
    "commit": "f9e364d8e28b3617845b80199fa682c00debf3b0",
    "date": "2026-12-31T22:53:46Z",
@@ -1776,83 +1798,6 @@
      "text": "Opening a downloaded Steam package asks for Steam by name",
      "packages": [
       "wildos-store"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2424,
-   "commit": "fd94ff3f984efb8a9beba8ad3235c8186914d46c",
-   "date": "2026-12-29T22:44:36Z",
-   "items": [
-    {
-     "category": "improved",
-     "text": "A saved Wi-Fi network's private address can be switched off without joining it first (#689)",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Only Mail, Write, Tables and Slides have an opening screen",
-     "packages": [
-      "wildos-archive",
-      "wildos-backup",
-      "wildos-camera",
-      "wildos-capture",
-      "wildos-cooler",
-      "wildos-mail",
-      "wildos-music",
-      "wildos-notes",
-      "wildos-pdf",
-      "wildos-remote",
-      "wildos-report",
-      "wildos-ui",
-      "wildos-videos",
-      "wildos-voice"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "No app's icon comes up in the middle of the screen while it starts",
-     "packages": [
-      "wildos-branding",
-      "wildos-launch",
-      "wildos-shell"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Wild OS's own apps have their own opening screens again for a slow start",
-     "packages": [
-      "wildos-archive",
-      "wildos-backup",
-      "wildos-camera",
-      "wildos-cooler",
-      "wildos-mail",
-      "wildos-music",
-      "wildos-notes",
-      "wildos-office",
-      "wildos-pdf",
-      "wildos-remote",
-      "wildos-report",
-      "wildos-ui",
-      "wildos-videos",
-      "wildos-voice"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The setup card after installing shows how far the browser has got",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Files lists encrypted partitions inside the PC, to be opened with their password (#760)",
-     "packages": [
-      "wildos-files"
      ]
     }
    ]
