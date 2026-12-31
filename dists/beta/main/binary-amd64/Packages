@@ -9462,20 +9462,20 @@ Description: Wild OS Games
 
 Package: wildos-help
 Architecture: amd64
-Version: 0.1.14+r2730
+Version: 0.1.15+r2735
 Priority: optional
 Section: utils
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 43848
+Installed-Size: 43850
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libonnxruntime1.21 (>= 1.21.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libseccomp2 (>= 0.0.0~20120605), libstdc++6 (>= 13.1), default-dbus-session-bus | dbus-session-bus, wildos-ui (>= 0.1.134), qt6-svg-plugins, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window
 Breaks: wildos-report (<< 0.1.47)
 Replaces: wildos-report (<< 0.1.47)
-Filename: pool/beta/wildos-help_0.1.14+r2730_amd64.deb
-Size: 27426800
-MD5sum: 09fa999c4d22cf96e8388c2b70a98c63
-SHA1: 1dd2d40d7bd0fa323fc59958bf88e9a54b6feb8a
-SHA256: 252a0ccee1e6701952c6a4b8a9c327c6ffd5953f8fb389fa084f4862ffe31876
-SHA512: f75e8205fc99d4b019395100e0094f387c1b349714d2132d4efb6202861347b8a339a1e554d8229951e3cc62dbbc19495a6ce2b62bd605ff7774ad27b7c008f7
+Filename: pool/beta/wildos-help_0.1.15+r2735_amd64.deb
+Size: 27430212
+MD5sum: 2d7df29f5036b44442b6f9bc2e2fb352
+SHA1: a549be78a686c86c73378580295b01e2fbf211a3
+SHA256: a47ee1f27f6ac13e4c8ee0476b9bc3d1e0feb572b5dd06944339cefb7bb8ec21
+SHA512: 1bc3b02084eef485f3dc811dbffe4ea30d4669a0502a5a90aee4ca36cc2f2a9956a77f7b2b0b2d2a8d2dd2b3178b79052e1059b9532f04027bf6738bb1253a08
 Description: Wild OS Help, and search that understands questions
  Help has every guide on this PC, and works without internet.
  The guides from help.wildos.io, in every language they are translated to,
@@ -10651,18 +10651,18 @@ Description: Data for the Synaptics/Validity fingerprint readers in ThinkPads an
 
 Package: wildos-videos
 Architecture: amd64
-Version: 0.1.24+r2730
+Version: 0.1.25+r2735
 Priority: optional
 Section: video
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 1832
+Installed-Size: 1828
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libmpv2 (>= 0.29), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6opengl6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), wildos-ui (>= 0.1.109), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, ffmpeg
-Filename: pool/beta/wildos-videos_0.1.24+r2730_amd64.deb
-Size: 405204
-MD5sum: 085f916537e64cf21fcba4567aa1ecc3
-SHA1: 833de1a76d32f30ac1f54eb7a4ff348fd66ad9d5
-SHA256: de312402e0a4067cade6caca827211317978b36ea93220e0862409ffd3dc4bd6
-SHA512: aeb1a7768529060f54065cae6c0f786a900f89eb72150026a90c26d3a885022b315a375afff187e12965acedf52f565a50ab3a68602466d9beedf89690a8940c
+Filename: pool/beta/wildos-videos_0.1.25+r2735_amd64.deb
+Size: 406832
+MD5sum: 6615c698a5998ac941d9f06d769e1c94
+SHA1: 495dd4c0cb46c9c3e1c5e69732383cf583ad4674
+SHA256: 492bebe64424a3b00617b38966415a934c441d4c35d7f099a1b9547c40c167bf
+SHA512: 3575747a4fb58a1d232b88470d94276a2b546117696fd3fbf6f90476e00d678a3ad751c9565982bb584f28ef2259ca71f93663ed473c20cd6677733bf6c8686f
 Description: Wild OS Videos
  Videos plays the films and clips on your PC: chapters on the seek bar,
  subtitles from the file or a .srt beside it, a choice of audio track,

@@ -2,6 +2,21 @@
  "version": 1,
  "builds": [
   {
+   "build": 2735,
+   "commit": "f9e364d8e28b3617845b80199fa682c00debf3b0",
+   "date": "2026-12-31T22:53:46Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "In Videos, the , and . keys go back and forward one frame",
+     "packages": [
+      "wildos-help",
+      "wildos-videos"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2730,
    "commit": "b833b4ed1b40af3d38e4f25c5aad122848dec094",
    "date": "2026-12-31T22:38:12Z",
@@ -1838,20 +1853,6 @@
      "text": "Files lists encrypted partitions inside the PC, to be opened with their password (#760)",
      "packages": [
       "wildos-files"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2418,
-   "commit": "7f4a35871c755f0777b2dba15aa8666361b9c229",
-   "date": "2026-12-29T21:22:30Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "The Reading pane button and setting in Mail keep what was chosen (#759)",
-     "packages": [
-      "wildos-mail"
      ]
     }
    ]
