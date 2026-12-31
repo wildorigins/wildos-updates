@@ -1771,18 +1771,18 @@ Description: Hindi and Marathi phonetic typing with word suggestions
 
 Package: wildos-protect
 Architecture: all
-Version: 0.1.9+r2639
+Version: 0.1.10+r2695
 Priority: optional
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 138
 Depends: python3, python3-dbus, python3-gi, cryptsetup-bin (>= 2:2.7), systemd-cryptsetup, dracut, policykit-1 | polkitd, tpm2-tools, libtss2-rc0t64, libtss2-tctildr0t64, libtss2-tcti-device0t64, libfido2-1, fido2-tools, mokutil
-Filename: pool/beta/wildos-protect_0.1.9+r2639_all.deb
-Size: 30868
-MD5sum: 43e384b6b63cf35bb7e70908cb6021d7
-SHA1: 1b1bec488f6083567e116fe0db0ce9de31da9537
-SHA256: 50e3546c6e038e7a2e69cd08b6e20acc089ef54315a76552392a0e7e6fd1ad20
-SHA512: 645cd214f555b2708c2c397ec855b2c943057731557ac3a741624f195436a6fd6b32ddd2b2677e7d19ec3fde82254a9a3b53a564aae60f9fb88cf38f0a21c2e4
+Filename: pool/beta/wildos-protect_0.1.10+r2695_all.deb
+Size: 30948
+MD5sum: ac63a96ae00747fce501b85f45689e40
+SHA1: b1348bf04d3e181c59533b504dfa90174f7924a3
+SHA256: a43dbedf93232c136beb5255e504fb53f1149fc27ef8a6e177cf661acda3757a
+SHA512: ebdb99b9a84b4ec88996f63101acf1bdd7346e1c45033a9df59c3125ddb180a0c929b6c85a7e93bb0b8dafabcc01fd0e8b43b812e9e8a861cd3350845bf03d60
 Description: Protect this PC: disk unlock, lockdown and cold sleep for Wild OS
  The root service behind Settings > Privacy and security > Protect this
  PC. It reads how this PC is protected, adds TPM plus PIN and YubiKey

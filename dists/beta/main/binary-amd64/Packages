@@ -9232,19 +9232,19 @@ Description: Wild OS Cooler
 
 Package: wildos-desktop-view
 Architecture: amd64
-Version: 0.1.52+r2687
+Version: 0.1.53+r2695
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 2434
 Depends: kio6, libc6 (>= 2.35), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), wildos-ui (>= 0.1.44), wildos-shell (>= 0.1.157), plasma-workspace (>= 4:6.3), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qt6-svg-plugins, plasma-widgets-addons
 Recommends: wildos-files, wildos-settings, wildos-terminal, kio-extras
-Filename: pool/beta/wildos-desktop-view_0.1.52+r2687_amd64.deb
-Size: 517288
-MD5sum: f1620ced1151e891c263eb14b08f227e
-SHA1: 0abfdefb1100d2edfb9c3c08a36b02f230f4bff9
-SHA256: 11144828147561209a883809702712c2b6e1e826a93c04453b18ad5c8e7dd153
-SHA512: d08001bdb0ddb16a1abdf0eb3ed330c6ba0c9f5f95aa267b2dc725d579690610ada9fc565c369d1dfcd127885279997a9a1b520a82d047a85f11af76d816bb22
+Filename: pool/beta/wildos-desktop-view_0.1.53+r2695_amd64.deb
+Size: 517328
+MD5sum: 661e58d1f3dba3e146ab925b0cb9af8c
+SHA1: cc98d378366620a5e4bc8529accda70d4dc33db0
+SHA256: ff61712cf8ab2286f86b9a8f8ecca4b0eb52a13cd3aeb56484c06914c1969a9a
+SHA512: 7870f72039703a5a14f6a69246828fb35736d07bf95d226992eeefa0e2b40ad0b517a9e0aee6fff42f4fefd9e8afcb45b343842be5d0d72062214e636f227a45
 Description: Wild OS desktop icons and right-click menu
  The Wild OS desktop: This computer, the Home folder, the Recycle Bin and
  everything in the Desktop folder as icons down the left of the screen,
@@ -9969,18 +9969,18 @@ Description: Wild OS Open and Save dialog and file clash dialog
 
 Package: wildos-protect
 Architecture: all
-Version: 0.1.9+r2639
+Version: 0.1.10+r2695
 Priority: optional
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 138
 Depends: python3, python3-dbus, python3-gi, cryptsetup-bin (>= 2:2.7), systemd-cryptsetup, dracut, policykit-1 | polkitd, tpm2-tools, libtss2-rc0t64, libtss2-tctildr0t64, libtss2-tcti-device0t64, libfido2-1, fido2-tools, mokutil
-Filename: pool/beta/wildos-protect_0.1.9+r2639_all.deb
-Size: 30868
-MD5sum: 43e384b6b63cf35bb7e70908cb6021d7
-SHA1: 1b1bec488f6083567e116fe0db0ce9de31da9537
-SHA256: 50e3546c6e038e7a2e69cd08b6e20acc089ef54315a76552392a0e7e6fd1ad20
-SHA512: 645cd214f555b2708c2c397ec855b2c943057731557ac3a741624f195436a6fd6b32ddd2b2677e7d19ec3fde82254a9a3b53a564aae60f9fb88cf38f0a21c2e4
+Filename: pool/beta/wildos-protect_0.1.10+r2695_all.deb
+Size: 30948
+MD5sum: ac63a96ae00747fce501b85f45689e40
+SHA1: b1348bf04d3e181c59533b504dfa90174f7924a3
+SHA256: a43dbedf93232c136beb5255e504fb53f1149fc27ef8a6e177cf661acda3757a
+SHA512: ebdb99b9a84b4ec88996f63101acf1bdd7346e1c45033a9df59c3125ddb180a0c929b6c85a7e93bb0b8dafabcc01fd0e8b43b812e9e8a861cd3350845bf03d60
 Description: Protect this PC: disk unlock, lockdown and cold sleep for Wild OS
  The root service behind Settings > Privacy and security > Protect this
  PC. It reads how this PC is protected, adds TPM plus PIN and YubiKey
