@@ -2,6 +2,52 @@
  "version": 1,
  "builds": [
   {
+   "build": 2730,
+   "commit": "b833b4ed1b40af3d38e4f25c5aad122848dec094",
+   "date": "2026-12-31T22:38:12Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Trim and crop a video in Videos, always saved as a copy",
+     "packages": [
+      "wildos-videos"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "The taskbar has its own transparency, even with Transparency effects off",
+     "packages": [
+      "wildos-settings",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Turn off the taskbar's background to see only the icons and the clock",
+     "packages": [
+      "wildos-branding",
+      "wildos-desktop-view",
+      "wildos-help",
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "Snap layouts open from the maximise button in every Wild OS app",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "In other languages, apps no longer show another app's wording now and then",
+     "packages": [
+      "wildos-ui"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2719,
    "commit": "cb062cf9d97eaae6c47783ea1f22577e3c9a57ca",
    "date": "2026-12-31T22:24:19Z",
@@ -1806,20 +1852,6 @@
      "text": "The Reading pane button and setting in Mail keep what was chosen (#759)",
      "packages": [
       "wildos-mail"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2417,
-   "commit": "ffcf9677ff9ca30a3d5c4fc117fdc2761c461ace",
-   "date": "2026-12-29T19:53:28Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "A phone that opens in Files by itself gets one window, once it has been allowed (#752)",
-     "packages": [
-      "wildos-system-dialogs"
      ]
     }
    ]
