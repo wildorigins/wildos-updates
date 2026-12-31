@@ -2,6 +2,31 @@
  "version": 1,
  "builds": [
   {
+   "build": 2719,
+   "commit": "cb062cf9d97eaae6c47783ea1f22577e3c9a57ca",
+   "date": "2026-12-31T22:24:19Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Turn on disk encryption after installing, from Settings, Privacy and security, Advanced protection",
+     "packages": [
+      "wildos-branding",
+      "wildos-protect",
+      "wildos-settings",
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "A new top bar starts without a clock for Tokyo (#892)",
+     "packages": [
+      "wildos-branding",
+      "wildos-shell"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2699,
    "commit": "4c1423670b63f72de70bf248f6c7a34decbb7ab3",
    "date": "2026-12-31T20:05:54Z",
@@ -1795,21 +1820,6 @@
      "text": "A phone that opens in Files by itself gets one window, once it has been allowed (#752)",
      "packages": [
       "wildos-system-dialogs"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2416,
-   "commit": "e49e0d6f0a56787985b1bdb470734de17c57d619",
-   "date": "2026-12-29T19:45:31Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Windows with the system's title bar no longer stutter on hover and workspace switches, from ritesh-777 (#753)",
-     "packages": [
-      "kwin",
-      "wildos-shell"
      ]
     }
    ]
