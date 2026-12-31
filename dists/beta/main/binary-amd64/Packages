@@ -9302,18 +9302,18 @@ Description: Wild OS Disks
 
 Package: wildos-edgewidgets
 Architecture: amd64
-Version: 0.1.37+r2692
+Version: 0.1.38+r2699
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 5609
+Installed-Size: 5613
 Depends: libc6 (>= 2.38), libecal-2.0-3 (>= 3.33.4), libedataserver-1.2-27t64 (>= 3.17), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.28.0), libical3t64 (>= 3.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), liblayershellqtinterface6 (>= 6.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.7.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), wildos-session (>= 0.1.0), wildos-ui (>= 0.1.123), kwin-wayland, layer-shell-qt, qml6-module-qtquick, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-models, plasma-workspace, plasma-widgets-addons, qml6-module-org-kde-plasma-plasma5support, evolution-data-server-core
-Filename: pool/beta/wildos-edgewidgets_0.1.37+r2692_amd64.deb
-Size: 878928
-MD5sum: 175a9c09a19fb882c6eacff34efb731c
-SHA1: fbda8e40a4c8c4ef01e5124ab6eb788bd6cc90ce
-SHA256: 4d17b4c226ca106fac520eb5575fffd22b0d7ff8c5905fbe6a8a7c13bf455365
-SHA512: 847265ad1ceb142f3772168d5d222a14d4e19e7d9a18ab8669957d31d6b9d7c97572b0b206a43f82805de5958e44dca86f03c8ca32ab1406132a859593247d5f
+Filename: pool/beta/wildos-edgewidgets_0.1.38+r2699_amd64.deb
+Size: 879516
+MD5sum: 05425e0afe5b1f74670feb999574bd8d
+SHA1: 17a40cf86466fefae35e8b4934901a8da7f5af18
+SHA256: 9c1934fcc6c696f3413ae47b31a74449ba8ea7c683af6817760a6f426de139a4
+SHA512: 34d1676bcbfd86acf3faf6c26d50c95e5eb12b729b332c838af2040222258d4297248b7000e22d9a9d69dc4ab463a7a92caeb0a80ac91875e56db7fb7aac125b
 Description: Wild OS widgets along the screen edges
  Widgets in stacks along any of the four edges of each display, in any
  mix: down the sides as cards, along the top or bottom as strips. A stack
