@@ -1,0 +1,2018 @@
+Package: anon-apt-sources-list
+Architecture: all
+Version: 3:8.0-1+wildos1
+Priority: optional
+Section: misc
+Maintainer: Patrick Schleizer <adrelanos@kicksecure.com>
+Installed-Size: 80
+Depends: fasttrack-archive-keyring
+Filename: pool/beta/anon-apt-sources-list_8.0-1+wildos1_all.deb
+Size: 33424
+MD5sum: 598824094d13412b74e4935021e00881
+SHA1: e87541febc1e35968215de1c78135df7a090aafd
+SHA256: c03bf3314052c46fb7f8520cb71504fde4369e8fcd9901e65024f5ac87762779
+SHA512: 6ba97402c69385b81888ee36ffd46df655feae6651eea612d65758aa8d0a294c44e174bf8670f2fe3a46b9ef66456e9be4b9dba969af9b4f3aa8f49fa88e2a60
+Homepage: https://github.com/Kicksecure/anon-apt-sources-list
+Description: Kicksecure APT and Flatpak Repository Configuration
+ Configuring APT and Flatpak sources:
+  - Includes Debian APT repositories (main, updates, backports, fasttrack,
+    security)
+  - Incorporates Debian APT components (main, contrib, non-free,
+    non-free-firmware)
+  - Integrates the Flathub repository (verified and floss subsets only)
+ .
+ Flatpak:
+  - Official Flathub repository only.
+  - Uses subset verified_floss, which means only verified applications and
+   freedom software can be installed by default.
+ .
+ Provides configuration files:
+  - /etc/apt/sources.list.d/debian.sources for APT sources
+  - /etc/flatpak/remotes.d/flathub.flatpakrepo for Flatpak sources
+ .
+ A Discussion on Distribution Maintenance Strategies:
+ .
+ The more standard
+ way would indeed be populating /etc/apt/sources.list at install or build time
+ and leaving /etc/apt/sources.list.d alone.
+ .
+ The idea of managing
+ /etc/apt/sources.list.d/debian.sources for the user is, the security-focused
+ distribution maintainers can decide when it is a better "change stable to
+ oldstable", "keep wheezy as long as needed to work out [eventual!] issues
+ that would break during upgrade to jessie" and such.
+
+Package: dist-base-files
+Architecture: all
+Version: 3:16.6-1+wildos1
+Priority: optional
+Section: misc
+Maintainer: Patrick Schleizer <adrelanos@kicksecure.com>
+Installed-Size: 702
+Provides: anon-base-files, diverts-etc++grub.d++10+-+linux
+Pre-Depends: zsh
+Depends: helper-scripts, adduser, moreutils, xz-utils, zsh-syntax-highlighting, zsh-autosuggestions, systemd-repart
+Conflicts: anon-base-files, diverts-etc++grub.d++10+-+linux
+Replaces: anon-base-files
+Filename: pool/beta/dist-base-files_16.6-1+wildos1_all.deb
+Size: 202856
+MD5sum: fbc0b02a15ba16f8d8091cb3beeae77b
+SHA1: 5d5271c34b5b64f88bd7f2ff22c703f6a9182fb1
+SHA256: a974aa5680553ac3e64b25d0fc7a0a505c319852d338827de880c088af9dab01
+SHA512: 9954588ce482971bf104b42f61167d90c9e37f0aa308cdb83f69a7bd1752f1c01838d17587c7e4b9b1e032419868d7940f8485ad6f888ba8a3d0bf1727a0d05d
+Homepage: https://github.com/Kicksecure/dist-base-files
+Description: base files for distributions
+ Grub config for more organized boot menu.
+ "Normal" boot options are on top.
+ "Advanced" boot options (for older kernel versions) have been moved to the
+ bottom.
+ .
+ Creates user `user` with empty password (passwordless) (not in Qubes).
+ That is if user `user` is not existing yet.
+ And if it does create user `user` it also locks the root account.
+ Therefore root account locking effectively only happens in new
+ builds not having user `user` already created.
+ .
+ Creates system groups:
+ * console
+ * ssh
+ .
+ Ships a systemd unit file dist-skel-first-boot.service
+ which runs `/usr/libexec/helper-scripts/first-boot-skel`
+ (part of helper-scripts) package.
+ .
+ Simplifies sudo default lecture to only showing the default password once.
+ .
+ Creates version file `/var/lib/dist-base-files/build_version`.
+ .
+ Default shell: Sets default shell for user `user` to `zsh`.
+ (Unless file `/etc/no-shell-change` exists.)
+ `debian/dist-base-files.postinst`
+ .
+ Provides common files for derivative GRUB themes.
+ .
+ This package gets installed by default in both, Kicksecure and Whonix.
+
+Package: dist-general-cli
+Architecture: all
+Version: 3:37.8-1+wildos1
+Priority: optional
+Section: metapackages
+Source: kicksecure-meta-packages
+Maintainer: Patrick Schleizer <adrelanos@kicksecure.com>
+Installed-Size: 118
+Pre-Depends: legacy-dist
+Depends: apparmor-profile-dist, apt-transport-tor, apt-utils, bootclockrandomization, ca-certificates, dialog, dist-base-files, dummy-dependency-mta, gawk, init, initializer-dist, locales, menu, nmap, repository-dist, sdwdate, security-misc-shared, setup-dist, sudo, timesanitycheck, usrmerge, apparmor-profiles-kicksecure, apparmor-utils, bash-completion, boot-info-script, btrfs-progs, bzip2, curl, debian-keyring, dbus-user-session, distro-info-data, bind9-dnsutils, e2fsprogs, eject, file, haveged, hunspell-en-us, iotop, iproute2, iputils-ping, jitterentropy-rngd, less, libblockdev-crypto3, libpam-tmpdir, lsof, man-db, most, nano, net-tools, openvpn, 7zip, pciutils, pcmciautils, procps, secure-delete, sensible-utils, strace, sysfsutils, systemcheck, torsocks, traceroute, udisks2, unzip, usability-misc, usbutils, vim, xz-utils, zip, codecrypt, diceware, dirmngr, extrepo, extrepo-offline-data, fuse, sq, sqv, sqop, sequoia-git, sequoia-chameleon-gnupg, gpg-agent, makepasswd, pwgen, htop, pv, cryptsetup, dmsetup, udev, anon-apt-sources-list, tor, vm-config-dist, tor-ctrl, mokutil, squashfs-tools, wget, zstd, keyutils
+Breaks: kicksecure-default-applications-cli, kicksecure-dependencies-cli, kicksecure-dependencies-system, kicksecure-recommended-cli
+Replaces: kicksecure-default-applications-cli, kicksecure-dependencies-cli, kicksecure-dependencies-system, kicksecure-recommended-cli
+Filename: pool/beta/dist-general-cli_37.8-1+wildos1_all.deb
+Size: 91052
+MD5sum: f11037a7b50e74b2658b15772645a88e
+SHA1: 5ef3cff92219dff28ca9b6387d2807730ec46c0e
+SHA256: d0d0633220e31c2b831356e4dc197566a41156dd679d60688dd2c7f3dc381e04
+SHA512: 94f98bf74d5623da733de6a1743918443bc540574ecc4039dc92d06e7b8d2f5f0b9ebd85e18e17c604b9f38ed55b9e70a6f6bc858465a76c62a85cce910ff3c0
+Homepage: https://github.com/Kicksecure/kicksecure-meta-packages
+Description: All systems, all hardware, command-line packages
+ For all hardened systems.
+ .
+ For all hardware platforms.
+ .
+ Provides packages for basic command-line-only installations.
+
+Package: evolution-data-server-common
+Architecture: all
+Version: 3.56.2-0+deb13u1+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: gnome
+Source: evolution-data-server
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 9518
+Depends: dconf-gsettings-backend | gsettings-backend
+Filename: pool/beta/evolution-data-server-common_3.56.2-0+deb13u1+wildos1_all.deb
+Size: 1444720
+MD5sum: a0536ca7dee9029b7d6ab91003dfabe2
+SHA1: a5ca5bb78ed3b1fd67a827d7f85affdb4689029a
+SHA256: 2361babb3ba8a7afe68737285915a57a55c388f525c136973271eb7ab507f938
+SHA512: 0c5003a5c682e256884117322a4129558786d39d736ddb8ca7b7872480bcecb7f59cea205053e2e89151124f0ed26cc90579a074b645218c6d21fca9666bd427
+Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
+Description: architecture independent files for Evolution Data Server
+ The data server, called "Evolution Data Server" is responsible for managing
+ calendar and addressbook information.
+ .
+ This package contains the architecture independent files needed
+ by the evolution-data-server package.
+
+Package: freerdp3-proxy-modules
+Architecture: all
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
+Priority: optional
+Section: oldlibs
+Source: freerdp3
+Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
+Installed-Size: 101
+Depends: freerdp-proxy-modules
+Filename: pool/beta/freerdp3-proxy-modules_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82824
+MD5sum: 17dfd117eca053cfa5fb3d345636c410
+SHA1: 52dcecc67b2fc6b299ed69c883de355528efc630
+SHA256: 56615dd1d5740ec6b431a22f55dbcffe3ce2fcbacec14ce2c11c356b7a2ee6d5
+SHA512: c1735c144ba161cc75d1c96ddc4350e1124b2c61bea3dc1271fcee776b7829eeaaf0b3c62964f98e4b4bd2346da7800512a934a8fbd4e150121c9e92fccd4250
+Homepage: https://www.freerdp.com/
+Description: FreeRDP Remote Desktop Protocol proxy module libraries (transitional package)
+ FreeRDP is a libre client/server implementation of the Remote
+ Desktop Protocol (RDP).
+ .
+ This package is used to transition from freerdp3-proxy-modules
+ to freerdp-proxy-modules.
+
+Package: freerdp3-proxy
+Architecture: all
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
+Priority: optional
+Section: oldlibs
+Source: freerdp3
+Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
+Installed-Size: 106
+Depends: freerdp-proxy
+Filename: pool/beta/freerdp3-proxy_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82964
+MD5sum: 6981a43882e7cb51f118573dbd442ca7
+SHA1: 7b7d9301237d1ec6972da3ef06d340d0acff7452
+SHA256: e5dda5b5710167c5d3767de7c163ff9f3189a5d8720eef306c01deb4d07f69b7
+SHA512: 5ab52a567fbecf2d2fa2d446e6eb340d8e7c9b7215d74b7b9ac7582ec82e16806e932f8b107d1a178b0f60c00fcfa018c682193be19e7f186ed1cac0dba49b8d
+Homepage: https://www.freerdp.com/
+Description: FreeRDP proxy server (transitional package)
+ FreeRDP is a libre client/server implementation of the Remote
+ Desktop Protocol (RDP).
+ .
+ This package provides compatibility links for transition from freerdp3-proxy
+ (freerdp-proxy3 binary) to freerdp-proxy (freerdp-proxy binary).
+
+Package: freerdp3-sdl
+Architecture: all
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
+Priority: optional
+Section: oldlibs
+Source: freerdp3
+Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
+Installed-Size: 106
+Depends: freerdp-sdl (>> 3.34.1+dfsg-2~bpo13+1+wildos3~)
+Filename: pool/beta/freerdp3-sdl_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82992
+MD5sum: 46b56e2313aa3ec8ed7488d4ffc2078c
+SHA1: 132d8ddd9192f7b6d29e0bffd4d206637ce98b9f
+SHA256: fb51b8e319da6e995f37ed452d9413abc36a3b5853c581418ea773aaf6763672
+SHA512: 736f2669f046d06b267d544d88b5b21b39ef4c15f3c5892e07628e75143e6c3600b6ba3beb1236342383f666b69581395ffb505e1521910544962ccf5a4bfaa2
+Homepage: https://www.freerdp.com/
+Description: RDP client for Windows Terminal Services (SDL client transitional package)
+ FreeRDP is a libre client/server implementation of the Remote
+ Desktop Protocol (RDP).
+ .
+ This package provides compatibility links for transition from freerdp3-sdl
+ (sdl-freerdp3 binary) to freerdp-sdl (sdl-freerdp binary).
+
+Package: freerdp3-shadow-x11
+Architecture: all
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
+Priority: optional
+Section: oldlibs
+Source: freerdp3
+Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
+Installed-Size: 106
+Depends: freerdp-shadow-x11 (>> 3.34.1+dfsg-2~bpo13+1+wildos3~)
+Filename: pool/beta/freerdp3-shadow-x11_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 83008
+MD5sum: 7c215f5ce1ccef298eac39158b3c3059
+SHA1: ea8a7bbbd6b52124455f21d614042ad666c19b1d
+SHA256: d2df14c216c9f720f6af09d80156ec886535073b14adfeb7b62c5e0229fd1922
+SHA512: 73fe86d347914a853c624ff7ee8ffa8601bded3a31ffbbb3666cce6a59d137ee7af165247cc14a3a9d6e867545057ebbdb0a3c4606e2eb2ef2bbd7766413757d
+Homepage: https://www.freerdp.com/
+Description: FreeRDP x11 shadowing server (transitional package)
+ FreeRDP is a libre client/server implementation of the Remote
+ Desktop Protocol (RDP).
+ .
+ This package provides compatibility links for transition from
+ freerdp3-shadow-x11 (freerdp-shadow-cli3 binary) to freerdp-shadow-x11
+ (freerdp-shadow-cli binary).
+
+Package: freerdp3-wayland
+Architecture: all
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
+Priority: optional
+Section: oldlibs
+Source: freerdp3
+Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
+Installed-Size: 106
+Depends: freerdp-wayland (>> 3.34.1+dfsg-2~bpo13+1+wildos3~)
+Filename: pool/beta/freerdp3-wayland_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 83016
+MD5sum: f05fb23cffad470322c3612334e91ec7
+SHA1: f5bb527afb47dcf054254dba3f556b90926e2ec3
+SHA256: 91a2d40e3d46bcafd7b6f03c6bfce83d4ae8f0282fd5ec2b146ed073f646c1df
+SHA512: ad5a19bf0c5853de8082b8bae6aef55ac29c8935dcd32b49af3d8b207619f2fc2fd31aa1311bc1c4c565e9f4bbc73bd98cd0aa3bd1094329788e09a46a592135
+Homepage: https://www.freerdp.com/
+Description: RDP client for Windows Terminal Services (wayland client transitional package)
+ FreeRDP is a libre client/server implementation of the Remote
+ Desktop Protocol (RDP).
+ .
+ This package provides compatibility links for transition from freerdp3-wayland
+ (wlfreerdp3 binary) to freerdp-wayland (wlfreerdp binary).
+
+Package: freerdp3-x11
+Architecture: all
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
+Priority: optional
+Section: oldlibs
+Source: freerdp3
+Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
+Installed-Size: 106
+Depends: freerdp-x11 (>> 3.34.1+dfsg-2~bpo13+1+wildos3~)
+Filename: pool/beta/freerdp3-x11_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82996
+MD5sum: 2a60d627b8357c6a0b1accc7dace1bc8
+SHA1: 4185a12a9a1b85aee748d7589e8ad009cc7a4895
+SHA256: 9009c2d9279d16c1042396fb94822d171fac9e64689489303f132f05cd9db98d
+SHA512: 7157f95c6b61ae38199bc0f7a542342e7617078356cda1e32dc6355946323dcac1ab5bc1b210022eaca85ba194d4febceebd502eae2347681769a6f7522629f5
+Homepage: https://www.freerdp.com/
+Description: RDP client for Windows Terminal Services (X11 client tramsitional package)
+ FreeRDP is a libre client/server implementation of the Remote
+ Desktop Protocol (RDP).
+ .
+ This package provides compatibility links for transition from freerdp3-x11
+ (xfreerdp3 binary) to freerdp-x11 (xfreerdp binary).
+
+Package: gwenview-doc
+Architecture: all
+Version: 4:25.04.3-1+wildos1
+Priority: optional
+Section: doc
+Source: gwenview
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 6147
+Breaks: gwenview (<< 4:24.08.1-1~)
+Replaces: gwenview (<< 4:24.08.1-1~)
+Filename: pool/beta/gwenview-doc_25.04.3-1+wildos1_all.deb
+Size: 5616388
+MD5sum: baa7aba40f62e4354d8b24c7cfd31113
+SHA1: ae572263140f7ef79522220feb1b6369a71ef6ab
+SHA256: 975b27e2b7cd0d127ca08d87a9f286641a03bf1944751943670fe70702843485
+SHA512: 9eb5227cefd0b6a2fa75e92996b984480c79ce01abea7190a13f112cd0ae65c97b7b696e61b28ea9832d2c2362cb555dd002a91108e06e542ac62d50492a347f
+Homepage: https://apps.kde.org/gwenview/
+Description: documentation for Gwenview
+ Gwenview is a fast and easy to use image viewer by KDE, ideal for browsing and
+ displaying a collection of images.
+ .
+ Features:
+  - Simple image editing: rotate, crop, resize, mirror, flip, reduce red eye,
+    and adjust brightness, contrast, or gamma.
+  - Annotate and mark up images with arrows, shapes, text boxes, image stamps,
+    and more.
+  - Basic file management actions such as copy, move, delete, and others.
+  - Functions both as a standalone application and an embedded viewer in the
+    Konqueror web browser.
+ .
+ This package is part of the KDE graphics module.
+ .
+ This package contains the documentation for Gwenview.
+
+Package: helper-scripts
+Architecture: all
+Version: 3:55.4-1+wildos1
+Priority: optional
+Section: misc
+Maintainer: Patrick Schleizer <adrelanos@kicksecure.com>
+Installed-Size: 1457
+Depends: python3, python3-stem, python3-scapy, python3-yaml, bubblewrap, moreutils, safe-rm, jq, python3-schema, sq
+Breaks: usability-misc (<< 3:31.7-1)
+Replaces: anon-shared-helper-scripts, anon-ws-leaktest, curl-scripts, python-guimessages, python3-guimessages, usability-misc (<< 3:31.7-1)
+Filename: pool/beta/helper-scripts_55.4-1+wildos1_all.deb
+Size: 475296
+MD5sum: 05fd38ea2633fcfb8190129a7a6768c3
+SHA1: 30eee0316341baba7eb8827728e67a37f8e9bb5f
+SHA256: 8cb2625c707175365817a5d34b1bb671a0f3b2c5f7ba19edbb6376806a1df3da
+SHA512: ab8452b3fb37a9a574e1b724bbff6df89d9c00166f6e281a651c2dc803c7e57a87a04b743f6193ea747587b85f2395b589505336d0f18d1f3813586784067fd3
+Homepage: https://github.com/Kicksecure/helper-scripts
+Description: Helper scripts useful for Linux Distributions
+ Contains a script for curl progress bar in terminal. Includes another script
+ to convert curl exit codes to curl status messages. Implemented in bash.
+ Common code that can be used by other scripts.
+ .
+ Library that can be used by other (anonymity related) packages that want to
+ programmatically get information about states of Tor. Common code, that is
+ often required. Includes bash and Python helper scripts.
+ .
+ Leak Test for Anonymity Distribution Workstations
+ Integrated leak test.
+ Needs to be manually run.
+ See: https://www.whonix.org/wiki/Dev/Leak_Tests
+ .
+ Translatable GUI Messages
+ Generic modules guimessage.py and translations.py.
+ Called with two parameters: .yaml file path and yaml section. Return
+ translations according to distribution local language (Python 'locale').
+ .
+ Provides the ld-system-preload-disable wrapper to disable /etc/ld.so.preload
+ per application via bubblewrap. Useful if hardened_malloc is being globally
+ preloaded and needs to be disabled for some applications.
+ .
+ Provides the dummy-dependency script for quickly creating and installing
+ dummy packages for working around package dependencies.
+ .
+ Provides apt-get-noninteractive that is a simple wrapper around apt-get, that
+ sets all required environment variables to make it interactive as well as to
+ prevent systemd service starts and restarts during apt-get.
+
+Package: kio-extras-data
+Architecture: all
+Version: 4:25.04.3-1+wildos7
+Priority: optional
+Section: kde
+Source: kio-extras
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 6103
+Depends: perl:any
+Breaks: kio-extras (<< 4:24.12.2-2~), kio-mtp (<< 0.75+git20140304-1ubuntu1~)
+Replaces: kio-extras (<< 4:24.12.2-2~), kio-mtp (<< 0.75+git20140304-1ubuntu1~)
+Filename: pool/beta/kio-extras-data_25.04.3-1+wildos7_all.deb
+Size: 1172652
+MD5sum: 9ff97edeebdfbd90aacd332088b28062
+SHA1: dda18ea22fb9ada2bd0e38999a337bfbb5da8e7f
+SHA256: e0162479b69054ca1ffa542524472cb9eb53b2290b216e7e7b0290e909de7e86
+SHA512: d63a33a472bef471d41f0361948093676b22fe81dd101df645e3688ca3c2596cfe6299e1cc58ee4a2e3a1f5ed617c5e4e60180b7cbe14759b8d26e8b1847f45f
+Homepage: https://invent.kde.org/network/kio-extras
+Description: Extra functionality for kioslaves data files
+ A kioslave is a plugin designed to be intimately familiar with a certain
+ protocol, so that a standardized interface can be used to get at data from
+ any number of places.  A few examples are the http and ftp kioslaves,
+ which using nearly identical methods will retrieve data from an http or
+ ftp server respectively.
+ .
+ This package contains the data files.
+
+Package: kwin-data
+Architecture: all
+Version: 4:6.3.6-1+deb13u1+wildos3
+Multi-Arch: foreign
+Priority: optional
+Section: kde
+Source: kwin
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 16352
+Recommends: plasma-desktoptheme, qml6-module-org-kde-kirigami, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-kquickcontrolsaddons, qml6-module-org-kde-ksvg, qml6-module-org-kde-quickcharts, qml6-module-qt5compat-graphicaleffects, qml6-module-qtmultimedia, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, systemsettings
+Breaks: kwin-addons (<< 4:6.0.0~)
+Replaces: kwin-addons (<< 4:6.0.0~)
+Filename: pool/beta/kwin-data_6.3.6-1+deb13u1+wildos3_all.deb
+Size: 6747416
+MD5sum: 102ed080ea9d83a7ab4635d6a50a99ca
+SHA1: 1a08d06a491e463db94665b72e01df7a1bcfa28b
+SHA256: f3af0b76f62e8ba08911db62edb101dabc559f98625dc003b65b75f3604ceb51
+SHA512: 5761fbdd1d57d5c5d5bfb683407f080b0b2a2de6f6cf3f66677c75a80d7932b371219dfce1ef24a1ba455e1a8ff08c8ac56160c560c617557c6d07f3c7ecc030
+Homepage: https://projects.kde.org/projects/kde/workspace/kwin
+Description: KDE window manager data files
+ KWin (pronounced as one syllable "kwin") is the window
+ manager for the KDE Plasma Desktop. It gives you complete
+ control over your windows, making sure they're not in the way
+ but aid you in your task. It paints the window decoration,
+ the bar on top of every window with (configurable) buttons
+ like close, maximize and minimize. It also handles placing
+ of windows and switching between them.
+ .
+ This package contains the data files
+
+Package: libkf6baloo-doc
+Architecture: all
+Version: 6.13.0-1+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: kf6-baloo
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 248
+Filename: pool/beta/libkf6baloo-doc_6.13.0-1+wildos1_all.deb
+Size: 144848
+MD5sum: b1b455693387f6454be9d57784f6a8f4
+SHA1: cf4c8adfb4284ddd1ce86d34fd76bd32e7d12dc6
+SHA256: a0eff338b9a17749defd9df47c655795100c68802c8695ef1dbf80f730331603
+SHA512: 74036503d24e8b66c14dfcde467a4aef62148a811dd8c7791423aa2f054deab208f8ba9d644c64b248b225af5e7ac48afb9a8831adf38f7303ad7c1a5cb07bcc
+Homepage: https://invent.kde.org/frameworks/baloo
+Description: framework for file search and metadata management - developer documentation
+ Baloo is the file indexing and file search framework for KDE Plasma. It
+ focuses on speed and a very small memory footprint. It maintains an index of
+ your files and optionally their contents which you can search.
+ .
+ This package contains the qch documentation files.
+
+Package: libkf6crash-doc
+Architecture: all
+Version: 6.13.0-1+wildos2
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: kf6-kcrash
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 184
+Filename: pool/beta/libkf6crash-doc_6.13.0-1+wildos2_all.deb
+Size: 107736
+MD5sum: b71c162a8c4c9d23c44535c25ffdf6c0
+SHA1: 8714875ba95b9d2b3f3f1a42bf4e64fc90af1d63
+SHA256: 77df352cfc3588843f8754722ca027cc0cac68314af3a9ec614a7c879244dbac
+SHA512: 6d543513725cb68c31b3d599822f80e44c08753bf3687a52c46925e5771944da6c9555a6e22327a2a94e53f04aa0b6a14ef0c95c381c349815ed80f69c067d47
+Homepage: https://invent.kde.org/frameworks/kcrash
+Description: Support for application crash analysis and bug report from apps (documentation)
+ KCrash provides support for intercepting and handling application crashes.
+ .
+ This package contains the qch documentation files.
+
+Package: libkf6globalaccel-data
+Architecture: all
+Version: 6.13.0-1+wildos2
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: kf6-kglobalaccel
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 324
+Filename: pool/beta/libkf6globalaccel-data_6.13.0-1+wildos2_all.deb
+Size: 19008
+MD5sum: 1378f272d83f4fc79e77ea4bfc36c1e1
+SHA1: 57b89d2b5daebf42aa8295c93eb8b495775f76b1
+SHA256: 609b86597b72aa92e5f22e42c4ec09a60119627b144e7603dae2bb1faebc4202
+SHA512: 344c5656ebd07cfe205be46f282b55b82657a8b5c51ae57413e872d0693b54434058491b37ce06a63de0f8a0e03689c88a04e78eca6ce6be0baeb2a85ae24efa
+Homepage: https://invent.kde.org/frameworks/kglobalaccel
+Description: Configurable global shortcut support
+ KGlobalAccel allows you to have global accelerators that are
+ independent of the focused window. Unlike regular shortcuts,
+ the application's window does not need focus for them to be
+ activated.
+ .
+ This package contains data files.
+
+Package: libkf6globalaccel-doc
+Architecture: all
+Version: 6.13.0-1+wildos2
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: kf6-kglobalaccel
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 218
+Filename: pool/beta/libkf6globalaccel-doc_6.13.0-1+wildos2_all.deb
+Size: 118600
+MD5sum: 512240806adba3e396761feb1c209af7
+SHA1: f39d9d0fc7bc72dad9194d62dba95639b608d8f1
+SHA256: e3c4415cb77bcea574f79f6c122b9e834db7b0538d58ebea56cf3c36dcfa533c
+SHA512: 972334bca9d98e680559662836d0e26b52aee2ea0836c2ae8abd6cde24d93c852f8bcc11452b8ae56650d49b3c33a6f44e7120b2df568a69563c39ab5c6b2f7a
+Homepage: https://invent.kde.org/frameworks/kglobalaccel
+Description: Configurable global shortcut support (documentation)
+ KGlobalAccel allows you to have global accelerators that are
+ independent of the focused window. Unlike regular shortcuts,
+ the application's window does not need focus for them to be
+ activated.
+ .
+ This package contains the qch documentation files.
+
+Package: libkf6kio-doc
+Architecture: all
+Version: 6.13.0-6+wildos5
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: kf6-kio
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 3456
+Filename: pool/beta/libkf6kio-doc_6.13.0-6+wildos5_all.deb
+Size: 1861088
+MD5sum: 0914b16e7f09521b80baf43a588fc99d
+SHA1: b4abb19124814911092a8379e9bd8c783aaaf02c
+SHA256: 363dbfc57bed5b2af6f56c7460d8997e0d8a3acb1117f4ffab0a394704d47cc5
+SHA512: 76af26afd4813188e8d722228003e332e553aafbec87e63036c5256c50690449e81617496c6b6646648b9ea1fdefee17f660d93b72818053d63365464661ad9a
+Homepage: https://invent.kde.org/frameworks/kio
+Description: resource and network access abstraction (documentation)
+ KDE Input/Output framework provides a single API for
+ operating on files, whether local or on a remote server.
+ Additionally, KIO Slaves provide support for individual
+ protocols. Some particularly useful ones are http, ftp,
+ sftp, smb, nfs, ssh (fish), man, tar and zip.
+ .
+ This package contains the QCH documentation files.
+
+Package: libkf6qqc2desktopstyle-data
+Architecture: all
+Version: 6.13.0-1+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: kde
+Source: kf6-qqc2-desktop-style
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 161
+Filename: pool/beta/libkf6qqc2desktopstyle-data_6.13.0-1+wildos1_all.deb
+Size: 14516
+MD5sum: 15d6f63e51c88f33d478fab2e4e334ee
+SHA1: 889d6ef26d8b0773a43266a1b2fe443dbb4ee7d5
+SHA256: 8a4ee1dcc42f3081b12472e04fe2957a124b361f446e5e701a41fe2339f436df
+SHA512: 47e53ae537b7b50617de64f72fc6504c5cf0c7fbd555174edf66130b2ae41ccc10f7c29196d8b3628bf84e7f5eeb5485e346ea719a3a7cefb827bb5691ecdceb
+Homepage: https://invent.kde.org/frameworks/qqc2-desktop-style
+Description: Qt Quick Controls 2: Desktop Style - data files
+ Small style written in QML for QtQuickControls2 intended to be used
+ by default in QQC2-based apps when used in the Plasma desktop
+ .
+ This package contains the data files.
+
+Package: libkf6texteditor-data
+Architecture: all
+Version: 6.13.0-1+wildos2
+Multi-Arch: foreign
+Priority: optional
+Section: kde
+Source: kf6-ktexteditor
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 9667
+Filename: pool/beta/libkf6texteditor-data_6.13.0-1+wildos2_all.deb
+Size: 1322372
+MD5sum: 6513b47bd5a66e42a5618002ce5b8452
+SHA1: c71eff460428c17dbf262ea7d675dadc3eb3572a
+SHA256: 4157453d4d1d8c33170b7607e353372264a52033a95b7eb42f09b89fe454c896
+SHA512: b70e42e703e5c05720867d18052f56f3dc78416e0e535707f830325882d01d2ff583ccc01988e87ae17c3f65b18ec90f69844a82252c57b25492a96292ca89ad
+Homepage: https://invent.kde.org/frameworks/ktexteditor
+Description: provide advanced plain text editing services
+ The KTextEditor interfaces - also called KTE interfaces - are a set
+ of well-defined interfaces which an application or library can
+ implement to provide advanced plain text editing
+ services. Applications which utilise this interface can thus allow
+ the user to choose which implementation of the editor component to
+ use. The only implementation right now is the Kate Editor Component
+ (Kate Part).
+
+Package: libkf6texteditor-doc
+Architecture: all
+Version: 6.13.0-1+wildos2
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: kf6-ktexteditor
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1649
+Filename: pool/beta/libkf6texteditor-doc_6.13.0-1+wildos2_all.deb
+Size: 785672
+MD5sum: dd5a4223a4405416b1792ae92279f597
+SHA1: a9866983b07cb5dfab81904062caeefc1bb5be67
+SHA256: 71d663af1d0a9a9681388efc3a2d4a1217d9b1729476c66acd1ee381f9ee13b5
+SHA512: 87a9b290a3fbec205e1ea3705f3a6a01a959286267ca3884bf70d56b2a845d6d7d49f63141fea0651fcc4e53c173f1eb90e6b3412c3694f7d8812e03e1d77d2d
+Homepage: https://invent.kde.org/frameworks/ktexteditor
+Description: provide advanced plain text editing services (documentation)
+ The KTextEditor interfaces - also called KTE interfaces - are a set
+ of well-defined interfaces which an application or library can
+ implement to provide advanced plain text editing
+ services. Applications which utilise this interface can thus allow
+ the user to choose which implementation of the editor component to
+ use. The only implementation right now is the Kate Editor Component
+ (Kate Part).
+ .
+ This package contains the qch documentation files.
+
+Package: libkf6wallet-data
+Architecture: all
+Version: 6.13.0-1+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: kf6-kwallet
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1753
+Filename: pool/beta/libkf6wallet-data_6.13.0-1+wildos1_all.deb
+Size: 207172
+MD5sum: 1d8a29300a7fe6b81c5e1b37747d36b2
+SHA1: 424e67162868bd6eb7829ede7735d7896dcd6356
+SHA256: 2f1db82b38a07fe245d024f76945430957f43d0380b210ce42a2ab1d1ccf49a6
+SHA512: 07a7bdaba208a5f04a1f159787c5c642119966cc704bbb7d3dada7f0fcfe0d31d6a05a8d9f4ccfc479c358abc1f0becbaab1784280604ec192b1cbbf76ff00cd
+Homepage: https://invent.kde.org/frameworks/kwallet
+Description: safe desktop-wide storage for passwords - data files
+ This framework contains two main components:
+ - Interface to KWallet, the safe desktop-wide storage for
+   passwords on KDE work spaces.
+ - The kwalletd used to safely store the passwords on KDE work spaces.
+ .
+ This package contains the translation files for the KWallet framework.
+
+Package: libkf6wallet-doc
+Architecture: all
+Version: 6.13.0-1+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: kf6-kwallet
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 231
+Filename: pool/beta/libkf6wallet-doc_6.13.0-1+wildos1_all.deb
+Size: 124816
+MD5sum: e45616d1c66241d0ad86e4f7997e6e42
+SHA1: 357c6e6a6fab9cef84edf2f0bca6281c832e7fb8
+SHA256: 02b844c439247858ed549a171e657c80a469076cacf914a844ed1624f2d99a30
+SHA512: 45d3934e567fd886542f0028355901b7f6ba3ef0a4918f1acba353360682bc86a4af6be538a9fcb514614d9f4357a30ca57ef2fad6ddc8385bd872a78cb02e58
+Homepage: https://invent.kde.org/frameworks/kwallet
+Description: safe desktop-wide storage for passwords - developer documentation
+ This framework contains two main components:
+ - Interface to KWallet, the safe desktop-wide storage for
+   passwords on KDE work spaces.
+ - The kwalletd used to safely store the passwords on KDE work spaces.
+ .
+ This package contains the QCH developer documentation for the KWallet
+ framework.
+
+Package: libkf6xmlgui-data
+Architecture: all
+Version: 6.13.0-1+wildos2
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: kf6-kxmlgui
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 2375
+Filename: pool/beta/libkf6xmlgui-data_6.13.0-1+wildos2_all.deb
+Size: 335704
+MD5sum: a7b848741a60d2ae766e13687f19c451
+SHA1: 37247c36e968da456ffc5f4d6b83171d5596560a
+SHA256: a77d097367a14a3af41f7a382abb67b61f0925019c7f49c4fc954feb8fde77cf
+SHA512: fee9920b9533e77f98dd04b48c061b63cf4a56138dbd494af9c4ced729d66cb2dd241a606a25961777c0f8cbf5d97e748bc1ae37e7021305cc142f0569a55aa9
+Homepage: https://invent.kde.org/frameworks/kxmlgui
+Description: User configurable main windows
+ framework for designing the user interface
+ of an application using XML, using the idea
+ of actions.
+ .
+ This package contains the data files.
+
+Package: libkf6xmlgui-doc
+Architecture: all
+Version: 6.13.0-1+wildos2
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: kf6-kxmlgui
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 988
+Filename: pool/beta/libkf6xmlgui-doc_6.13.0-1+wildos2_all.deb
+Size: 661948
+MD5sum: c301468a393bbc213cbf45111774d54c
+SHA1: 8aed1fc7e89762c426cb14c73fc2dd925ffc7cdd
+SHA256: f506e5459aae66f18b9da6283dac930b0d581fe3104730ea2a125178355ee616
+SHA512: cb823b619d6939e1ea5074598625adbaf13d43fd53173c54c4ada654717288fae582f8662741a22659c373acad2b56bf7467fb76e27de3a5e77d70b8d8497f7f
+Homepage: https://invent.kde.org/frameworks/kxmlgui
+Description: User configurable main windows - documentation
+ framework for designing the user interface
+ of an application using XML, using the idea
+ of actions.
+ .
+ This package contains the qch documentation files.
+
+Package: libkpipewire-data
+Architecture: all
+Version: 6.3.6-1+wildos2
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: kpipewire
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 166
+Filename: pool/beta/libkpipewire-data_6.3.6-1+wildos2_all.deb
+Size: 15488
+MD5sum: 742f1d152f110b801f8ff395afdf0f7a
+SHA1: bdb0b7242011e32e671f1fb10ae09bca4ccf5f16
+SHA256: bacaae7df2edc54efc6cdf9268a4c243fe721ef9ff63b0dacbd0d863c42968aa
+SHA512: 9b822e7a7c4ab3c44be5d9e0ad63ec47c5df0d6e0e5924d61ffc421a936ce0504e06aadcca8190b05760298ff20ff55abc8c257ce89b7153a3fcc6481e959ca7
+Homepage: https://invent.kde.org/plasma/kpipewire
+Description: KDE's Pipewire libraries - data files
+ Components for rendering and recording PipeWire streams using Qt.
+ .
+ This package contains the library data files.
+
+Package: libksysguard-data
+Architecture: all
+Version: 4:6.3.5-1+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: libksysguard
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1894
+Depends: qml6-module-org-kde-kirigami, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-quickcharts, qml6-module-qt5compat-graphicaleffects, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts
+Suggests: qml6-module-org-kde-ksysguard
+Breaks: ksysguard-data (<< 4:5.21.80), libkf5sysguard-data
+Replaces: ksysguard-data (<< 4:5.21.80), libkf5sysguard-data
+Filename: pool/beta/libksysguard-data_6.3.5-1+wildos1_all.deb
+Size: 177508
+MD5sum: e56d62ab5a8be78a22f289d7df0f3780
+SHA1: c33975eb4b903d3102188b6810db36cbf8b7917e
+SHA256: 244cbbbff4b579a5feb93469f0af00f1a51af909e68687360a5eac956de58f65
+SHA512: 0cbcf9c3016422417aec33aea4f256190d45627bc9180cf5219a5f740bd44021af37bb75d44df47042c6014fe4448d47ddec5e5fe9844ec54e4c8e11670d2707
+Homepage: https://invent.kde.org/plasma/libksysguard
+Description: library for system monitoring - data files
+ KSysGuard is a program to monitor various elements of your system, or any
+ other remote system with the KSysGuard daemon (ksysgardd) installed.
+ .
+ This package contains the data files
+
+Package: libplasma-doc
+Architecture: all
+Version: 6.3.5-1+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: libplasma
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 721
+Filename: pool/beta/libplasma-doc_6.3.5-1+wildos1_all.deb
+Size: 351552
+MD5sum: ffedef8e4c8f2d5ca4c06cd3a682c18f
+SHA1: 321c94ce375dd75b7c2102c91ed3682d82337fe9
+SHA256: b475d66a4a939becd8f3b9211aaa12f9fae0601f185ca4dbf7f65449969e27b0
+SHA512: 54e20825470047c8be8bd32454cf19ae671c091584bbb38890c7cbf2c15b15710a7dcfd4a1f61fa6c581f84c740c43059e825f3a03d3f1a946fbd58715cba6b0
+Homepage: https://invent.kde.org/plasma/libplasma
+Description: Plasma Runtime components (documentation)
+ Plasma library and runtime components based upon KF6 and Qt 6.
+ .
+ This package contains the qch documentation files.
+
+Package: libreoffice-uiconfig-base
+Architecture: all
+Version: 4:26.8.3.1-0+deb13u1+wildos24
+Priority: optional
+Section: misc
+Source: libreoffice
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Installed-Size: 1105
+Breaks: libreoffice-base (<< 4:7.6.0~beta1), libreoffice-base-nogui (<< 4:7.6.0~beta1), libreoffice-common (<< 4:7.6.0~beta1)
+Replaces: libreoffice-base (<< 4:7.6.0~beta1), libreoffice-base-nogui (<< 4:7.6.0~beta1), libreoffice-common (<< 4:7.6.0~beta1)
+Filename: pool/beta/libreoffice-uiconfig-base_26.8.3.1-0+deb13u1+wildos24_all.deb
+Size: 93364
+MD5sum: 6d0f304702aa855942ffd29072859b7a
+SHA1: 0c37a6c19119cca2c4e64a5d15b94ad3446e2f4e
+SHA256: 0259d44baf2cd3a3fc26f1aa517f55055576dcc4d9d522f7fd40c156fbda86dc
+SHA512: 2f8cd40f8b4e2370d4c98484d846ebce8ce92e41fdaf2342b0595637021b4012bb26c53531fcf5ec06a3a7c70a87c61eeea90e56c98ab57c21b9d7c0d5d2b631
+Homepage: http://www.libreoffice.org
+Description: UI data ("config") for LibreOffice Base
+ LibreOffice is a full-featured office productivity suite that provides
+ a near drop-in replacement for Microsoft(R) Office.
+ .
+ This package contains internal "configuration" of various UI components.
+ It is not meant to be editable. It is just split out for dependencies of
+ other packages.
+ .
+ You will usually not need to install this package manually but it should
+ just be pulled in by other packages.
+
+Package: libreoffice-uiconfig-calc
+Architecture: all
+Version: 4:26.8.3.1-0+deb13u1+wildos24
+Priority: optional
+Section: misc
+Source: libreoffice
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Installed-Size: 5874
+Breaks: libreoffice-calc (<< 4:7.6.0~beta1), libreoffice-calc-nogui (<< 4:7.6.0~beta1), libreoffice-common (<< 4:7.6.0~beta1)
+Replaces: libreoffice-calc (<< 4:7.6.0~beta1), libreoffice-calc-nogui (<< 4:7.6.0~beta1), libreoffice-common (<< 4:7.6.0~beta1)
+Filename: pool/beta/libreoffice-uiconfig-calc_26.8.3.1-0+deb13u1+wildos24_all.deb
+Size: 225576
+MD5sum: 954a00aab2373574a9c76d8f70274573
+SHA1: 8697e8aebfe0d6417f588c68ebc3b193e81d2310
+SHA256: 1bd52c5eb99d86853154e2a1818bf9088e74b7fd0795ff781343c968be80f0fe
+SHA512: 2e6240e844545285a73ca9d9d551ad6fb116f26a7eb708805767845d213a4c96dfdec3f14746c8e868bcaa8b799878e2b678d7eda9473cd05eaef8f6909c5102
+Homepage: http://www.libreoffice.org
+Description: UI data ("config") for LibreOffice Calc
+ LibreOffice is a full-featured office productivity suite that provides
+ a near drop-in replacement for Microsoft(R) Office.
+ .
+ This package contains internal "configuration" of various UI components.
+ It is not meant to be editable. It is just split out for dependencies of
+ other packages.
+ .
+ You will usually not need to install this package manually but it should
+ just be pulled in by other packages.
+
+Package: libreoffice-uiconfig-draw
+Architecture: all
+Version: 4:26.8.3.1-0+deb13u1+wildos24
+Priority: optional
+Section: misc
+Source: libreoffice
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Installed-Size: 3730
+Breaks: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-draw (<< 4:7.6.0~beta1), libreoffice-draw-nogui (<< 4:7.6.0~beta1)
+Replaces: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-draw (<< 4:7.6.0~beta1), libreoffice-draw-nogui (<< 4:7.6.0~beta1)
+Filename: pool/beta/libreoffice-uiconfig-draw_26.8.3.1-0+deb13u1+wildos24_all.deb
+Size: 126064
+MD5sum: 45eac4cca0456b4e09d342155c2d2166
+SHA1: db9ac8d702829e3d8a8d25056db962130cde7495
+SHA256: e1e1329fca0662ed5dc4693f5aa659126913e6843f56c3e774092c8f26fe7007
+SHA512: fa1db1ec9128073cc37a9c64d2fce48617d13123bd044dc6f95b013d8f13ea460d913c680ee9091dae7ad5f98740c9f5b26a8737a8a51bed1cc66f48b9f9b587
+Homepage: http://www.libreoffice.org
+Description: UI data ("config") for LibreOffice Draw
+ LibreOffice is a full-featured office productivity suite that provides
+ a near drop-in replacement for Microsoft(R) Office.
+ .
+ This package contains internal "configuration" of various UI components.
+ It is not meant to be editable. It is just split out for dependencies of
+ other packages.
+ .
+ You will usually not need to install this package manually but it should
+ just be pulled in by other packages.
+
+Package: libreoffice-uiconfig-impress
+Architecture: all
+Version: 4:26.8.3.1-0+deb13u1+wildos24
+Priority: optional
+Section: misc
+Source: libreoffice
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Installed-Size: 5379
+Breaks: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-draw (<< 4:7.6.0~rc1), libreoffice-draw-nogui (<< 4:7.6.0~rc1), libreoffice-impress (<< 4:7.6.0~rc1), libreoffice-impress-nogui (<< 4:7.6.0~rc1)
+Replaces: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-draw (<< 4:7.6.0~rc1), libreoffice-draw-nogui (<< 4:7.6.0~rc1), libreoffice-impress (<< 4:7.6.0~rc1), libreoffice-impress-nogui (<< 4:7.6.0~rc1)
+Filename: pool/beta/libreoffice-uiconfig-impress_26.8.3.1-0+deb13u1+wildos24_all.deb
+Size: 185436
+MD5sum: 4a7265254952cb05759c9a9b34eb9479
+SHA1: aac33e31018dd6aaaa765193ddfc259ccf3383a6
+SHA256: 842a57690149e4a15d7b612c67378019c18d20d19c3f504d2d86afce12223ae9
+SHA512: fb8a7720966d6e405f674848947200655bc8ebaf0b4ed420ac58dbf2ce1ec8d7475df638dc6190e086aed2ac75fe2724b9f0599510394d08760a2427a2baaabd
+Homepage: http://www.libreoffice.org
+Description: UI data ("config") for LibreOffice Impress
+ LibreOffice is a full-featured office productivity suite that provides
+ a near drop-in replacement for Microsoft(R) Office.
+ .
+ This package contains internal "configuration" of various UI components.
+ It is not meant to be editable. It is just split out for dependencies of
+ other packages.
+ .
+ You will usually not need to install this package manually but it should
+ just be pulled in by other packages.
+
+Package: libreoffice-uiconfig-math
+Architecture: all
+Version: 4:26.8.3.1-0+deb13u1+wildos24
+Priority: optional
+Section: misc
+Source: libreoffice
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Installed-Size: 441
+Breaks: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-math (<< 4:7.6.0~beta1), libreoffice-math-nogui (<< 4:7.6.0~beta1)
+Replaces: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-math (<< 4:7.6.0~beta1), libreoffice-math-nogui (<< 4:7.6.0~beta1)
+Filename: pool/beta/libreoffice-uiconfig-math_26.8.3.1-0+deb13u1+wildos24_all.deb
+Size: 67444
+MD5sum: b2cf61ce96712e930b9c7988908cd292
+SHA1: 19a9fd0b3cecc6943e9a5a067a34bd72ca6f72e9
+SHA256: 5cdfa8e7677ff9249736d898bb6d1960e34abd377ddceacb3a9b3b44e1650146
+SHA512: 1ea4dc35fb13c759c562032d0da479b6130734feede61732eaa7d50244294a236f2da3eff80822506a80e5ef9d1dd5da03550ca1f9b4de23e4e5056fbc58a5af
+Homepage: http://www.libreoffice.org
+Description: UI data ("config") for LibreOffice Math
+ LibreOffice is a full-featured office productivity suite that provides
+ a near drop-in replacement for Microsoft(R) Office.
+ .
+ This package contains internal "configuration" of various UI components.
+ It is not meant to be editable. It is just split out for dependencies of
+ other packages.
+ .
+ You will usually not need to install this package manually but it should
+ just be pulled in by other packages.
+
+Package: libreoffice-uiconfig-writer
+Architecture: all
+Version: 4:26.8.3.1-0+deb13u1+wildos24
+Priority: optional
+Section: misc
+Source: libreoffice
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Installed-Size: 8851
+Breaks: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-writer (<< 4:7.6.0~beta1), libreoffice-writer-nogui (<< 4:7.6.0~beta1)
+Replaces: libreoffice-common (<< 4:7.6.0~beta1), libreoffice-writer (<< 4:7.6.0~beta1), libreoffice-writer-nogui (<< 4:7.6.0~beta1)
+Filename: pool/beta/libreoffice-uiconfig-writer_26.8.3.1-0+deb13u1+wildos24_all.deb
+Size: 297848
+MD5sum: ed8e754854526658ef8585e3d0a8b3e9
+SHA1: 17350a1e88b0f34b16957839691a60c9680b4c7f
+SHA256: 811fb50b1192160ae3f852c4c318cb53d1de921b5ed30abf1aeb654108ffd79b
+SHA512: 481301794317d830fd8e747a960e97b1cb1db5abaa1414222fe0f217cf671f4baf2ae6e77d466346ee070d82cb44333fd161543de2e92dfea8df9224a1d3f7c6
+Homepage: http://www.libreoffice.org
+Description: UI data ("config") for LibreOffice Writer
+ LibreOffice is a full-featured office productivity suite that provides
+ a near drop-in replacement for Microsoft(R) Office.
+ .
+ This package contains internal "configuration" of various UI components.
+ It is not meant to be editable. It is just split out for dependencies of
+ other packages.
+ .
+ You will usually not need to install this package manually but it should
+ just be pulled in by other packages.
+
+Package: mangohud
+Architecture: i386
+Version: 0.8.4+dfsg-1+wildos2
+Multi-Arch: same
+Priority: optional
+Section: misc
+Maintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>
+Installed-Size: 12220
+Depends: libc6 (>= 2.38), libfmt10 (>= 10.1.1+ds1), libgcc-s1 (>= 7), libspdlog1.15-fmt10, libwayland-client0 (>= 1.20.0), libxkbcommon0 (>= 0.5.0)
+Recommends: mangohudctl, mangoplot
+Suggests: goverlay, libxnvctrl0
+Filename: pool/beta/mangohud_0.8.4+dfsg-1+wildos2_i386.deb
+Size: 2076740
+MD5sum: 584889db3a8e35ab5a1b97baee270569
+SHA1: 14da6289d3466dbd43e6dde57d6e42b483298525
+SHA256: 3e3e9f131bbbaa48711e719104fffca92e3b0baac22b5d1e04951b4768834dd5
+SHA512: 72302d13ddd05b33d688ee14dc1286a66861b7d4b4d6120174162ea844d6bb091a1f709ca7c25365cb46a28786e425dee8c94533fe50cbadcd83b0849785d439
+Homepage: https://github.com/flightlessmango/MangoHud
+Description: Vulkan/OpenGL overlay for monitoring FPS, temperatures, CPU/GPU load and more
+ MangoHud is a highly customizable overlay for Vulkan and OpenGL application to
+ monitoring FPS, temperatures, CPU/GPU load and more.
+ .
+ This package includes the libraries for MangoHud and includes a script called
+ mangohud to start it on any OpenGL or Vulkan application.
+ To get data for Nvidia GPUs, you need to install libxnvctrl0.
+
+Package: plasma-workspace-data
+Architecture: all
+Version: 4:6.3.6-2+wildos4
+Priority: optional
+Section: kde
+Source: plasma-workspace
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 35145
+Breaks: breeze (<< 4:5.23.90~), plasma-desktop (<< 4:5.24.0), plasma-desktop-data (<< 4:5.27.0), xdg-desktop-portal-kde (<< 6.2.0~)
+Replaces: breeze (<< 4:5.23.90~), plasma-desktop (<< 4:5.24.0), plasma-desktop-data (<< 4:5.27.0), xdg-desktop-portal-kde (<< 6.2.0~)
+Filename: pool/beta/plasma-workspace-data_6.3.6-2+wildos4_all.deb
+Size: 12935508
+MD5sum: 20b12a7e4643ea47dd3925b203ca80d7
+SHA1: 8700bbb399deb0230c4f59031ad77d2f0e8e798a
+SHA256: 5a29cbd2b46ed4d323b085e49a04eebd53230aa22a5ca0413215e60636f5bf02
+SHA512: c99dd252ff1b97695b340fed684d6a7bd2f3be4028541ea5b46988e69ce63c55be04ae3262a440820c5d3c819e0dca642d0a2ef5f0e76b67fbc0c46c58382902
+Homepage: https://invent.kde.org/plasma/plasma-workspace
+Description: Plasma Workspace data files
+ Plasma Workspace is used as the base for Plasma Desktop, Mobile, and
+ Bigscreen. It contains shared KCM configuration screens, applets as
+ well as multiple libraries.
+ .
+ This contains the data files for Plasma Workspace.
+
+Package: plasma-workspace-doc
+Architecture: all
+Version: 4:6.3.6-2+wildos4
+Priority: optional
+Section: kde
+Source: plasma-workspace
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 4990
+Breaks: plasma-workspace-data (<< 4:6.1.90~)
+Replaces: plasma-workspace-data (<< 4:6.1.90~)
+Filename: pool/beta/plasma-workspace-doc_6.3.6-2+wildos4_all.deb
+Size: 3158332
+MD5sum: 2cc0892740c3b25699a484c6fd1d54a3
+SHA1: 2044e90a91fac74c37a24526239084bbe545c817
+SHA256: e20a0dbace2559ac05bf91c3859dc39ae00f9a36ff525ebb363208e59ff07846
+SHA512: 7bf58defd3fdd9c47ef8fe2783dbfc5c9565ff9b8df09444e8b6250a85c2c17a0aa67df02fdb773c6c0297f414eac74e0755423345e257d204233d2f5c583262
+Homepage: https://invent.kde.org/plasma/plasma-workspace
+Description: Plasma Workspace documentation
+ Plasma Workspace is used as the base for Plasma Desktop, Mobile, and
+ Bigscreen. It contains shared KCM configuration screens, applets as
+ well as multiple libraries.
+ .
+ This package contains the documentation for Plasma Workspace
+ components and libraries
+
+Package: powerdevil-data
+Architecture: all
+Version: 4:6.3.6-1+wildos4
+Multi-Arch: foreign
+Priority: optional
+Section: kde
+Source: powerdevil
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 3345
+Breaks: plasma-workspace-data (<< 4:6.2.0~)
+Replaces: plasma-workspace-data (<< 4:6.2.0~)
+Filename: pool/beta/powerdevil-data_6.3.6-1+wildos4_all.deb
+Size: 824320
+MD5sum: 81bd635888dbd2268753abc9e5acb110
+SHA1: 87bc63b5d489e6a4c0262b68f83298a08e8e90be
+SHA256: 69132a3523e30f5f6c9efffddd3392401933dd1e2dd142804d4943e927d14abe
+SHA512: c4540b5b3fe5ae6412561a7a090d378e7d982e08b776717e25915e61fcfb7dc0d0683d0303d7eda1e1e9c2f0137b8bcb678e021f0b854955f005eea390b49698
+Homepage: https://invent.kde.org/plasma/powerdevil
+Description: data files for the KDE power management service for Plasma
+ PowerDevil is the internal name of the KDE power management service
+ for Plasma. It is responsible for some (but not all) interactions
+ with hardware functionality.
+ .
+ This package contains the data files for PowerDevil.
+
+Package: qt-style-kvantum-l10n
+Architecture: all
+Version: 1.1.4-3+wildos5
+Priority: optional
+Section: localization
+Source: kvantum
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 1843
+Depends: qt6-translations-l10n
+Breaks: qt5-style-kvantum-l10n (<= 1.0.10-1), qt6-style-kvantum-l10n (<= 1.1.4-2)
+Replaces: qt5-style-kvantum-l10n (<= 1.0.10-1), qt6-style-kvantum-l10n (<= 1.1.4-2)
+Filename: pool/beta/qt-style-kvantum-l10n_1.1.4-3+wildos5_all.deb
+Size: 229596
+MD5sum: 5bea26a741520e7eb345ca2e55e74b83
+SHA1: 9fe890d87fda3cc2dd78fd3b10b4aedb0dd29458
+SHA256: d8dd437d6cdc7fa2ef5460a7d743c9ddddf8d2c4ac03377e1de84569d996e08b
+SHA512: 4a6e10bab59e8c8512a36f1b120c105d05bca9ba1f01d265afa91ac1ac934c705978b924ed021d976c3c6006e8f398ed67d55ef652432bd1d750562c4e3bf38e
+Homepage: https://github.com/tsujan/Kvantum
+Description: Kvantum style engine (localization)
+ Kvantum is an SVG-based theme engine for Qt, KDE and LXQt, with an
+ emphasis on elegance, usability and practicality.
+ .
+ This package contain the localization files.
+
+Package: qt-style-kvantum-themes
+Architecture: all
+Version: 1.1.4-3+wildos5
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: kvantum
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 4910
+Breaks: qt5-style-kvantum-themes (<= 1.0.10-1), qt6-style-kvantum-themes (<= 1.1.4-2)
+Replaces: qt5-style-kvantum-themes (<= 1.0.10-1), qt6-style-kvantum-themes (<= 1.1.4-2)
+Filename: pool/beta/qt-style-kvantum-themes_1.1.4-3+wildos5_all.deb
+Size: 311404
+MD5sum: 9b1c1b12c84988ef0f27dc362bc8a709
+SHA1: 7e00cbd03b788581453ed3050481db7d2d9a6e2e
+SHA256: e9ebbf4320496c6b6680c8ccf0e92b4fe85b439c50abc9f72f0f20fcc0bc1581
+SHA512: 2e0f9e104feeece292353fdc5083743e9d375d736f70e554a993f3eff6ee4daf46a1baf10ec650cf02d7c42318bc4dcd37c549c54007a0bf2a05b3890e6749a7
+Homepage: https://github.com/tsujan/Kvantum
+Description: Kvantum style engine (themes)
+ Kvantum is an SVG-based theme engine for Qt, KDE and LXQt, with an
+ emphasis on elegance, usability and practicality.
+ .
+ This package contain the theme files.
+
+Package: qt5-style-kvantum
+Architecture: all
+Version: 1.1.4-3+wildos5
+Priority: optional
+Section: oldlibs
+Source: kvantum
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 11
+Depends: qt-style-kvantum
+Filename: pool/beta/qt5-style-kvantum_1.1.4-3+wildos5_all.deb
+Size: 4112
+MD5sum: fa887ba65a987f08bc3772861fd65caf
+SHA1: 94a3d28dec9ae094d99d440be585d76befdf9577
+SHA256: f9172767eb5d964253807ea77881359a3e80c1381cb1ebdf46afa6a416028a3a
+SHA512: b8fc1b9437aaa410f1a574e584c40b00546ce22b34bda77f794ad8033ff3d6918577992e39b019e8b1df0696c26f07c339148464e1d10557bbcb2e6c71694ccd
+Homepage: https://github.com/tsujan/Kvantum
+Description: Kvantum style engine (transitional package)
+ This is a dummy transitional package to transition to qt-style-kvantum.
+ It can be safely removed.
+
+Package: qt6-base-doc-dev
+Architecture: all
+Version: 6.8.2+dfsg-9+deb13u2+wildos2
+Multi-Arch: foreign
+Priority: optional
+Section: libdevel
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 9800
+Filename: pool/beta/qt6-base-doc-dev_6.8.2+dfsg-9+deb13u2+wildos2_all.deb
+Size: 413344
+MD5sum: 0016cb2060fbb81aa3b52025cc30bc80
+SHA1: 52c3e0d6076afa0f6094b9cb13a930c04ef3e28f
+SHA256: b7b5a6962b95cd696c48559e2d55b7c8d5aa965e3dcfcf451fd7b0cb56d24b14
+SHA512: a5c2364f7e79c86a0e1aa75985636db7baf73e748859c14043d23c75d6f434db420898bdf7c7e4bb4a1629a65b43451970e9d7d371b65dff6636d5510de0f8f9
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 base tags files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the doxygen tags files for the qtbase documentation.
+
+Package: qt6-base-doc-html
+Architecture: all
+Version: 6.8.2+dfsg-9+deb13u2+wildos2
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 87773
+Filename: pool/beta/qt6-base-doc-html_6.8.2+dfsg-9+deb13u2+wildos2_all.deb
+Size: 17323876
+MD5sum: 984050c1ce9bc3b9bb2d1a29dbd05cc3
+SHA1: 3c281757d26b2f4ee8beeb223955635ed0a6cacb
+SHA256: c4000afdda4725cd74ed8410bf6f21794994bac8e8a83c31b7e66f8bcf9fee21
+SHA512: 780b51494676650c37a8d0430b7348f28cbe6f142bae78c057a8d097924b8738a7f5e82e8d1a475e81df82c3d6e27fc4e72bff5a8faa1f227233c77250c4cc55
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 base HTML documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the HTML documentation for the Qt 6 base
+ libraries.
+
+Package: qt6-base-doc
+Architecture: all
+Version: 6.8.2+dfsg-9+deb13u2+wildos2
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 27477
+Filename: pool/beta/qt6-base-doc_6.8.2+dfsg-9+deb13u2+wildos2_all.deb
+Size: 22668244
+MD5sum: d68def92ccdfd3e1dbec69c947caa132
+SHA1: 454273fdb0a1fdc0ecaaa1e9c9443b0a4dc83b5a
+SHA256: 2428fc5ce89aae520ca1164218d1e2bdeed8e5811ec9409039be155c0be2ce22
+SHA512: b6a062a3a38078b195720ee5b2e39b2e8d048281194284c18060ef147610ade59944dd54adfe5a4bfebaf3555a76cc6bb12edf2a11696b9494b515e74844406b
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 base documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the documentation for the Qt 6 base libraries.
+
+Package: qt6-declarative-doc-dev
+Architecture: all
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: libdevel
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 975
+Depends: qt6-base-doc-dev
+Filename: pool/beta/qt6-declarative-doc-dev_6.8.2+dfsg-7+wildos1_all.deb
+Size: 57156
+MD5sum: 8e80d1a9aeb1a3e39379ee8c1db15fee
+SHA1: cb8c88ac15b9b19a19427bd3aed95a7403d447de
+SHA256: 8f753f9f9add6f2ccc3882912e148c0da9a7d8b1c1896437b43cdbc057cf597d
+SHA512: 446d6b86ee0d16cecc80412d2820253da16f9eb6b9054abe058e0e24801b81f677bcedb41862ffd0edb2460e49abfa0ec962439e596a930bb84dc3ab01590434
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 declarative tags files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the doxygen tags files for the qt declarative
+ documentation.
+
+Package: qt6-declarative-doc-html
+Architecture: all
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 38352
+Depends: qt6-base-doc-html
+Filename: pool/beta/qt6-declarative-doc-html_6.8.2+dfsg-7+wildos1_all.deb
+Size: 16067608
+MD5sum: bf936c746255909116e0cddbfb2ea85e
+SHA1: cb48a037e103edad3796cbb86d241cd108ae4177
+SHA256: f87533abc6dfa462223cc00cbfa2eeaaad468457e225964e6e6018960ae8562c
+SHA512: 744bc05e07e2551ac9ab0bdeb538c44af18fcfc93d616d0ec7236dc562f388c129001ddd5f50a3be3ab0e1fa026d27cff9d63f18d67701c1024c960700f17e47
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 declarative HTML documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the HTML documentation for the Qt 6 declarative.
+
+Package: qt6-declarative-doc
+Architecture: all
+Version: 6.8.2+dfsg-7+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-declarative
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 21135
+Depends: qt6-base-doc
+Filename: pool/beta/qt6-declarative-doc_6.8.2+dfsg-7+wildos1_all.deb
+Size: 18927152
+MD5sum: ff4d80d4eb106d3470f43e31351bd582
+SHA1: 920708b9e28dbb389d1858c9c2f6cba47bcdff28
+SHA256: 9f3314bc60a5f4df40b3e91acc6a6366341e33cc30ca3d8365fd67ad0ecdee56
+SHA512: 2ab2d381d6532a792d6a9656fac07da6c5b93e152157ce120e96ac27e77544fe8edac1d9a2016555c9808727ab2a3554dd67e67ef4c09adec2d653f68219807b
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 declarative documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the documentation for the Qt 6 declarative.
+
+Package: qt6-style-kvantum
+Architecture: all
+Version: 1.1.4-3+wildos5
+Priority: optional
+Section: oldlibs
+Source: kvantum
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 11
+Depends: qt-style-kvantum
+Filename: pool/beta/qt6-style-kvantum_1.1.4-3+wildos5_all.deb
+Size: 4112
+MD5sum: 8e75ecf25ed3408b73c95659bbdab20e
+SHA1: 8f3bdad7e32c673b8465d168718b24677231fdd4
+SHA256: 5bb42b38ef3197fb2033fe68991851672348d92cfff9d5260ef873ae6e16edd4
+SHA512: 624f1cc8fb8c6c5cc8f553629d552da4f0b7922642829ce9a5ee739a5b90628b89961cea7f33ba3844268c08a20036e1c651b0677325c9c67985e3c3d1bdbc3f
+Homepage: https://github.com/tsujan/Kvantum
+Description: Kvantum style engine (transitional package)
+ This is a dummy transitional package to transition to qt-style-kvantum.
+ It can be safely removed.
+
+Package: qt6-wayland-doc-html
+Architecture: all
+Version: 6.8.2-4+wildos3
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-wayland
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 2878
+Depends: qt6-base-doc-html
+Filename: pool/beta/qt6-wayland-doc-html_6.8.2-4+wildos3_all.deb
+Size: 649124
+MD5sum: 38bededbdacbf2e6f416c8b2f696fb75
+SHA1: bc7c693a751f938f20036fa807b07887d261b1c2
+SHA256: 05651f541559d78a86daaf0d0a7a9e57edcc08fdce46df26b80462758d17b376
+SHA512: 959e167f5c85a085de2118389990e2a6ff5ebc8a5b63ec53c8c030b6a0226c3c99c2c3c1c2ee8e31ee327248a1948e8aa99ad34f98c9acabea5f0e27203b206d
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 wayland HTML documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the HTML documentation for the Qt 6 wayland.
+
+Package: qt6-wayland-doc
+Architecture: all
+Version: 6.8.2-4+wildos3
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: qt6-wayland
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1266
+Depends: qt6-base-doc
+Filename: pool/beta/qt6-wayland-doc_6.8.2-4+wildos3_all.deb
+Size: 942880
+MD5sum: e83884f64b1f2c631c607b846236da8c
+SHA1: 121c436fc5a633f20cf30003722e6f167d80a044
+SHA256: 4ec0ac5eb5f050cf77609f9262b2177880e4c413865a1c0151127878e1f6abab
+SHA512: 1cadc499c8763780232ce3e5ab54a302119b935b1f65dca5ba3ad1441038f3ccd55f859e29bcfe5a2a863b58f93735ffcf4da543742616fcd274b17e5b9ea37d
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 wayland documentation
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the documentation for the Qt 6 wayland.
+
+Package: qtermwidget-data
+Architecture: all
+Version: 2.1.0-1+wildos3
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: qtermwidget
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 234
+Conflicts: qtermwidget5-data
+Replaces: qtermwidget5-data
+Filename: pool/beta/qtermwidget-data_2.1.0-1+wildos3_all.deb
+Size: 41408
+MD5sum: cd42c0390eb2f2943554dc49c34b8fa5
+SHA1: 15536bcf72efbfa8396dedbabe7240f80cd52ee1
+SHA256: f0887af9ec2e8e00596ac709853afec981784b915ef517e9d089b0528fb6df0f
+SHA512: feb19b9b556e2c5af4c67769a32d5279f82d2a5430204f0d9e38093c9b674cca19df2512cd2b8ab24c2de457c5edc42db6edba3cc48672f1c69ea22f821b6e79
+Homepage: https://github.com/lxqt/qtermwidget
+Description: Terminal emulator widget for Qt 6 (data files)
+ QTermWidget is a Unicode-enabled, embeddable Qt widget that can be used as
+ built-in console or terminal emulation widget.
+ .
+ This package provides data files like translations, keyboard layouts
+ and color schemes.
+
+Package: sddm-theme-debian-elarun
+Architecture: all
+Version: 0.21.0+git20250502.4fe234b-2+wildos3
+Priority: optional
+Section: kde
+Source: sddm
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1692
+Provides: sddm-theme
+Depends: desktop-base, qml6-module-qtquick
+Recommends: sddm
+Breaks: sddm (<< 0.21.0+git20250502.4fe234b-2+wildos3)
+Filename: pool/beta/sddm-theme-debian-elarun_0.21.0+git20250502.4fe234b-2+wildos3_all.deb
+Size: 1622364
+MD5sum: 0ee9dc054036d8f98c411b751b0ccb91
+SHA1: 7498ee7ba2dbfda1f8d933b8a10d632477a1902d
+SHA256: afe5e98589a25c70830aaf61706ebeb4f67be275b040717a500609f3915991c9
+SHA512: 15030f66ad321ecf992ec61ed62433fad4467d7e261e13ebc211ef8f39f8a742ef5291c58a4100b74845b4c1dcb483a57071628cc3178a78a29140b79aeae2bc
+Homepage: https://github.com/sddm/sddm
+Description: 'Debian Elarun' Theme for SDDM X11 display manager
+ Elarun theme for SDDM, using the active desktop-base theme for the
+ background.
+
+Package: sddm-theme-debian-maui
+Architecture: all
+Version: 0.21.0+git20250502.4fe234b-2+wildos3
+Priority: optional
+Section: kde
+Source: sddm
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 375
+Provides: sddm-theme
+Depends: desktop-base, qml6-module-qtquick
+Recommends: sddm
+Breaks: sddm (<< 0.21.0+git20250502.4fe234b-2+wildos3)
+Filename: pool/beta/sddm-theme-debian-maui_0.21.0+git20250502.4fe234b-2+wildos3_all.deb
+Size: 296192
+MD5sum: 1c2d75256e7e4bdb33d17afdb57ba63e
+SHA1: 6f54539c286d1fe1820c4bb4a676d98ca5539ab2
+SHA256: d9a37019ee6f1c97530ec1fab68f6fc0c3c709351c08c32fed9e6342a71f0c3d
+SHA512: 10cebc24997661ac7889925a5fc976898622e47c75902d98c30cb89735cb8fd65e7f3e0f7ff314b2c0f4fd068bf88cc427ceb05f7df1892210156db30e84ee39
+Homepage: https://github.com/sddm/sddm
+Description: 'Debian Maui' theme for SDDM X11 display manager
+ Maui theme for SDDM, using the active desktop-base theme for the
+ background
+
+Package: sddm-theme-elarun
+Architecture: all
+Version: 0.21.0+git20250502.4fe234b-2+wildos3
+Priority: optional
+Section: kde
+Source: sddm
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1692
+Provides: sddm-theme
+Depends: qml6-module-qtquick
+Recommends: sddm
+Breaks: sddm (<< 0.21.0+git20250502.4fe234b-2+wildos3)
+Filename: pool/beta/sddm-theme-elarun_0.21.0+git20250502.4fe234b-2+wildos3_all.deb
+Size: 1622324
+MD5sum: e929afad63cc0283a2547169c2cf37fc
+SHA1: a0519be4a955e7dfbc2233fa21e1745c320e1e92
+SHA256: f219bd189371951f44544ad36c479b8b743f1f232c24cc246f64b26333749ee4
+SHA512: 2802ac89d91d9c038f46c3a733a5cb2c5fd23946bb23b8ab9931905e0b33d7ca08b48be0f830c28fa70da0407c4b9f07146fb8ebb218a0d63bdae812d1cb80e7
+Homepage: https://github.com/sddm/sddm
+Description: 'Elarun' Theme for SDDM X11 display manager
+ Elarun theme for SDDM
+
+Package: sddm-theme-maldives
+Architecture: all
+Version: 0.21.0+git20250502.4fe234b-2+wildos3
+Priority: optional
+Section: kde
+Source: sddm
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1325
+Provides: sddm-theme
+Depends: qml6-module-qtquick
+Recommends: sddm
+Breaks: sddm (<< 0.21.0+git20250502.4fe234b-2+wildos3)
+Filename: pool/beta/sddm-theme-maldives_0.21.0+git20250502.4fe234b-2+wildos3_all.deb
+Size: 1251004
+MD5sum: b11af2bafed46062ece5383034d49dc8
+SHA1: f251b6f993ac6ea64b4f48d9326a16dadf017c2d
+SHA256: fa2fdd77674de52856a44557ace02e52ce110ddf70ff340ae76243af358afae1
+SHA512: 68b9d0abbdc8640a20cdabd6a1a263aca592414e6b5f3f0d6409b3949d0e5102efc3335f153d9f2c6f4b480e91224c1980d635adc88746fd01bee176285cb31e
+Homepage: https://github.com/sddm/sddm
+Description: 'Maldives' theme for SDDM X11 display manager
+ Maldives theme for SDDM
+
+Package: sddm-theme-maui
+Architecture: all
+Version: 0.21.0+git20250502.4fe234b-2+wildos3
+Priority: optional
+Section: kde
+Source: sddm
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 482
+Provides: sddm-theme
+Depends: qml6-module-qtquick
+Recommends: sddm
+Breaks: sddm (<< 0.21.0+git20250502.4fe234b-2+wildos3)
+Filename: pool/beta/sddm-theme-maui_0.21.0+git20250502.4fe234b-2+wildos3_all.deb
+Size: 386032
+MD5sum: 8598acdc8eab7ba22a1b09d2a3155935
+SHA1: 92b2ccf3b5873b1e1a7f60880f2062779da5767e
+SHA256: 875bcfb917c399cbfe98d79c886228189451f65aee6a6ae3ccd11b2643fbfa72
+SHA512: c08773ee2f152fada096ea362a1fe43c1c99a280bc6849f4e1e3c7410a97afff2783005c25ab44026104a13ac07fb344dbc039a4b226ddc03a7556c65071e201
+Homepage: https://github.com/sddm/sddm
+Description: 'Maui' theme for SDDM X11 display manager
+ Maui theme for SDDM
+
+Package: sddm-theme-maya
+Architecture: all
+Version: 0.21.0+git20250502.4fe234b-2+wildos3
+Priority: optional
+Section: kde
+Source: sddm
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 367
+Provides: sddm-theme
+Depends: qml6-module-qtquick
+Recommends: sddm
+Breaks: sddm (<< 0.21.0+git20250502.4fe234b-2+wildos3)
+Filename: pool/beta/sddm-theme-maya_0.21.0+git20250502.4fe234b-2+wildos3_all.deb
+Size: 119176
+MD5sum: c29135d0633c8bea1f215cbb7dc06247
+SHA1: b4b2a316c9d90e3ea62ed62b6836c7617d8209b1
+SHA256: bde9ac7cc0a9d293c2c99baa954e347617ad1a0226a034ed9bdbd1899490fe1c
+SHA512: 361d8f9cf45ce83a9d93a5c8fdd4ade2c28a28531e8dcab6f28933b5260813807330f4935b6b3e04051a690fcd07677cee8d787d53da9a3ace0cfb5ea2ca065f
+Homepage: https://github.com/sddm/sddm
+Description: 'Maya' theme for SDDM X11 display manager
+ Maya theme for SDDM
+
+Package: usability-misc
+Architecture: all
+Version: 3:41.9-1+wildos1
+Priority: optional
+Section: misc
+Maintainer: Patrick Schleizer <adrelanos@kicksecure.com>
+Installed-Size: 823
+Depends: policyrcd-script-zg2, adduser, python3, damngpl, helper-scripts (>= 3:35.3-1), dconf-gsettings-backend | gsettings-backend
+Conflicts: desktop-config-dist (<< 3:13.8-1)
+Replaces: gpl-sources-download, grub-screen-resolution, scurl
+Filename: pool/beta/usability-misc_41.9-1+wildos1_all.deb
+Size: 245232
+MD5sum: e707139a5a54c0c3d5feea2a2fd2d98b
+SHA1: 581422d2b0a9afb735d06c5064b3413751354503
+SHA256: 75549ea1cd35f7f832db1d5feace9f004bccdbb5d9e2c9e5c65ad658eebc4281
+SHA512: bdc1bc1ccb19e77905b852b84cbd39b5e12c637f39766980443c3f6a96a4e88fe7717a799b108f10dac62957d5adda8aa02d24a4790ea871564af38dd3c80f45
+Homepage: https://github.com/Kicksecure/usability-misc
+Description: Misc usability improvements
+ Enables auto login for user `user` in `lightdm`.
+ `/etc/lightdm/lightdm.conf.d/30_autologin.conf`
+ https://www.kicksecure.com/wiki/Desktop#Disable_Autologin
+ .
+ Creates folders /home/user/Downloads and /home/user/Pictures.
+ .
+ Adds account "user" to group libvirt as well as to group kvm.
+ .
+ Ships a file /etc/sudoers.d/user-passwordless that contains comments and
+ "#user   ALL=(ALL:ALL) NOPASSWD:ALL". Lets account "user" easily run all
+ commands without password. Disabled (out commented) by default.
+ .
+ Simplifies running OpenVPN as unprivileged user.
+ .
+ Ships a FoxyProxy add-on configuration file for use with Tor Browser.
+ .
+ Sets mousepad as the default editor for environment variable VISUAL
+ is unset and if mousepad is installed.
+ .
+ Disable sudo default lecture.
+ /etc/sudoers.d/sudo-lecture-disable
+ .
+ Add pwfeedback to sudo Defaults so password asterisks are shown while typing.
+ /etc/sudoers.d/pwfeedback
+ .
+ qterminal:
+ .
+ Ships gsudoedit, a wrapper to run sudoedit with a graphical editor.
+ .
+ Bisq workaround "sudo mkdir -p /usr/share/desktop-directories" as per
+ https://github.com/bisq-network/bisq/issues/848
+ .
+ gpl_sources_download GPL'ed source code of all installed packages.
+ Used damngpl to get a list of all GPL'ed packages, then downloads them using
+ apt-get source.
+ .
+ SSL curl wrapper: Simple wrapper called scurl, that adds
+ "--tlsv1.3 --proto =https" in front of all invocations of "curl" when
+ running "scurl".
+ .
+ Sets 1024x768 as boot screen resolution
+ Ships a /etc/default/grub.d/30_screen_resolution.cfg configuration file, that
+ injects "vga=0x0317" into the GRUB_CMDLINE_LINUX_DEFAULT variable.
+ .
+ Ships `zsh` derivative configuration settings folder `/etc/zsh`.
+ But does not configure `zsh` as default shell.
+ (That is up to package `dist-base-files`.)
+ .
+ Enable systemd-journald audit transport.
+ (`deb-systemd-helper enable systemd-journald-audit.socket`)
+ Required by helper-scripts `apparmor-info` and `apparmor-watch`.
+ Debian no longer enables systemd-journald-audit.socket by default.
+ https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1038993
+ .
+ Creates Secure Boot MOK key using 'shim-signed-mok-setup' (provided by
+ package 'helper-scripts') during installation.
+
+Package: wildos-aw88399-dkms
+Architecture: all
+Version: 0.1.0+r2517
+Priority: optional
+Section: kernel
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 231
+Depends: dkms, linux-headers-amd64, firmware-misc-nonfree (>= 20261124)
+Filename: pool/beta/wildos-aw88399-dkms_0.1.0+r2517_all.deb
+Size: 36020
+MD5sum: cb331f392e1fd502998f2c9c62e4273c
+SHA1: 487e1131dd258092f7dd37aee76c5be4569e33b4
+SHA256: 17853b5b3ee8c5c5c92a3c946dac1c80aec7df63848bef831c761a9568bfa55a
+SHA512: 2aebdeb152a4760d451e7f86ffa0f09ddd9695a743934fefa27edf76378efee417ecac81a4745715c37f36db2ef665e6d17d998a6fe5e21c78caf813b579b372
+Description: Driver for the speaker amplifiers in Lenovo Legion Pro 7 laptops
+ The kernel's own driver for the Awinic AW88399 amplifiers, which Debian's
+ 7.3 kernels leave out, built by dkms for every 7.3 kernel installed.
+ Without it only part of the speakers in the 2025 Legion Pro 7 and Legion
+ R9000P play.
+ .
+ Not in the Wild OS image. On any other PC it installs without building
+ anything.
+
+Package: wildos-base
+Architecture: all
+Version: 0.1.68+r2626
+Priority: optional
+Section: metapackages
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 249
+Depends: kicksecure-baremetal-cli, security-misc-desktop, network-manager, sudo, login, ntfs-3g, polkitd, locales, systemd-zram-generator, systemd-oomd, systemd-timesyncd, iw, wireless-regdb, tzdata, wildos-zlib-ng
+Filename: pool/beta/wildos-base_0.1.68+r2626_all.deb
+Size: 53292
+MD5sum: 841b9e90984db8131fc50abf5eede3cf
+SHA1: 4116c33c591fe8feefaa4dcb6d7ebfbe92ecf92d
+SHA256: 249e5834dbbef620631b719da2152cdfd164930ca1ae77597b10b42b234abb27
+SHA512: 27422faf50c9639decff8134dbe35bc512cdd9c5fc7fbddd242267a0bb7b388d0930c84efa38163acc12b28df15539ff86af3b1b213b8598e344fa418e72981d
+Description: Wild OS base system
+ Identity and security layer of Wild OS. Pulls in the Kicksecure hardening
+ packages (kernel and sysctl hardening, AppArmor profiles, secure time sync,
+ USB device control, RAM wipe on shutdown) and marks the system as Wild OS.
+
+Package: wildos-branding
+Architecture: all
+Version: 0.1.382+r2672
+Priority: optional
+Section: x11
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 95311
+Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.134), wildos-shell (>= 0.1.149), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.32), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth (>= 24.004.60-5+wildos2~), plymouth-label, console-setup, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
+Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
+Conflicts: plasma-welcome
+Filename: pool/beta/wildos-branding_0.1.382+r2672_all.deb
+Size: 41475468
+MD5sum: b94c6a3425a3996f2c03934b853add24
+SHA1: be8da11e1e3f0ef9691b050d344e245e8127350a
+SHA256: e40c69f4216d2c8d6fa3b73302aba674a72c042510bf5494e111383e49f40003
+SHA512: d2938d4709d9a4222bc6197762314942cf6d0cbb0bdda7a052d178b664af1c271b1815aba039121d785bbd41bec1fd0abd02f664ffb41eb94bab244ba111906a
+Description: Wild OS look and feel
+ The Wild OS desktop as drawn in the Wild OS Design System: dark glass
+ colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
+ tray at its right end, boot and sign-in screens, icons, default wallpaper
+ and logo.
+ .
+ It conflicts with plasma-welcome because Wild OS ships its own first-run
+ experience.
+
+Package: wildos-desktop
+Architecture: all
+Version: 0.1.97+r2672
+Priority: optional
+Section: metapackages
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 366
+Depends: init-system-helpers (>= 1.52), wildos-base, wildos-branding, wildos-shell, wildos-ui, wildos-desktop-view, wildos-system-dialogs (>= 0.1.42), libpam-u2f, wildos-settings (>= 0.1.54), wildos-protect, wildos-edgewidgets, wildos-link (>= 0.1.1), wildos-files (>= 0.1.13), wildos-store, wildos-welcome, wildos-appbridge, wildos-winmode, wildos-launch, wildos-lighting, wildos-setup (>= 0.1.15), wildos-portal, wildos-taskmanager, wildos-recovery, wildos-startup, wildos-report, wildos-overlays (>= 0.1.3), wildos-speech, wildos-installs, kde-plasma-desktop, plasma-workspace, kwin-wayland, sddm, sddm-theme-breeze, kde-config-sddm, xdg-desktop-portal-kde, plasma-nm, plasma-pa, bluedevil, powerdevil, kscreen, systemsettings, kinfocenter, kde-config-gtk-style, breeze-gtk-theme, pipewire-audio, pipewire-pulse, libcanberra-pulse, wireplumber, fonts-noto-core, fonts-noto-color-emoji, usbguard-notifier, libfuse2t64, python3, python3-dbus, python3-gi, geoclue-2.0, xdg-user-dirs, fastfetch, libqca-qt6-plugins, fprintd, libpam-fprintd, wildos-validity-data
+Recommends: maliit-keyboard, orca, speech-dispatcher-espeak-ng, wildos-mail, wildos-write, wildos-tables, wildos-slides, wildos-remote, wildos-pdf, wildos-capture, wildos-notes, wildos-messages, wildos-music, wildos-videos, wildos-archive, wildos-voice, wildos-camera, wildos-pictures, wildos-backup, wildos-terminal, dolphin, kwrite, kde-spectacle, kcalc, kpat, plasma-systemmonitor, wildos-disks, ffmpegthumbs, kwalletmanager, kde-config-flatpak, flatpak, brave-browser, keepassxc, print-manager, cups, system-config-printer-udev
+Conflicts: desktop-base, konqueror, kup-backup, lxqt-notificationd, sddm-theme-debian-breeze, xwaylandvideobridge
+Filename: pool/beta/wildos-desktop_0.1.97+r2672_all.deb
+Size: 76256
+MD5sum: 6c6d0b08b4757458fb5f9e0386017250
+SHA1: ff07ca4d8a6e1872385eb25cc68663e22cc0c28c
+SHA256: de622436d6ede998c257cc34831952814c04785524ab240aa351ec0d4e73d687
+SHA512: 2ddfcc9aa6b22d2a70a165943428661c4d12f5c9af10edc1e646107278eb6ba5b29274fb395f9fc1d0d6b75d69b932be01896aa116735aa2b47e29bcde55b61e
+Description: Wild OS desktop
+ KDE Plasma 6 on Wayland with the Wild OS default application set: file
+ manager, terminal, document and image viewers, the Wild OS Store with Flathub,
+ the Brave browser, password manager and printing.
+
+Package: wildos-facetimehd-dkms
+Architecture: all
+Version: 0.1.1+r1919
+Priority: optional
+Section: kernel
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 220
+Depends: dkms, curl, ca-certificates, xz-utils, gzip
+Filename: pool/beta/wildos-facetimehd-dkms_0.1.1+r1919_all.deb
+Size: 43284
+MD5sum: 5e86959c07dd1f13201e3476bdff9246
+SHA1: 5d17da57a1a21fe5d2abe6451c98f1ac0c72e515
+SHA256: 7e2ce07db57d60fcf7c322742646ed1b7ec6cf2658e07c262a08a7deb829e255
+SHA512: de2c9e3db8f32c6d21e8a8896f1a09c4a665b2690f82c36d19b79b521f0bdd35c57455195247c8bb062af744fe3503e4c44febf12747ab2a7b100a373e89b467
+Description: Driver for the FaceTime HD camera in Macs from 2013 to 2017 (facetimehd)
+ facetimehd, the free driver for the Broadcom 1570 PCIe camera built into
+ MacBook Pro, MacBook Air, iMac and 12-inch MacBook models from late 2013
+ on, built by dkms for every kernel installed. Not in the Wild OS image:
+ Settings installs it when the camera is found, then downloads the
+ camera's firmware from Apple (get-firmware).
+
+Package: wildos-fluent-icons
+Architecture: all
+Version: 0.1.5+r2032
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 68640
+Depends: hicolor-icon-theme
+Filename: pool/beta/wildos-fluent-icons_0.1.5+r2032_all.deb
+Size: 5707668
+MD5sum: e3e907be5b6343450c057e131f0782d9
+SHA1: 85e317bce08310c9993b00399549b54b01b820b4
+SHA256: a0c3f2b2cf37c10f72ce7c3fea7c38d53ccb586fe6a28849ff3627697575b633
+SHA512: 61c72c3b75cb26b39e21f462d44e12a02f563c5e8add548ff47d0ad339b44fb32e5cfcb5a0d41364c903bf9593060f74a4240f542adead8117e30df2937a7566
+Description: Fluent icon theme, yellow, for Wild OS
+ The Fluent icon theme by vinceliuice, built from its source at commit
+ c8a244f571ef8fb47812bdc9dbce76546cedce69 with the yellow folder colour:
+ Fluent-yellow, Fluent-yellow-light and Fluent-yellow-dark. The Wild OS
+ icon themes are drawn on top of it and take their folders, This computer
+ and the Recycle Bin from it.
+
+Package: wildos-fonts
+Architecture: all
+Version: 0.1.382+r2672
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: wildos-branding
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 311
+Depends: fontconfig
+Filename: pool/beta/wildos-fonts_0.1.382+r2672_all.deb
+Size: 131268
+MD5sum: 7f803951ec7a50ca5811aa63f24c34f1
+SHA1: d1810f63aab35accd2fb874ef54c6048462adca4
+SHA256: 18ae1f1fc14c58b8de0ddfea23fcf39ef4535aa2f068b56e1c1b2a22ca9c4c26
+SHA512: 2d69a0c5824be137a67736769c37ce3eef40315004243240a609f47348c6dfb051b618aeb295cd94d1946769ca8fdcc5c206639c9100ddb640f9deb6073f709d
+Description: Albert Sans, the Wild OS typeface
+ The variable Albert Sans fonts, upright and italic, under the SIL Open
+ Font Licence. Debian does not package them; every Wild OS app, the
+ installer and the desktop are set in them.
+
+Package: wildos-live
+Architecture: all
+Version: 0.1.6+r2298
+Priority: optional
+Section: misc
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 61
+Depends: wildos-desktop, wildos-installer, dracut-live, isomd5sum, x11-xserver-utils, x11-xkb-utils, xauth, xserver-xorg-core, xserver-xorg-video-fbdev, passwd, sudo, kwin-wayland, qemu-guest-agent
+Filename: pool/beta/wildos-live_0.1.6+r2298_all.deb
+Size: 10176
+MD5sum: a182932916fca72faef8f0de2cdba1b1
+SHA1: dced2dc68302b58ccebf89f86b435b8f9426a521
+SHA256: b7049787ece32dba3ad6316165dc9b2af80ec719ff1caae5567b66bcd2107843
+SHA512: f1b3bd063ab85a106a8752e3d5734ee6609244a12df113a471a7b9f9d28c4960b1c6caf4ba95420bcd7f9b223ac99f8f538e233c9d08c874598b456af3fb840b
+Description: Wild OS live session
+ Configuration that only belongs on the live ISO: a passwordless live user
+ that logs straight into the desktop, and the installer launcher. The
+ installer removes this package from the installed system, which also removes
+ the live user.
+ .
+ With wildos.dev=1 on the boot command line, which only the developer
+ tools pass, it also starts the QEMU guest agent so they can install
+ rebuilt packages into a test machine.
+
+Package: wildos-messages-whatsapp
+Architecture: all
+Version: 0.1.0+r2626
+Priority: optional
+Section: net
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 21
+Depends: wildos-messages (>= 0.1.10), wildos-ui, libqt6webenginecore6 (>= 6.10), qml6-module-qtwebengine (>= 6.10), qml6-module-qtwebengine-controlsdelegates, qml6-module-qtquick-dialogs
+Filename: pool/beta/wildos-messages-whatsapp_0.1.0+r2626_all.deb
+Size: 4920
+MD5sum: dd80279b6714d08a8b902cbc6b90694a
+SHA1: a96390c5083aaec4d945b66571cf7309b922d933
+SHA256: 2433f47e3d9adcc5a4cd95f195cbc46a9b0e86fd22f8842280de2dcb900e5867
+SHA512: 5765836403fbb328bfa270c96e797e846ff357ddd53f3974f1722339f7c3ea8abaed7116bfb2bcf2b2a08bdee1440c519ff19185bf2f7847146b81f0b667276a
+Description: WhatsApp in Wild OS Messages
+ Shows WhatsApp's own web page in Messages, fitted to its panel. Messages
+ installs it when somebody connects WhatsApp, and it does nothing by itself.
+ It does not read chats or send anything. It is not made, endorsed or
+ supported by WhatsApp.
+
+Package: wildos-phonetic
+Architecture: all
+Version: 0.1.0+r1974
+Priority: optional
+Section: utils
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 16026
+Provides: varnam-schemes-hi
+Depends: fcitx5-varnam (>= 0.0.2-1+wildos1), python3
+Conflicts: varnam-schemes-hi
+Replaces: varnam-schemes-hi
+Filename: pool/beta/wildos-phonetic_0.1.0+r1974_all.deb
+Size: 4454480
+MD5sum: 770bccbb813eff368242fb8ad9a47c3f
+SHA1: 7f2f1969c4896db2c31972de3bac587d73d2a237
+SHA256: 1a4d84c4d9455d66a726cfe66f1710a293e7520ee5a6e10a81c71147cdc7333f
+SHA512: 82908fc730302b0276b29bb6dff89081bef5412372f036c988cecebc04c7593139db9d10485e78bb449e23db5588fee4f05150546e9a0a82b37df84bc16c281d
+Description: Hindi and Marathi phonetic typing with word suggestions
+ What the Varnam typing engine needs to turn Hindi and Marathi typed in
+ English letters, as people spell them in messages, into Devanagari: how
+ each letter can be read, 60,000 words for each language with how common
+ they are, and how people spell many of them.
+ .
+ Settings downloads it with the Hindi and Marathi typing methods. Everything
+ happens on the PC, and the words someone picks stay in their own home.
+
+Package: wildos-protect
+Architecture: all
+Version: 0.1.9+r2639
+Priority: optional
+Section: admin
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 138
+Depends: python3, python3-dbus, python3-gi, cryptsetup-bin (>= 2:2.7), systemd-cryptsetup, dracut, policykit-1 | polkitd, tpm2-tools, libtss2-rc0t64, libtss2-tctildr0t64, libtss2-tcti-device0t64, libfido2-1, fido2-tools, mokutil
+Filename: pool/beta/wildos-protect_0.1.9+r2639_all.deb
+Size: 30868
+MD5sum: 43e384b6b63cf35bb7e70908cb6021d7
+SHA1: 1b1bec488f6083567e116fe0db0ce9de31da9537
+SHA256: 50e3546c6e038e7a2e69cd08b6e20acc089ef54315a76552392a0e7e6fd1ad20
+SHA512: 645cd214f555b2708c2c397ec855b2c943057731557ac3a741624f195436a6fd6b32ddd2b2677e7d19ec3fde82254a9a3b53a564aae60f9fb88cf38f0a21c2e4
+Description: Protect this PC: disk unlock, lockdown and cold sleep for Wild OS
+ The root service behind Settings > Privacy and security > Protect this
+ PC. It reads how this PC is protected, adds TPM plus PIN and YubiKey
+ plus PIN as ways to open the disk, checks and replaces the recovery key,
+ and puts the PC into a sleep with the disk's key wiped from memory for
+ Lockdown and "sleep that turns cold".
+ .
+ It also carries what the start-up image needs for TPM and YubiKey
+ unlock (the tpm2-tss and fido2 dracut modules).
+
+Package: wildos-proton
+Architecture: all
+Version: 0.1.4+r1285
+Priority: optional
+Section: games
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 67
+Depends: init-system-helpers (>= 1.52), python3, python3-gi, power-profiles-daemon, ntfs-3g, util-linux, policykit-1 | polkitd
+Filename: pool/beta/wildos-proton_0.1.4+r1285_all.deb
+Size: 16412
+MD5sum: c3708918deb559375bc03cafcebba88f
+SHA1: bbb688a2f65c75bc617b66a5b12f376afd1d88c9
+SHA256: e8ce694ae961dc0d994b38d3688bfb76bc223e9da32d4941c9cfd250d24981ba
+SHA512: 000ab4e7ab7e8712f37c5f1053b567503806c72db09ea6944624ed3a365bd0655516512a0f7bf12733029f83349843bc7846071575dd0028a5cec523bcf8905d
+Description: Wild OS Proton: Windows games in Steam, set up the way they run on Windows
+ A Steam compatibility tool built on GE-Proton, downloaded at a pinned and
+ checked version when it is first turned on in Settings > Gaming. Before
+ each Windows game starts it loads the game's mod loaders first, puts a
+ current Microsoft C++ runtime in the game's Windows environment, turns on
+ HDR when the desktop is in HDR, and works around a ray tracing hang on
+ NVIDIA graphics.
+ .
+ It also adds games installed on a Windows drive to Steam without copying
+ them, with their Windows settings and saves.
+
+Package: wildos-run
+Architecture: all
+Version: 0.3.97+r2672
+Priority: optional
+Section: misc
+Source: wildos-winmode
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 67
+Depends: python3, python3-gi, gir1.2-glib-2.0
+Recommends: osslsigncode, ca-certificates
+Filename: pool/beta/wildos-run_0.3.97+r2672_all.deb
+Size: 26700
+MD5sum: 6dd4041702726c8daf8a55c82bcaca49
+SHA1: ce862d198efcd21009c006ae473896f1b51ba964
+SHA256: 7dd1e3c771835b260b3fe7cc77b8bc4d3172c6409b6160697adf32cf11ca8311
+SHA512: 16f70b3a371289916c9561ef842bc0ede3266a78060ec6f1521bb709dbfb365edee8787d53eba11c78ab74ecc5bd9a6e84f2e2e7f04f24f7f1f9a80dae0f0568
+Description: Wild OS handler for Windows programs
+ Decides where a Windows program or installer runs: as its Wild OS
+ version, in Windows mode, or not at all with the reason why, using Wild
+ OS's list of known Windows programs.
+
+Package: wildos-slides
+Architecture: all
+Version: 0.1.37+r2438
+Priority: optional
+Section: editors
+Source: wildos-office
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 64
+Depends: wildos-office (>= 0.1.6), libreoffice-impress
+Filename: pool/beta/wildos-slides_0.1.37+r2438_all.deb
+Size: 14708
+MD5sum: 2a258a736988dd4e056d4c07b007664c
+SHA1: b5f4d547c845dfb299df3db930b42eb3ea71fa80
+SHA256: a73a1619d9f2439a1a62fa4b0e1d2b508f5c2165ec53ecf94fe9ef9096e30981
+SHA512: cbab7d0af8ac3774fe70f0061b46ef9db2a8c2069efc62e9102ce188d797ff9ddb32b5f4d482c73eff64b3f715392133de4fed28fea8e74fc6aca24bede5999f
+Description: Wild OS Slides
+ Presentations for Wild OS, part of Wild OS Office. PowerPoint files open
+ with it and save back as .pptx.
+
+Package: wildos-tables
+Architecture: all
+Version: 0.1.37+r2438
+Priority: optional
+Section: editors
+Source: wildos-office
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 32
+Depends: wildos-office (>= 0.1.6), libreoffice-calc
+Breaks: wildos-office (<< 0.1.4~)
+Replaces: wildos-office (<< 0.1.4~)
+Filename: pool/beta/wildos-tables_0.1.37+r2438_all.deb
+Size: 10728
+MD5sum: fb4022957dd06cb25ca454a766dc0909
+SHA1: 758a2783ceb3a85e516c4d6a7a7a2b943c730243
+SHA256: ed49f9b2aa908db1c729754724f53ca8991cd319b0921a516e5e018080db5cc7
+SHA512: 493b43a0112c6c7d19a64c4af7d074b0a2bc28b60a44fdcb1ed3e8b22fefb5a790d17fe7c6bf824e1358e31d5f0349a8bb24dd406f1fde41ac8da35c2bec93ec
+Description: Wild OS Tables
+ Spreadsheets for Wild OS, part of Wild OS Office. Excel files open with
+ it and save back as .xlsx.
+
+Package: wildos-validity-data
+Architecture: all
+Version: 0.1.1+r1867
+Priority: optional
+Section: misc
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 76
+Enhances: libfprint-2-2
+Filename: pool/beta/wildos-validity-data_0.1.1+r1867_all.deb
+Size: 34472
+MD5sum: e2171059afa85ea24a1903b9f5d7e103
+SHA1: 4d8cee9bde9837db9c6867c739a1179b3aeecaed
+SHA256: 35cd8f9da0e75fe29af957e20243342685e3e01d703ce09971225009106613d4
+SHA512: 0802f904a4bfe8b4e0f9334832b20402485cf017c0600460ffee0e4bd3a90dcdc0172e62b95627b8266466a6e6c7f09687b5ae283f5fa4e5e7e444df2cac4979
+Description: Data for the Synaptics/Validity fingerprint readers in ThinkPads and HPs
+ The validity driver in Wild OS's libfprint drives the Synaptics 06cb:009a
+ reader found in ThinkPads such as the T480, T480s, T580, X280 and X1 Carbon
+ 6th generation, the 138a:00ab reader in some HP laptops, and the 06cb:00b7
+ reader in HP's G6 laptops such as the EliteBook 840 G6 and ZBook 17 G6. These readers
+ talk to the PC over an encrypted, paired link, and the driver needs the
+ sensor's command payloads and the public keys it pairs with, which are here.
+ .
+ They are inert on a PC without one of those readers. Nothing is downloaded
+ and no firmware is written to the reader.
+
+Package: wildos-winmode-runtime
+Architecture: all
+Version: 0.3.97+r2672
+Priority: optional
+Section: misc
+Source: wildos-winmode
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 23
+Depends: libvirt-daemon-system, libvirt-clients, qemu-system-x86, qemu-utils, ovmf, swtpm, swtpm-tools, wildos-rdp (>= 0.1.46), python3-virt-firmware, xorriso
+Filename: pool/beta/wildos-winmode-runtime_0.3.97+r2672_all.deb
+Size: 17752
+MD5sum: 999bc5912cfc7004019deec0498f8903
+SHA1: f3d6eb5a89fa2488b448d33c766e34d79ad916a4
+SHA256: 9c81123b79a6ba3494ed4906bb10746f823d6394007e92015ae51be86e2850ad
+SHA512: c579d9ee56c813a118dce4f5204a3d395ef4cbfd5d0696354f6424356dfaafb0afe767a43c8e18669b968dce7e95f4fc3406af55ced1c4402ac3ad3ebb50c4e1
+Description: Wild OS Windows mode, the virtual PC it runs on
+ QEMU, libvirt and wildos-rdp, which Windows mode needs only once it is set
+ up. Setting up Windows mode installs this package, so the Wild OS image
+ and PCs that never use Windows mode do without it.
+
+Package: wildos-write
+Architecture: all
+Version: 0.1.37+r2438
+Priority: optional
+Section: editors
+Source: wildos-office
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 34
+Depends: wildos-office (>= 0.1.6), libreoffice-writer
+Breaks: wildos-office (<< 0.1.4~)
+Replaces: wildos-office (<< 0.1.4~)
+Filename: pool/beta/wildos-write_0.1.37+r2438_all.deb
+Size: 10892
+MD5sum: 829f2981603f5c37e257f338ec1ae269
+SHA1: bc16dcd280d81fb64988c3d15d8997b3786a6447
+SHA256: f29de8850283a7f445e71a6da85c4e664a7278c5ebfa2a1f8c56595bc3ca1732
+SHA512: bd29903e82015cf06cfb8e7d71e53c09674c532241cbfb0f3645d4662da9dd235dea9d462b5fa62170fcf0c3293960eadcb713230d250897f5bd7b3b9135607b
+Description: Wild OS Write
+ Documents for Wild OS, part of Wild OS Office. Word files open with it
+ and save back as .docx.
+
+Package: wildos-xone-dkms
+Architecture: all
+Version: 0.1.0+r1490
+Priority: optional
+Section: kernel
+Maintainer: Wild OS Developers <dev@wildos.io>
+Installed-Size: 306
+Depends: dkms, cabextract, curl, ca-certificates
+Filename: pool/beta/wildos-xone-dkms_0.1.0+r1490_all.deb
+Size: 53896
+MD5sum: e7209e104edc7fed578a10a2306e0aeb
+SHA1: 88dde21ac4a6d21d3fd12e83e68adcdf903874bb
+SHA256: 9d87a9a619d49b42c140a840cd1291c671da9edfd42ad8ea8e84d9d20de5e035
+SHA512: 33f732eee98324e8de1d0a694376188875b056e6266920545c2f46f4e9fcd77366319956911b666e883cf5f2980a3d41690cac20751cffd1ed7ebc5b29b9b7e1
+Description: Driver for the Xbox Wireless Adapter (xone)
+ xone, the free driver for Microsoft's Xbox Wireless Adapter for Windows
+ (the USB adapter, both models, and the ones built into some ASUS, Lenovo
+ and Surface PCs), built by dkms for every kernel installed. Not in the
+ Wild OS image: Settings installs it when an adapter is plugged in, then
+ downloads the adapter's firmware from Microsoft (get-firmware).
+ .
+ Controllers plugged in by cable keep the kernel's xpad driver.
+
+Package: winpr3-utils
+Architecture: all
+Version: 3.34.1+dfsg-2~bpo13+1+wildos3
+Priority: optional
+Section: oldlibs
+Source: freerdp3
+Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
+Installed-Size: 108
+Depends: winpr-utils
+Filename: pool/beta/winpr3-utils_3.34.1+dfsg-2~bpo13+1+wildos3_all.deb
+Size: 82964
+MD5sum: 55e65181ead35212740d8af1dc2de2c5
+SHA1: c83d5a008290d7837f4e630f6f0e4da0c9ca5502
+SHA256: eea3c0d3412b5d5e76a2a0ebb0e487e9f94067ff338f28462fe047574e4c035d
+SHA512: 6b51dd19e2ca4513c5f043f24227d2fb981a7583621f01faa40dfe6511db86bb47e4ac3d234f1d4ae96e469573f81e2a76fe26488a21085e5153ed515db73676
+Homepage: https://www.freerdp.com/
+Description: Windows Portable Runtime library command line utilities (transitional package)
+ This package provides compatibility links for transition from winpr3-utils
+ to winpr-utils.
+
+Package: xdg-desktop-portal-dev
+Architecture: all
+Version: 1.20.3+ds-1+wildos1
+Multi-Arch: foreign
+Priority: optional
+Section: admin
+Source: xdg-desktop-portal
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 424
+Recommends: fonts-inter-variable
+Filename: pool/beta/xdg-desktop-portal-dev_1.20.3+ds-1+wildos1_all.deb
+Size: 54976
+MD5sum: d59b183ef357b8ee39f74fd3034476af
+SHA1: 5416a801b9eb709ceba7827c4fbcac72c72203d9
+SHA256: cc38a24f3d91a6b862532e4f1b5f49cfceeb94c7910942659cf8afe86b57208f
+SHA512: cdd67af78bb5c58b52d24a41f8619debafe4ccebac2d98f2bebdeaee2bc812e3043c3f7f8ce0491dedd3e624e25680fe1390c8b696456a801b9a49bfdfc0c6a9
+Homepage: https://flatpak.github.io/xdg-desktop-portal/
+Description: desktop integration portal - development files
+ xdg-desktop-portal provides a portal frontend service for Flatpak, Snap,
+ and possibly other desktop containment/sandboxing frameworks. This service
+ is made available to the sandboxed application, and provides mediated
+ D-Bus interfaces for file access, URI opening, printing and similar
+ desktop integration features. See the xdg-desktop-portal package's
+ description for more details.
+ .
+ This package contains development files for backends such as
+ xdg-desktop-portal-gtk.
+
