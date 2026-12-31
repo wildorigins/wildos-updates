@@ -2,6 +2,36 @@
  "version": 1,
  "builds": [
   {
+   "build": 2687,
+   "commit": "4f8ab7c81cb273a0bcb2aa142dac1d9c111ad32a",
+   "date": "2026-12-31T17:53:43Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Websites keep opening after encrypted DNS was briefly out of reach, without a restart",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Selected desktop icons stand out on light wallpapers",
+     "packages": [
+      "wildos-desktop-view"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen",
+     "packages": [
+      "wildos-branding",
+      "wildos-desktop-view",
+      "wildos-shell"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2682,
    "commit": "3477622eca6c7c6e758b2c363c66117d9991503e",
    "date": "2026-12-31T17:31:14Z",
@@ -1797,92 +1827,6 @@
      "packages": [
       "wildos-branding",
       "wildos-shell"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2404,
-   "commit": "70bba7570e42874a8ba687df3bd21bcf7a0cecff",
-   "date": "2026-12-29T18:20:56Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Mail asks for the first address on its own page, shows the day when there is no message, and archives with a swipe",
-     "packages": [
-      "wildos-mail",
-      "wildos-ui"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Mail's day hears of new events at once and is right in every time zone, tested with a real calendar",
-     "packages": [
-      "wildos-mail"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "New Wild OS apps also reach PCs that already have Wild OS (D661)",
-     "packages": [
-      "wildos-desktop"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Mail: headings stay centred, links wrap in small windows, and a finger swipes",
-     "packages": [
-      "wildos-mail"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Invitations and the event editor show the day's events in the Americas too",
-     "packages": [
-      "wildos-mail"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Mail ends straight away when a DNS server doesn't answer",
-     "packages": [
-      "wildos-mail"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Mail's DNS lookups never keep it from ending: Qt's worker and the exit waited for each other",
-     "packages": [
-      "wildos-mail"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "The notification number by the clock is smaller and exactly centred",
-     "packages": [
-      "wildos-branding"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Calculator is one solid object like the other apps, and Calendar has one icon everywhere",
-     "packages": [
-      "wildos-branding",
-      "wildos-mail"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The top bar's reading panels no longer show two texts over each other (PR 748)",
-     "packages": [
-      "wildos-branding"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Encrypted DNS moves to HTTPS when a network breaks it on its own port, not only when the port is shut (#740)",
-     "packages": [
-      "wildos-settings"
      ]
     }
    ]
