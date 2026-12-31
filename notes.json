@@ -2,6 +2,35 @@
  "version": 1,
  "builds": [
   {
+   "build": 2679,
+   "commit": "c783b79210bf715d9b70bd8785d5d25fb29b7034",
+   "date": "2026-12-31T17:01:22Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "A moving bar while a start-up PIN or opening the disk without a password is being set up",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "In Remote, what you type in a window over the terminal no longer goes to the server",
+     "packages": [
+      "wildos-remote"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The Start and Task view icons are sharp at 125% and other sizes",
+     "packages": [
+      "wildos-branding",
+      "wildos-ui"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2675,
    "commit": "a672567082b6fd9bc79f7a0f27c45db653999829",
    "date": "2026-12-31T16:57:55Z",
@@ -1860,76 +1889,6 @@
      "text": "The touchpad comes back on when the lid opens on laptops that switch it off as it closes (#685)",
      "packages": [
       "wildos-shell"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2387,
-   "commit": "074f7981e36d9f1e42021a652606978626cecb61",
-   "date": "2026-12-29T17:41:42Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Terminal suggests the rest of a command in grey while you type",
-     "packages": [
-      "wildos-terminal"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Menus open with the short fade and slide they had before (#743)",
-     "packages": [
-      "wildos-ui"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "The notification number beside the clock is smaller",
-     "packages": [
-      "wildos-branding"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Ganger's new icon in the Store and in its pictures",
-     "packages": [
-      "wildos-store"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "New app icons: one solid object each",
-     "packages": [
-      "wildos-archive",
-      "wildos-backup",
-      "wildos-branding",
-      "wildos-camera",
-      "wildos-capture",
-      "wildos-cooler",
-      "wildos-games",
-      "wildos-music",
-      "wildos-notes",
-      "wildos-remote",
-      "wildos-report",
-      "wildos-store",
-      "wildos-taskmanager",
-      "wildos-videos",
-      "wildos-voice"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Ganger's icon draws its shadow without a clip shape",
-     "packages": [
-      "wildos-store"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The start-up screen asks for the largest size the graphics card has",
-     "packages": [
-      "wildos-branding"
      ]
     }
    ]
