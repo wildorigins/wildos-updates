@@ -2,6 +2,42 @@
  "version": 1,
  "builds": [
   {
+   "build": 2692,
+   "commit": "1d982ddcf0a6ea9b31abbf3f5da4f7dbbf69489e",
+   "date": "2026-12-31T18:32:38Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "The button that opens a menu closes it again, however long you hold the click",
+     "packages": [
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Edit widgets opens the editor the first time too",
+     "packages": [
+      "wildos-edgewidgets",
+      "wildos-session"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Search in Start puts a Settings page first when its name starts with what you type",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "No more empty moment after Clear all in Notifications",
+     "packages": [
+      "wildos-branding"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2687,
    "commit": "4f8ab7c81cb273a0bcb2aa142dac1d9c111ad32a",
    "date": "2026-12-31T17:53:43Z",
@@ -1782,51 +1818,6 @@
      "text": "The words on a button sit in its middle in Wild OS's own font (#743)",
      "packages": [
       "wildos-ui"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2411,
-   "commit": "fc056065a6498373e32b475995fd0f11abe42560",
-   "date": "2026-12-29T18:48:55Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Settings: Apps online, which apps go online and a switch to stop each (D741)",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Apps online in every language, with less said twice on the page (D741)",
-     "packages": [
-      "wildos-settings",
-      "wildos-system-dialogs"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Taskbar settings say when the taskbar is too small to show the date",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The opening icon goes when an app's window has another name or someone clicks away, and Capture has no starting notice in its pictures (#743)",
-     "packages": [
-      "wildos-launch",
-      "wildos-shell"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The taskbar shows no start for apps that say they have none, so Capture's notice stays out of screenshots (#743)",
-     "packages": [
-      "wildos-branding",
-      "wildos-shell"
      ]
     }
    ]
