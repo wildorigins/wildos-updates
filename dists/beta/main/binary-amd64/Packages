@@ -10577,18 +10577,18 @@ Description: Wild OS Terminal
 
 Package: wildos-ui
 Architecture: amd64
-Version: 0.1.139+r2692
+Version: 0.1.140+r2697
 Priority: optional
 Section: libs
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 9395
+Installed-Size: 9403
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2), libkf6crash6, qml6-module-qtquick, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, wildos-fonts
-Filename: pool/beta/wildos-ui_0.1.139+r2692_amd64.deb
-Size: 1631508
-MD5sum: 80282096c898abb5c763aa631ecc862e
-SHA1: 01fa59c490aec7f10127d24957415d421bd0e585
-SHA256: 0ceda533e997599333b516a6d6aa50c650d8882f75ca8f761bc5a3017b4d810a
-SHA512: 2e493e7f197be1be955bad1949ff60268c3033e0e74a4a516e628e82054c02fa0de815bb3150fa7e8bc0757136c204b2a119ec9800e2dc4088726d01a3d45249
+Filename: pool/beta/wildos-ui_0.1.140+r2697_amd64.deb
+Size: 1635424
+MD5sum: 8ad3e59c4d39581276df144627e9add9
+SHA1: e2654c78d267139feb49e01d785cefffb1c481eb
+SHA256: f987bffb3e486cc4877a48522721dcb4f904c6dce3dea6f4394bf9c109996953
+SHA512: 9344fafd7088ec1edf764360f76d1db601c5ff7e3c00994605a28049fc750faca5f7d2f5342f6182237be0203bc5f117444d7e19c53f5d4c4d7c1db892b009ee
 Description: Wild OS controls, the shared QML module WildOS.UI
  The buttons, switches, check boxes, fields, drop-downs, menus, tabs,
  title bars, rows, cards, dialogs and icons every Wild OS app, panel
