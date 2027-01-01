@@ -2,6 +2,34 @@
  "version": 1,
  "builds": [
   {
+   "build": 2774,
+   "commit": "64c8a1f45616c4776e6c5455f04648e38f17098d",
+   "date": "2027-01-01T13:36:36Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Encrypted DNS recovers in seconds when its usual route stops working (#936)",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Properties in Files fits its window in every language (#941)",
+     "packages": [
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Windows installers no longer stop because they can't reach the Desktop (#914)",
+     "packages": [
+      "wildos-winmode"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2769,
    "commit": "5ac89263406493e76cdf08660ecdf9a6bcd6b71a",
    "date": "2027-01-01T12:36:35Z",
@@ -1806,83 +1834,6 @@
      "text": "Switching desktops stutters less, as title bars no longer fade (#753)",
      "packages": [
       "wildos-branding"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2438,
-   "commit": "cf6256fd41e3998f5566dcf4ce002fb10da99419",
-   "date": "2026-12-30T08:56:02Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Slow keys take the Windows key, Shift, Ctrl and Alt too (#766)",
-     "packages": [
-      "wildos-shell"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Icon names on a pale wallpaper have a light shadow (#772)",
-     "packages": [
-      "wildos-desktop-view"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Clocks give every digit the same width, and the large clock shows its seconds in full (#770, #769)",
-     "packages": [
-      "wildos-branding",
-      "wildos-edgewidgets",
-      "wildos-ui"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Win+Alt+Left and Right follow the arranged windows, and the strip slides sideways (PR 768)",
-     "packages": [
-      "wildos-branding",
-      "wildos-shell"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Installing NVIDIA's driver also installs its part for Store apps (PR 771)",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The sign-in and lock screens show one password box, on the main display (#767)",
-     "packages": [
-      "wildos-branding",
-      "wildos-overlays"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Write and Slides draw touchpad scrolling once per frame, so a slower PC keeps up (#761)",
-     "packages": [
-      "libreoffice"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Equation works in Write, Tables and Slides (#773)",
-     "packages": [
-      "wildos-desktop",
-      "wildos-office"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Long lines in a Mail message no longer run off the edge, and text can be chosen from the margins",
-     "packages": [
-      "wildos-desktop",
-      "wildos-mail",
-      "wildos-office"
      ]
     }
    ]

@@ -1572,18 +1572,18 @@ Description: Driver for the speaker amplifiers in Lenovo Legion Pro 7 laptops
 
 Package: wildos-base
 Architecture: all
-Version: 0.1.68+r2626
+Version: 0.1.69+r2774
 Priority: optional
 Section: metapackages
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 249
 Depends: kicksecure-baremetal-cli, security-misc-desktop, network-manager, sudo, login, ntfs-3g, polkitd, locales, systemd-zram-generator, systemd-oomd, systemd-timesyncd, iw, wireless-regdb, tzdata, wildos-zlib-ng
-Filename: pool/beta/wildos-base_0.1.68+r2626_all.deb
-Size: 53292
-MD5sum: 841b9e90984db8131fc50abf5eede3cf
-SHA1: 4116c33c591fe8feefaa4dcb6d7ebfbe92ecf92d
-SHA256: 249e5834dbbef620631b719da2152cdfd164930ca1ae77597b10b42b234abb27
-SHA512: 27422faf50c9639decff8134dbe35bc512cdd9c5fc7fbddd242267a0bb7b388d0930c84efa38163acc12b28df15539ff86af3b1b213b8598e344fa418e72981d
+Filename: pool/beta/wildos-base_0.1.69+r2774_all.deb
+Size: 53396
+MD5sum: 1e9c2ed293101d0c8616c906e7299025
+SHA1: da4cf59c047494725d7764bb0116ea435fff6e90
+SHA256: 9bfd1a0cd4a84242d19db2c706376e39b0377e4b9b664e07320a93b49f377bf5
+SHA512: 69ae4b7d5b7dc1fb4565c76854b67c2f0a8708d11c9056ae1b60426311b2edb7f9ff827a9a0d0e24305745893ef6630dcee96a743c1cf0825d13e2bba9578db6
 Description: Wild OS base system
  Identity and security layer of Wild OS. Pulls in the Kicksecure hardening
  packages (kernel and sysctl hardening, AppArmor profiles, secure time sync,
@@ -1820,7 +1820,7 @@ Description: Wild OS Proton: Windows games in Steam, set up the way they run on 
 
 Package: wildos-run
 Architecture: all
-Version: 0.3.97+r2672
+Version: 0.3.98+r2774
 Priority: optional
 Section: misc
 Source: wildos-winmode
@@ -1828,12 +1828,12 @@ Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 67
 Depends: python3, python3-gi, gir1.2-glib-2.0
 Recommends: osslsigncode, ca-certificates
-Filename: pool/beta/wildos-run_0.3.97+r2672_all.deb
-Size: 26700
-MD5sum: 6dd4041702726c8daf8a55c82bcaca49
-SHA1: ce862d198efcd21009c006ae473896f1b51ba964
-SHA256: 7dd1e3c771835b260b3fe7cc77b8bc4d3172c6409b6160697adf32cf11ca8311
-SHA512: 16f70b3a371289916c9561ef842bc0ede3266a78060ec6f1521bb709dbfb365edee8787d53eba11c78ab74ecc5bd9a6e84f2e2e7f04f24f7f1f9a80dae0f0568
+Filename: pool/beta/wildos-run_0.3.98+r2774_all.deb
+Size: 26780
+MD5sum: 0cc0a2a59a33645603413e6e223e072b
+SHA1: 85f04734191e55a9a9e978e742a5f120b0b735ac
+SHA256: 963cc948467f7446436ab000324c6e79fb37c4b8a189b4861fde2134baa79825
+SHA512: ff0792196a37a287fce40a9f214414464429c23cc633feda8f690f3223d2088ddd5ba64dbc71d9cf9406ef470e4113bea590e0c6c066350fb87807876f7d9f08
 Description: Wild OS handler for Windows programs
  Decides where a Windows program or installer runs: as its Wild OS
  version, in Windows mode, or not at all with the reason why, using Wild
@@ -1906,19 +1906,19 @@ Description: Data for the Synaptics/Validity fingerprint readers in ThinkPads an
 
 Package: wildos-winmode-runtime
 Architecture: all
-Version: 0.3.97+r2672
+Version: 0.3.98+r2774
 Priority: optional
 Section: misc
 Source: wildos-winmode
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 23
 Depends: libvirt-daemon-system, libvirt-clients, qemu-system-x86, qemu-utils, ovmf, swtpm, swtpm-tools, wildos-rdp (>= 0.1.46), python3-virt-firmware, xorriso
-Filename: pool/beta/wildos-winmode-runtime_0.3.97+r2672_all.deb
-Size: 17752
-MD5sum: 999bc5912cfc7004019deec0498f8903
-SHA1: f3d6eb5a89fa2488b448d33c766e34d79ad916a4
-SHA256: 9c81123b79a6ba3494ed4906bb10746f823d6394007e92015ae51be86e2850ad
-SHA512: c579d9ee56c813a118dce4f5204a3d395ef4cbfd5d0696354f6424356dfaafb0afe767a43c8e18669b968dce7e95f4fc3406af55ced1c4402ac3ad3ebb50c4e1
+Filename: pool/beta/wildos-winmode-runtime_0.3.98+r2774_all.deb
+Size: 17832
+MD5sum: ee15676123dcba66782a4a9d586de889
+SHA1: d98e57b6b4617ca8270a93154c15fc223584d220
+SHA256: 8e889746fc78b2f967ab697442c393ff27ea0e0748623f6e8e7966baf683d7e3
+SHA512: ddd536bc78cc1d74dbda5bd9570388de26ef617200f8572e9e62692801126cd7e1f16b7fd794378861fdf5f94ce1cd96436a6fad2945ba559b37a64ba7d3ab83
 Description: Wild OS Windows mode, the virtual PC it runs on
  QEMU, libvirt and wildos-rdp, which Windows mode needs only once it is set
  up. Setting up Windows mode installs this package, so the Wild OS image
