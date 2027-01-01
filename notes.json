@@ -2,6 +2,27 @@
  "version": 1,
  "builds": [
   {
+   "build": 2854,
+   "commit": "3fcc2d4698de67e818226cf58f74103231bc58c7",
+   "date": "2027-01-01T19:58:34Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "The scrolling strip slides along when you move a window past the edge of the screen",
+     "packages": [
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "improved",
+     "text": "The Windows key with Up brings back a window you have just minimised",
+     "packages": [
+      "wildos-shell"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2849,
    "commit": "08f19c89e3d75def3c7fab4228cb53bb78bccc75",
    "date": "2027-01-01T19:33:29Z",
@@ -1851,28 +1872,6 @@
      "text": "The Store's Wild OS page shows our apps with real pictures",
      "packages": [
       "wildos-store"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2483,
-   "commit": "36553cf4398e33294625ee500f50133ecd7cf7f8",
-   "date": "2026-12-30T16:10:57Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Messages: read and answer your phone's texts on this PC",
-     "packages": [
-      "wildos-branding",
-      "wildos-desktop",
-      "wildos-link",
-      "wildos-messages",
-      "wildos-report",
-      "wildos-settings",
-      "wildos-shell",
-      "wildos-store",
-      "wildos-ui"
      ]
     }
    ]
