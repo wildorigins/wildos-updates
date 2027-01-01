@@ -1820,7 +1820,7 @@ Description: Wild OS Proton: Windows games in Steam, set up the way they run on 
 
 Package: wildos-run
 Architecture: all
-Version: 0.3.100+r2802
+Version: 0.3.101+r2849
 Priority: optional
 Section: misc
 Source: wildos-winmode
@@ -1828,12 +1828,12 @@ Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 67
 Depends: python3, python3-gi, gir1.2-glib-2.0
 Recommends: osslsigncode, ca-certificates
-Filename: pool/beta/wildos-run_0.3.100+r2802_all.deb
-Size: 26912
-MD5sum: 503a0a00e91ffca63b554f3a963e214f
-SHA1: 77ece5bbd8e799d57e9ae87455b0c4fdb59ae3b3
-SHA256: bc92910ba69e74572876359c79714e5b5e411176b8387b3eec4fb017fa58ce00
-SHA512: 724a709508e5ac7b6b3f06f8e3958c71f29a3126088817221ad884ab8c3df4a4e34aa8a16a7ffec5978344e9041d5feeaf51dfb51fc713e6a7cc66b66c501a8d
+Filename: pool/beta/wildos-run_0.3.101+r2849_all.deb
+Size: 27016
+MD5sum: 67a1bd15be763332690bcbf196bf79cb
+SHA1: a66212b1610e3731146a05d60dd7eb7086a20b42
+SHA256: d85f3eefb32602ac1b010feb4380b201547a883dd939edb3db167925361b597a
+SHA512: f14938665a3a181e9e148a11ffd2325e546cb840b2415b5c9cb4864e0daf329bb3dd1db28a443c72b966517d873ca10f769a48af2f15c5711da5bf542863d50e
 Description: Wild OS handler for Windows programs
  Decides where a Windows program or installer runs: as its Wild OS
  version, in Windows mode, or not at all with the reason why, using Wild
@@ -1906,19 +1906,19 @@ Description: Data for the Synaptics/Validity fingerprint readers in ThinkPads an
 
 Package: wildos-winmode-runtime
 Architecture: all
-Version: 0.3.100+r2802
+Version: 0.3.101+r2849
 Priority: optional
 Section: misc
 Source: wildos-winmode
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 23
 Depends: libvirt-daemon-system, libvirt-clients, qemu-system-x86, qemu-utils, ovmf, swtpm, swtpm-tools, wildos-rdp (>= 0.1.46), python3-virt-firmware, xorriso
-Filename: pool/beta/wildos-winmode-runtime_0.3.100+r2802_all.deb
-Size: 17968
-MD5sum: aa88a5af2f4fd9b09c323b2a2a7f5bab
-SHA1: 203f8dbd994c0f6f9483caaf2276f20f4efcdbfb
-SHA256: 9754db944bca410cc722b371146b91ef0db7ed64b232377f436ad6ebe81f32c8
-SHA512: fae745b5172402f5d0c8cf2a9078ae8d126e235114a6ba7c007172fa516042cc708ec40f7406039e86d9d597003aee5633d0cd516777d3988be54b67d0cce1fb
+Filename: pool/beta/wildos-winmode-runtime_0.3.101+r2849_all.deb
+Size: 18056
+MD5sum: 9d9b4429405372003d2b69d324604b9c
+SHA1: 6de77dfae44a8848f6ab5aeba7e7c797c9f833b4
+SHA256: c6b8450fd9652ce4507db94b6a6355b8cb824e775bf5dae7b192e083aaaeea99
+SHA512: c4b59c4c6873ee6f5b09c593c0a83d7b0744aa0e87b04a73ae06bf051ee20e8b32707c152704509561d18bc1962227b03600e0f3fd7a09f32217f92e1f5c18fc
 Description: Wild OS Windows mode, the virtual PC it runs on
  QEMU, libvirt and wildos-rdp, which Windows mode needs only once it is set
  up. Setting up Windows mode installs this package, so the Wild OS image
