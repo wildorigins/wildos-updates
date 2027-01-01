@@ -2,6 +2,27 @@
  "version": 1,
  "builds": [
   {
+   "build": 2762,
+   "commit": "1cb9df03de4a0ca7fb6945a12df2c013f52344aa",
+   "date": "2027-01-01T11:34:31Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Ganger works from your phone, with the newest Wild OS Link app",
+     "packages": [
+      "wildos-help"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Updates says what the restart is for as soon as it asks for one (#725)",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2758,
    "commit": "98fcf63c3a0e04777f108f3db1759e13de2e763d",
    "date": "2027-01-01T10:38:20Z",
@@ -1840,21 +1861,6 @@
       "wildos-launch",
       "wildos-mail",
       "wildos-office",
-      "wildos-shell"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2427,
-   "commit": "a86773046da6b02dccc635418b2cf015c9da59d0",
-   "date": "2026-12-29T23:15:12Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "Windows apps have their opening screen again",
-     "packages": [
-      "wildos-branding",
       "wildos-shell"
      ]
     }
