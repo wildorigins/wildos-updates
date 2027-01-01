@@ -944,7 +944,7 @@ Description: UI data ("config") for LibreOffice Writer
 
 Package: mangohud
 Architecture: i386
-Version: 0.8.4+dfsg-1+wildos2
+Version: 0.8.4+dfsg-1+wildos3
 Multi-Arch: same
 Priority: optional
 Section: misc
@@ -953,12 +953,12 @@ Installed-Size: 12220
 Depends: libc6 (>= 2.38), libfmt10 (>= 10.1.1+ds1), libgcc-s1 (>= 7), libspdlog1.15-fmt10, libwayland-client0 (>= 1.20.0), libxkbcommon0 (>= 0.5.0)
 Recommends: mangohudctl, mangoplot
 Suggests: goverlay, libxnvctrl0
-Filename: pool/beta/mangohud_0.8.4+dfsg-1+wildos2_i386.deb
-Size: 2076740
-MD5sum: 584889db3a8e35ab5a1b97baee270569
-SHA1: 14da6289d3466dbd43e6dde57d6e42b483298525
-SHA256: 3e3e9f131bbbaa48711e719104fffca92e3b0baac22b5d1e04951b4768834dd5
-SHA512: 72302d13ddd05b33d688ee14dc1286a66861b7d4b4d6120174162ea844d6bb091a1f709ca7c25365cb46a28786e425dee8c94533fe50cbadcd83b0849785d439
+Filename: pool/beta/mangohud_0.8.4+dfsg-1+wildos3_i386.deb
+Size: 2078028
+MD5sum: 1c3511699076309f30097089919dbaef
+SHA1: 3fb85e51f0f4549eeb18bdfb73271a5f99dd4d4c
+SHA256: c7a911faa9fecec5201aaca87b47547ef58292bdef0665f8a10b2614629c9a71
+SHA512: be1f01ea06bd965331eb5b433dac043fa272f25be4c9b52702b445d64d30debafaa603fc836c3f18e0994ae0cd746d6126b5b1e34b17f3b4313d9176c8c6c49c
 Homepage: https://github.com/flightlessmango/MangoHud
 Description: Vulkan/OpenGL overlay for monitoring FPS, temperatures, CPU/GPU load and more
  MangoHud is a highly customizable overlay for Vulkan and OpenGL application to

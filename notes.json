@@ -2,6 +2,44 @@
  "version": 1,
  "builds": [
   {
+   "build": 2769,
+   "commit": "5ac89263406493e76cdf08660ecdf9a6bcd6b71a",
+   "date": "2027-01-01T12:36:35Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Files can ask before deleting, from the More options menu",
+     "packages": [
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "A switch in Personalisation shows every app's icon while it opens",
+     "packages": [
+      "wildos-launch",
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Change a Steam game's Proton version, launch options and graphics card in Games",
+     "packages": [
+      "wildos-games",
+      "wildos-proton"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The performance overlay shows how much power Intel processors use",
+     "packages": [
+      "mangohud",
+      "wildos-proton"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2762,
    "commit": "1cb9df03de4a0ca7fb6945a12df2c013f52344aa",
    "date": "2027-01-01T11:34:31Z",
@@ -1845,23 +1883,6 @@
       "wildos-desktop",
       "wildos-mail",
       "wildos-office"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2428,
-   "commit": "c708413b5865d84c5cfc1fb9a9fc5e471f63d741",
-   "date": "2026-12-29T23:35:17Z",
-   "items": [
-    {
-     "category": "improved",
-     "text": "Write, Tables, Slides, Mail and Ganger show the opening screen Windows apps have",
-     "packages": [
-      "wildos-launch",
-      "wildos-mail",
-      "wildos-office",
-      "wildos-shell"
      ]
     }
    ]
