@@ -2,6 +2,24 @@
  "version": 1,
  "builds": [
   {
+   "build": 2813,
+   "commit": "733f6159256cf9ecdf25f696f0d9213741c1217b",
+   "date": "2027-01-01T16:10:14Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Show each window separately on the taskbar, with its name beside the icon if you like, in Settings, Taskbar",
+     "packages": [
+      "wildos-branding",
+      "wildos-help",
+      "wildos-settings",
+      "wildos-shell"
+     ],
+     "settings": "taskbar"
+    }
+   ]
+  },
+  {
    "build": 2810,
    "commit": "9c00a96c2d32cca97c4e8c9fabc1e7de388ee514",
    "date": "2027-01-01T15:55:39Z",
@@ -1766,20 +1784,6 @@
      "text": "Steam and Battle.net stay out of the way when Games starts one of their games",
      "packages": [
       "wildos-games"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2468,
-   "commit": "11bc76baf238a9081fac7f090ccd21edd7534b3d",
-   "date": "2026-12-30T13:26:39Z",
-   "items": [
-    {
-     "category": "fixed",
-     "text": "The Now playing widget's progress bar keeps moving with animations off (#786)",
-     "packages": [
-      "wildos-edgewidgets"
      ]
     }
    ]
