@@ -9492,20 +9492,20 @@ Description: Wild OS Games
 
 Package: wildos-help
 Architecture: amd64
-Version: 0.1.25+r2796
+Version: 0.1.27+r2802
 Priority: optional
 Section: utils
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 43826
+Installed-Size: 43835
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libonnxruntime1.21 (>= 1.21.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libseccomp2 (>= 0.0.0~20120605), libstdc++6 (>= 13.1), default-dbus-session-bus | dbus-session-bus, wildos-ui (>= 0.1.134), qt6-svg-plugins, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window
 Breaks: wildos-report (<< 0.1.47)
 Replaces: wildos-report (<< 0.1.47)
-Filename: pool/beta/wildos-help_0.1.25+r2796_amd64.deb
-Size: 27470872
-MD5sum: f30bccebc3d0498973fe022eda64efb2
-SHA1: 7955b7e669ad06bc105154e15c67088402d7f0f4
-SHA256: f033b1e14fd374f6dafd4d30a3cdbb100c105dbe3c26279d6cffa74c3d39bf2c
-SHA512: 20a900e1d177c1ac21cbb49a70b4d70d794e8840874dd8c13fe6a32b5dbe11320e827d654b792d11f5b4d8d1f2194b455788cd49c836952dda5bcdbf98888720
+Filename: pool/beta/wildos-help_0.1.27+r2802_amd64.deb
+Size: 27475488
+MD5sum: 25cb17410748a16a5de447ef9fb11828
+SHA1: 80e8e197dc461f2511d6048fd003c8a859446b6e
+SHA256: f77ab35cff99b0b6601d1b0b2af2620e5886528c1eff53207c0a73aff780534b
+SHA512: 042501a20c2992b7db77c0a4603eff61329a7dcc212f45dd438290277df3e4371981c3f933812043f6e57174239d75f20fe6aa315ad774295651d511b5f8c04e
 Description: Wild OS Help, and search that understands questions
  Help has every guide on this PC, and works without internet.
  The guides from help.wildos.io, in every language they are translated to,
@@ -10210,7 +10210,7 @@ Description: Wild OS Report a problem
 
 Package: wildos-run
 Architecture: all
-Version: 0.3.99+r2791
+Version: 0.3.100+r2802
 Priority: optional
 Section: misc
 Source: wildos-winmode
@@ -10218,12 +10218,12 @@ Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 67
 Depends: python3, python3-gi, gir1.2-glib-2.0
 Recommends: osslsigncode, ca-certificates
-Filename: pool/beta/wildos-run_0.3.99+r2791_all.deb
-Size: 26852
-MD5sum: 2fa066ca3324499ed450bfbd0b8e9cfc
-SHA1: 98d5b14adb7395f3a7aeed384f6c148c7277a5c4
-SHA256: 3c69e28e49b60224c94973cfcad679e463669379c9b4ea2077e918aa51efc1f2
-SHA512: 9913761930b23fb71e74030cd5c07f1ef88c1d16fcf29562df7d69097a95e7364fffc1fb5caba584efe18699649b7618705387879a199c5390747aeb712cc1bf
+Filename: pool/beta/wildos-run_0.3.100+r2802_all.deb
+Size: 26912
+MD5sum: 503a0a00e91ffca63b554f3a963e214f
+SHA1: 77ece5bbd8e799d57e9ae87455b0c4fdb59ae3b3
+SHA256: bc92910ba69e74572876359c79714e5b5e411176b8387b3eec4fb017fa58ce00
+SHA512: 724a709508e5ac7b6b3f06f8e3958c71f29a3126088817221ad884ab8c3df4a4e34aa8a16a7ffec5978344e9041d5feeaf51dfb51fc713e6a7cc66b66c501a8d
 Description: Wild OS handler for Windows programs
  Decides where a Windows program or installer runs: as its Wild OS
  version, in Windows mode, or not at all with the reason why, using Wild
@@ -10272,20 +10272,20 @@ Description: Wild OS helpers in one process
 
 Package: wildos-settings
 Architecture: amd64
-Version: 0.1.408+r2791
+Version: 0.1.409+r2802
 Priority: optional
 Protected: yes
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 61437
+Installed-Size: 61470
 Depends: libc6 (>= 2.38), libcups2t64 (>= 2.0.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6archive6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilsquick6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6screen8 (>= 4:6.1.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkscreen-bin, libpackagekitqt6-1 (>= 1.1.1), libpolkit-qt6-1-1 (>= 0.200.0), libpwquality1 (>= 1.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libsdl2-2.0-0 (>= 2.24.0), libstdc++6 (>= 11), libudev1 (>= 196), init-system-helpers (>= 1.52), wildos-helpers (>= 0.1.0), pamu2fcfg, wildos-base (>= 0.1.10), wildos-overlays (>= 0.1.27), wildos-speech (>= 0.1.2), wildos-fluent-icons (>= 0.1.3), wildos-proton (>= 0.1.9), wildos-desktop (>= 0.1.51), mokutil, nftables, iproute2, python3, python3-gi, gir1.2-flatpak-1.0, python3-apt, network-manager, network-manager-openvpn, dnsmasq-base, iw, systemd-resolved, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtqml-workerscript, qml6-module-qtcore, qml6-module-org-kde-kirigami, qml6-module-org-kde-kcmutils, qml6-module-org-kde-desktop, qml6-module-org-kde-bluezqt, qml6-module-org-kde-prison, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-kitemmodels, plasma-nm, plasma-pa, plasma-workspace, plasma-desktop, ddcutil, wildos-branding (>= 0.1.282), gamemode, wildos-ui (>= 0.1.142), wildos-shell (>= 0.1.122), kio6, packagekit, pkexec, unattended-upgrades, cups-client, xkb-data, locales, accountsservice, passwd, fontconfig, sonnet6-plugins, hunspell-en-gb | hunspell-dictionary, pipewire-bin, libpipewire-0.3-modules, libglib2.0-bin, cracklib-runtime
 Recommends: steam-devices, systemsettings, bolt, flatpak, cups, cups-filters, system-config-printer-udev, curl, libnotify-bin, xdg-desktop-portal, baloo6, kactivitymanagerd
-Filename: pool/beta/wildos-settings_0.1.408+r2791_amd64.deb
-Size: 9029284
-MD5sum: b43e24e05a8c3334b710a8759bd62006
-SHA1: 4924467a9ca0bf413ec7292e89fc3d9bd7b817ca
-SHA256: 6d1e287febb47f86071a81781e1605f46b2af881603aee43983661066abd7658
-SHA512: 4a4a52d30126abf1e397ef7096b8eadd75aba2923d39b50623d7e6b5db3bba2f13762006001359af97417ff194bafec7619603ad3d14e6a45e40b67d0fc714b5
+Filename: pool/beta/wildos-settings_0.1.409+r2802_amd64.deb
+Size: 9039516
+MD5sum: 473156a7080c1fd660e9fc6ea3624244
+SHA1: f4c2ec490532755d938e629ee7ab7fd655c65dc2
+SHA256: 4f8bcd2b099950cf092c9b9eb51658e04488fa7f627b9344718583aa9048be8b
+SHA512: c31e7cbfe25066f83c3c1a1d8911678445e4921bdfcdb1c4ec063d7757a6d988a747ec80bf5d4c1e0d9ea3ce306081b7523f2bb761277773d3a3dadf626debaa
 Description: Wild OS Settings
  The Settings app of Wild OS, laid out and worded the way Windows 11
  Settings is: system, devices, network, personalisation, apps, Windows apps,
@@ -10755,19 +10755,19 @@ Description: Wild OS first run
 
 Package: wildos-winmode-runtime
 Architecture: all
-Version: 0.3.99+r2791
+Version: 0.3.100+r2802
 Priority: optional
 Section: misc
 Source: wildos-winmode
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 23
 Depends: libvirt-daemon-system, libvirt-clients, qemu-system-x86, qemu-utils, ovmf, swtpm, swtpm-tools, wildos-rdp (>= 0.1.46), python3-virt-firmware, xorriso
-Filename: pool/beta/wildos-winmode-runtime_0.3.99+r2791_all.deb
-Size: 17900
-MD5sum: 3b3cdcfe5694bcae5fa1c323c460da4b
-SHA1: 6911ef9dc812968159fb968e3380e99b133ee570
-SHA256: f2be35dc9aa66b9670fa81478e743a1663c397d14ee85664363cbc3670628993
-SHA512: d9d059ad8467573d17cc49cbc090f91aaceeab3b238627fe259bf12c715d922dee111d202ce40f599387698804514fd1e8a0aa6130f9bebfffac998e65aff02a
+Filename: pool/beta/wildos-winmode-runtime_0.3.100+r2802_all.deb
+Size: 17968
+MD5sum: aa88a5af2f4fd9b09c323b2a2a7f5bab
+SHA1: 203f8dbd994c0f6f9483caaf2276f20f4efcdbfb
+SHA256: 9754db944bca410cc722b371146b91ef0db7ed64b232377f436ad6ebe81f32c8
+SHA512: fae745b5172402f5d0c8cf2a9078ae8d126e235114a6ba7c007172fa516042cc708ec40f7406039e86d9d597003aee5633d0cd516777d3988be54b67d0cce1fb
 Description: Wild OS Windows mode, the virtual PC it runs on
  QEMU, libvirt and wildos-rdp, which Windows mode needs only once it is set
  up. Setting up Windows mode installs this package, so the Wild OS image
@@ -10775,19 +10775,19 @@ Description: Wild OS Windows mode, the virtual PC it runs on
 
 Package: wildos-winmode
 Architecture: amd64
-Version: 0.3.99+r2791
+Version: 0.3.100+r2802
 Priority: optional
 Section: misc
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 5807
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), wildos-ui (>= 0.1.112), qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qt6-svg-plugins, wildos-run (= 0.3.99+r2791), python3, python3-gi, gir1.2-glib-2.0, python3-xlib, python3-pil, libsm6, libice6, dbus, polkitd, nftables
+Installed-Size: 5811
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), wildos-ui (>= 0.1.112), qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qt6-svg-plugins, wildos-run (= 0.3.100+r2802), python3, python3-gi, gir1.2-glib-2.0, python3-xlib, python3-pil, libsm6, libice6, dbus, polkitd, nftables
 Recommends: libhivex-bin, libwin-hivex-perl, libsecret-tools, kdialog, libnotify-bin, wildos-winmode-runtime
-Filename: pool/beta/wildos-winmode_0.3.99+r2791_amd64.deb
-Size: 935904
-MD5sum: a54499982a1b9335940a7574b03a398f
-SHA1: 9259a8e71a895421b3ca0f889595ac51ccfbb64c
-SHA256: a699dc88a7eb5fb0d3b54fe5683156ce27a3c36b2c54a53d478536a22e4aee99
-SHA512: c04dd6210017de64d8da61605790088ec7600f4f1ba01b0f737678ac8be472341c83cf7021118d8ccece7c733739202c1abd41b2021726c1982c865a0e9bf4f4
+Filename: pool/beta/wildos-winmode_0.3.100+r2802_amd64.deb
+Size: 937124
+MD5sum: 8b94b54bec45299f26a9441cffa30c2e
+SHA1: 73eca057e0b986cbe79e4b6b1414d41b31cccac2
+SHA256: dc77136b4c3b4fa3cf47ab75003b3fd28e0e069c6edc5d2a1e60ef5656fa06d2
+SHA512: 0769a26d0d1576d1ed6b90cb6fa46d8f9e9b7651bfe243e40a5e79194f4fea767bec8dd73d91649281a3847c7d4843fee3722c3b35cbc8ddd3f37eaa892dbead
 Description: Wild OS Windows mode
  Runs a real copy of Windows in the background, and shows each Windows
  app as an ordinary window on the Wild OS desktop and in Start. Windows
