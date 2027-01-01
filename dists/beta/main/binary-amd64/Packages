@@ -9141,7 +9141,7 @@ Description: Wild OS base system
 
 Package: wildos-branding
 Architecture: all
-Version: 0.1.395+r2813
+Version: 0.1.396+r2819
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
@@ -9149,12 +9149,12 @@ Installed-Size: 95745
 Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.145), wildos-shell (>= 0.1.161), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.32), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth (>= 24.004.60-5+wildos2~), plymouth-label, console-setup, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
 Conflicts: plasma-welcome
-Filename: pool/beta/wildos-branding_0.1.395+r2813_all.deb
-Size: 41583996
-MD5sum: e569ec32e70876406387d36e7378cbc2
-SHA1: 8e30ce50dabefb3f524cf377116a2b1075b5cb9b
-SHA256: 43bb261285e4057314361d8177ab07d22b456d8b6d2cb1f3dc4e0f536e16cff7
-SHA512: 49d7ef8dfe081bf9b43be8c3724c33e72ca934b9ee663dde20f20f4a17296e54b155417a9265444915088d36d874a6ab623ef18204c03704c972feff0835d112
+Filename: pool/beta/wildos-branding_0.1.396+r2819_all.deb
+Size: 41584468
+MD5sum: e94869e1567a3cd97737f730f9396341
+SHA1: 8d20f36d755e1cdd3a85f8d52a5b7a7c395f1a39
+SHA256: 2055051c0f9e74ffce34ae3391bc431d05f8a73c9d23787fd2155ac01e4977f1
+SHA512: 2eb794cc66c0dfc8795441c5c15ca0d21d7eb10cab9290405fe20a645f49cec7262043de50585cba188bb1a56b8da77ae6b2d49b945cdd931b61ad4fb2830165
 Description: Wild OS look and feel
  The Wild OS desktop as drawn in the Wild OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -9450,7 +9450,7 @@ Description: Fluent icon theme, yellow, for Wild OS
 
 Package: wildos-fonts
 Architecture: all
-Version: 0.1.395+r2813
+Version: 0.1.396+r2819
 Multi-Arch: foreign
 Priority: optional
 Section: x11
@@ -9458,12 +9458,12 @@ Source: wildos-branding
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 311
 Depends: fontconfig
-Filename: pool/beta/wildos-fonts_0.1.395+r2813_all.deb
-Size: 132124
-MD5sum: 6a892edccd8439eb1072d4f9f14b63db
-SHA1: 774c1540631b023882fdd783f740dbe406a9d557
-SHA256: 91b2f3d5f908850f3926d8c4b38343dc24f148d0a2792623dd0cf6a83b9876ce
-SHA512: 9dcca4e0d2252248cf124adfd3521d056ea01c4a8051b279c80b4f60ed30b46ada0084c0524a48398775f839630927bd5750cad9edcf76eb6166adf753ee670c
+Filename: pool/beta/wildos-fonts_0.1.396+r2819_all.deb
+Size: 132060
+MD5sum: 24e07031500ede95fd10538fecbbc0f2
+SHA1: 91e1a041671b59ed996920381d2c56cd72f259bb
+SHA256: 1263597ff60507f506a3db4e5259686a726f715133b89c914639964442d63133
+SHA512: 0dc500975ed9c12102d0ad5b1e7284e70a67e3ccacf2f4fc8c004d5806e4921d130143689b3fcee2d4d9086737420ddb02de555aeb7b13d5f80b386b9a9e34b4
 Description: Albert Sans, the Wild OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Wild OS app, the
@@ -9492,20 +9492,20 @@ Description: Wild OS Games
 
 Package: wildos-help
 Architecture: amd64
-Version: 0.1.31+r2813
+Version: 0.1.33+r2819
 Priority: optional
 Section: utils
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 43840
+Installed-Size: 43847
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libonnxruntime1.21 (>= 1.21.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libseccomp2 (>= 0.0.0~20120605), libstdc++6 (>= 13.1), default-dbus-session-bus | dbus-session-bus, wildos-ui (>= 0.1.134), qt6-svg-plugins, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window
 Breaks: wildos-report (<< 0.1.47)
 Replaces: wildos-report (<< 0.1.47)
-Filename: pool/beta/wildos-help_0.1.31+r2813_amd64.deb
-Size: 27481920
-MD5sum: b8cb06a1d24f4fe6b8046a2d6ee67ecd
-SHA1: 55ec810ce456b8ff97a1b08f9049470665c74a24
-SHA256: 1899ec2d93b6a23fe646a47f6306b4413d9175bb46bf2b8220200a4f17e27394
-SHA512: a4f05bf350ad0018a999b1a1ddfd1e22a9279897da9b0c1367058c67e1d43c88127ca8ce238956dbb0ba290af81aeb525be4af09f93798e91424e4388c5e6bf0
+Filename: pool/beta/wildos-help_0.1.33+r2819_amd64.deb
+Size: 27485680
+MD5sum: e5c1613e4be6bd7358f295101c4c3995
+SHA1: a82e37dae0d2d69f5edf18a0362b5c7fd8c5883a
+SHA256: 655818e26ce91e36a4ee3aa39bd7c72d47be217707fc6931c0bc999b323facfa
+SHA512: a08dd2e1847dbd48694beaa583f377ee7da650cdf31803f5b437c7f05b34e6ffdbbf53a79a5f896ba8059d36d23aa0d7fe64f57067084e76362b5fe066208f0e
 Description: Wild OS Help, and search that understands questions
  Help has every guide on this PC, and works without internet.
  The guides from help.wildos.io, in every language they are translated to,
@@ -9812,18 +9812,18 @@ Description: Wild OS Messages
 
 Package: wildos-music
 Architecture: amd64
-Version: 0.1.29+r2604
+Version: 0.1.30+r2819
 Priority: optional
 Section: sound
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 2133
+Installed-Size: 2147
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6multimedia6 (>= 6.6.1), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), libtag2 (>= 2.0), wildos-ui (>= 0.1.109), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
-Filename: pool/beta/wildos-music_0.1.29+r2604_amd64.deb
-Size: 464828
-MD5sum: cc1512a46d2a8c00a71e8138ece82ceb
-SHA1: 7d77ea012740ad4c1d704abfb7ee4757b4637059
-SHA256: c7f0aa41696a889519f5c0b982e9ec551bc4fd389aa67d871461f02bf7f70e75
-SHA512: 581d5b633707f8f1a3e905841aca16295b912c3a4c72959882a0e5444a576cdb5eea5ff7783dedc394d2935f9f19b593d91bc2e24085a29daa802fa0e71b5079
+Filename: pool/beta/wildos-music_0.1.30+r2819_amd64.deb
+Size: 467912
+MD5sum: f1b9e0ab0a356ef4e02a11073900ef8b
+SHA1: 9aa793342eb5426364e10bd699d4131b369211d9
+SHA256: 139a9b13a0ff18201dcf5cfbfec0a3f304aa68b90227b7912a183a9938a76e30
+SHA512: d5c9b05d592603176b29f165010a2804326c38efb9e87df12a1b3d032f9cd9e2648dea9bdd0bc12d59955fff174e33af83ea1a33715eafea1c03a81a351e7b2b
 Description: Wild OS Music
  Music plays the songs in the Music folder in your home folder: by song,
  album, artist or folder, with playlists, liked songs and a mini player
@@ -10685,18 +10685,18 @@ Description: Data for the Synaptics/Validity fingerprint readers in ThinkPads an
 
 Package: wildos-videos
 Architecture: amd64
-Version: 0.1.25+r2735
+Version: 0.1.26+r2819
 Priority: optional
 Section: video
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 1828
+Installed-Size: 1904
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libmpv2 (>= 0.29), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6opengl6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), wildos-ui (>= 0.1.109), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, ffmpeg
-Filename: pool/beta/wildos-videos_0.1.25+r2735_amd64.deb
-Size: 406832
-MD5sum: 6615c698a5998ac941d9f06d769e1c94
-SHA1: 495dd4c0cb46c9c3e1c5e69732383cf583ad4674
-SHA256: 492bebe64424a3b00617b38966415a934c441d4c35d7f099a1b9547c40c167bf
-SHA512: 3575747a4fb58a1d232b88470d94276a2b546117696fd3fbf6f90476e00d678a3ad751c9565982bb584f28ef2259ca71f93663ed473c20cd6677733bf6c8686f
+Filename: pool/beta/wildos-videos_0.1.26+r2819_amd64.deb
+Size: 422460
+MD5sum: 596c20abc008ffa98e77e0b14c75501c
+SHA1: 11dfddfcbd9f3822dc738d67be46482c202c75e7
+SHA256: b5238e1deb71dcb08229b68e59ee8c2a2216092597577f54675e8a64c1e3ebc4
+SHA512: 9177bd9776843f93612eae103abcb1644ded808dc48c1a5b83ca4cffcaa31bdb7f888e4a787c33b74dda218cecfc48492dadf292baab2083ccaa5ac95737e659
 Description: Wild OS Videos
  Videos plays the films and clips on your PC: chapters on the seek bar,
  subtitles from the file or a .srt beside it, a choice of audio track,
