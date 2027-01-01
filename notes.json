@@ -2,6 +2,27 @@
  "version": 1,
  "builds": [
   {
+   "build": 2777,
+   "commit": "8781821227e3c8beb9e76c58a2d6581a8bd42a2c",
+   "date": "2027-01-01T14:04:26Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "You can paste your password when Wild OS asks for it before a change",
+     "packages": [
+      "wildos-system-dialogs"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Paste a VPN's keys and password into Settings instead of typing them",
+     "packages": [
+      "wildos-settings"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2774,
    "commit": "64c8a1f45616c4776e6c5455f04648e38f17098d",
    "date": "2027-01-01T13:36:36Z",
@@ -1805,34 +1826,6 @@
      "text": "The start-up screen is no longer coarse and stretched on PCs whose firmware picks the wrong screen size",
      "packages": [
       "wildos-base",
-      "wildos-branding"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2441,
-   "commit": "cc337d66c6d4e457ae387207161c57b7351bac5d",
-   "date": "2026-12-30T09:08:57Z",
-   "items": [
-    {
-     "category": "improved",
-     "text": "The switch block looks the same size in both positions (PR 728)",
-     "packages": [
-      "wildos-ui"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "A fault in a driver no longer restarts the PC, and Wild OS never restarts by itself when something goes wrong (D777)",
-     "packages": [
-      "wildos-base"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "Switching desktops stutters less, as title bars no longer fade (#753)",
-     "packages": [
       "wildos-branding"
      ]
     }
