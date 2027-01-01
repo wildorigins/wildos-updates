@@ -2,6 +2,87 @@
  "version": 1,
  "builds": [
   {
+   "build": 2758,
+   "commit": "98fcf63c3a0e04777f108f3db1759e13de2e763d",
+   "date": "2027-01-01T10:38:20Z",
+   "items": [
+    {
+     "category": "fixed",
+     "text": "Files no longer crashes when you close it after a drag, and keeps the name you are typing (#923, #925)",
+     "packages": [
+      "wildos-files"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Capture opens every time on NVIDIA, not only the first (#931)",
+     "packages": [
+      "qt6-wayland"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Snap layouts show over Brave's maximise button too",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The search box in Help keeps the space you type between words (#919)",
+     "packages": [
+      "wildos-help"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)",
+     "packages": [
+      "wildos-ui"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "A missed backup waits until you are signed in before it starts (#928)",
+     "packages": [
+      "wildos-backup"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Waydroid and containers have internet with the firewall on (#918)",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Next in Chinese says next step instead of next song (#916)",
+     "packages": [
+      "wildos-installs",
+      "wildos-recovery",
+      "wildos-report",
+      "wildos-settings",
+      "wildos-welcome"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Finishing your setup sees a Steam you installed yourself (#926)",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Adding a Bluetooth device lists names, not rows of addresses",
+     "packages": [
+      "bluedevil"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2746,
    "commit": "70879342e01d68fce4028f5b76bf06fed7946068",
    "date": "2026-12-31T23:28:11Z",
@@ -1775,29 +1856,6 @@
      "packages": [
       "wildos-branding",
       "wildos-shell"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2426,
-   "commit": "ab5ee6771c2c46cf411836869f8b5fb095c3a657",
-   "date": "2026-12-29T23:09:25Z",
-   "items": [
-    {
-     "category": "improved",
-     "text": "Firefox, Vivaldi, Opera and Chrome come from their own makers",
-     "packages": [
-      "wildos-installer",
-      "wildos-settings",
-      "wildos-store"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "Opening a downloaded Steam package asks for Steam by name",
-     "packages": [
-      "wildos-store"
      ]
     }
    ]

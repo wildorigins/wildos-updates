@@ -1269,7 +1269,7 @@ Description: Kvantum style engine (transitional package)
 
 Package: qt6-wayland-doc-html
 Architecture: all
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: foreign
 Priority: optional
 Section: doc
@@ -1277,12 +1277,12 @@ Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 2878
 Depends: qt6-base-doc-html
-Filename: pool/beta/qt6-wayland-doc-html_6.8.2-4+wildos3_all.deb
-Size: 649124
-MD5sum: 38bededbdacbf2e6f416c8b2f696fb75
-SHA1: bc7c693a751f938f20036fa807b07887d261b1c2
-SHA256: 05651f541559d78a86daaf0d0a7a9e57edcc08fdce46df26b80462758d17b376
-SHA512: 959e167f5c85a085de2118389990e2a6ff5ebc8a5b63ec53c8c030b6a0226c3c99c2c3c1c2ee8e31ee327248a1948e8aa99ad34f98c9acabea5f0e27203b206d
+Filename: pool/beta/qt6-wayland-doc-html_6.8.2-4+wildos4_all.deb
+Size: 649024
+MD5sum: 8aaf8d0ca0bc867cc95b7eacebd803f1
+SHA1: eb7d62465b318f6983b5137c9893b295cf89806d
+SHA256: a64abfaf86694b668d4260f1aff07e5db8a13e4f328233a96a22d01eac23f5ac
+SHA512: ee2f78d3d01cc69ea5ec8a84ab07307bf1cf4fcff485a1d5522318644003bc88e9723ed76330648db238de2a4a196eaad7f1e30dcd2c66b25906a24f16edad25
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 wayland HTML documentation
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -1292,7 +1292,7 @@ Description: Qt 6 wayland HTML documentation
 
 Package: qt6-wayland-doc
 Architecture: all
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: foreign
 Priority: optional
 Section: doc
@@ -1300,12 +1300,12 @@ Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1266
 Depends: qt6-base-doc
-Filename: pool/beta/qt6-wayland-doc_6.8.2-4+wildos3_all.deb
-Size: 942880
-MD5sum: e83884f64b1f2c631c607b846236da8c
-SHA1: 121c436fc5a633f20cf30003722e6f167d80a044
-SHA256: 4ec0ac5eb5f050cf77609f9262b2177880e4c413865a1c0151127878e1f6abab
-SHA512: 1cadc499c8763780232ce3e5ab54a302119b935b1f65dca5ba3ad1441038f3ccd55f859e29bcfe5a2a863b58f93735ffcf4da543742616fcd274b17e5b9ea37d
+Filename: pool/beta/qt6-wayland-doc_6.8.2-4+wildos4_all.deb
+Size: 942848
+MD5sum: 4b5e8a9661cf0ec991e2da2a1d8e791a
+SHA1: 17f21d869891329953ac8b7f2a3c811d9b55875a
+SHA256: 0538703cb46e9454f981b8f8a688cce1caca75b6715d8ae2ee821c176697e74e
+SHA512: 1a84458e2372497a559ffc37cfea7b03c8e86d77908cea83b28e29ef8eb147055ff2e36ea90c55e70cc31bf2b3dbd3fd0e23840843184fc9e2eaf392afe3bc95
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 wayland documentation
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -1591,20 +1591,20 @@ Description: Wild OS base system
 
 Package: wildos-branding
 Architecture: all
-Version: 0.1.389+r2746
+Version: 0.1.390+r2758
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 95425
+Installed-Size: 95426
 Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.142), wildos-shell (>= 0.1.159), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.32), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth (>= 24.004.60-5+wildos2~), plymouth-label, console-setup, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
 Conflicts: plasma-welcome
-Filename: pool/beta/wildos-branding_0.1.389+r2746_all.deb
-Size: 41541508
-MD5sum: 20967f80c81d44c4cd084cd6180d09a4
-SHA1: fe956552098f4a79bb14b09a844f2a5f2bca80a1
-SHA256: 86a0d196e6c472f7e07d17ae97dba4d49d337914cf0bfb7db3181ad1b886a47b
-SHA512: 84cd68f8a65c27c5aa7663d98d3b9fdec7cf7e63fb0f034199f46f06adb4708f5cebddff76d35e8fbaf7d32e108ae7c9a91aa495b34c3adb98ba4c7bc9b722e4
+Filename: pool/beta/wildos-branding_0.1.390+r2758_all.deb
+Size: 41541752
+MD5sum: 857ece7cdea74b1830f00c73939570c3
+SHA1: d1de96ffd91c5a08838dc7108401a62015464319
+SHA256: 2883047acd663bf8c57ff2b7f58ba3bda01a2243ce22c65eb2d6785b47c0674a
+SHA512: b671e7d87b27c7e851260e09dfa34a8244d7eb02f1a1571567c09626391ad846627d98747d1459688a894d2a35fac80eaf34f7e8707e02c6914d6b0105bbd0a6
 Description: Wild OS look and feel
  The Wild OS desktop as drawn in the Wild OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -1680,7 +1680,7 @@ Description: Fluent icon theme, yellow, for Wild OS
 
 Package: wildos-fonts
 Architecture: all
-Version: 0.1.389+r2746
+Version: 0.1.390+r2758
 Multi-Arch: foreign
 Priority: optional
 Section: x11
@@ -1688,12 +1688,12 @@ Source: wildos-branding
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 311
 Depends: fontconfig
-Filename: pool/beta/wildos-fonts_0.1.389+r2746_all.deb
-Size: 131756
-MD5sum: 0b9fa7e60a2acc264e804cace9c5cc15
-SHA1: a0f69f14c3e516e73a0018982f5ed18642728949
-SHA256: e63f39b712c441fb2ccb024a6048350fb29ada7f2b2a39332bb4f1bb93482b70
-SHA512: 37feb122d742640b638713dca675379a6ef5d39fa22399ff2480d9271d973c3e5549a29be10e89d85f0fccbd5b880baf9394e913e7240d2cd7630333f85bfa5e
+Filename: pool/beta/wildos-fonts_0.1.390+r2758_all.deb
+Size: 131728
+MD5sum: 8646b8de7c62891b238e1c34e2fb80a9
+SHA1: df6308f26ecbeabec68e2989bdd3f5bc4154a655
+SHA256: 18da8c2ce7a90ff1d938f0a2e18874eb544eb68feba75aa7a83a32fce398f0a8
+SHA512: 13157324a1594741ad9a7c59ebe116eb7c0d12e3b465ffe8182637baa372ad77c6905c917f4dac70d0b97e1a1f991fef2088b4bf242dfc74cfb450612629d344
 Description: Albert Sans, the Wild OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Wild OS app, the

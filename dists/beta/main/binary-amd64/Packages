@@ -67,6 +67,35 @@ Description: framework for file search and metadata management
  .
  This package contains the runtime service and baloo control binaries.
 
+Package: bluedevil
+Architecture: amd64
+Version: 4:6.3.4-2+wildos1
+Priority: optional
+Section: net
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 2621
+Depends: bluez (>= 5), bluez-obexd, plasma-desktoptheme, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, qml6-module-org-kde-kquickcontrolsaddons, qml6-module-org-kde-ksvg, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, kio6, libc6 (>= 2.34), libkf6bluezqt6 (>= 6.10.0~), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6coreaddons6 (>= 6.10.0~), libkf6dbusaddons6 (>= 6.10.0~), libkf6i18n6 (>= 6.10.0~), libkf6jobwidgets6 (>= 6.10.0~), libkf6kcmutilscore6 (>= 6.10.0~), libkf6kcmutilsquick6 (>= 6.10.0~), libkf6kiocore6 (>= 6.10.0~), libkf6kiofilewidgets6 (>= 6.10.0~), libkf6kiogui6 (>= 6.10.0~), libkf6notifications6 (>= 6.10.0~), libkf6service-bin, libkf6service6 (>= 6.10.0~), libkf6widgetsaddons6 (>= 6.10.0~), libkf6windowsystem6 (>= 6.10.0~), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7.0~), libqt6qml6 (>= 6.7.0~), libqt6widgets6 (>= 6.7.0~), libstdc++6 (>= 5)
+Recommends: libspa-0.2-bluetooth | pulseaudio-module-bluetooth, systemsettings
+Filename: pool/beta/bluedevil_6.3.4-2+wildos1_amd64.deb
+Size: 554528
+MD5sum: e000aca3094d9755e29d9a2c734a3166
+SHA1: 81fb9893892b9544fc4e1b4b4ffa987d3f43c4b5
+SHA256: 0fe82b192897f112dbd29c93dbc1b33a740753f57749d8e67b404540f7f51cc3
+SHA512: 82450529d97923378d45f7aef7cba748b144ebf85195ae790140d6e257d5462aaca9b40dcfb1e97aa069c9daa63cb5efa15bcc169882845fcbb5bfc477db0585
+Homepage: https://invent.kde.org/plasma/bluedevil
+Description: KDE Bluetooth stack
+ BlueDevil is a set of components which integrate Bluetooth in KDE.
+ It contains:
+  * A KDE Control Module (KCM) to configure all the Bluetooth-related options.
+  * Integration with the KDE input/output system (KIO), which allows you to
+    discover and explore Bluetooth devices from your favorite file browser.
+  * A wizard to pair your devices and connect directly to services they offer,
+    such as input (mouse, keyboard, Wiimote) and audio (headsets, phones).
+  * A system tray application from where all BlueDevil actions can be done
+    (disconnect devices, send files, configure, etc).
+  * A daemon which listens to incoming requests, for example to receive files
+    or to introduce a requested PIN.
+
 Package: calamares
 Architecture: amd64
 Version: 3.3.14-1+wildos13
@@ -4815,7 +4844,7 @@ Description: Qt 6 test module
 
 Package: libqt6waylandclient6
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -4824,12 +4853,12 @@ Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1309
 Provides: qt6-waylandclient-private-abi (= 6.8.2)
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libstdc++6 (>= 12), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.8.1), libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.8.2)
-Filename: pool/beta/libqt6waylandclient6_6.8.2-4+wildos3_amd64.deb
-Size: 275736
-MD5sum: e08d8f77dec684e89429ed41079d87b3
-SHA1: f26f57afbf3bb107fabed4f807c2fadc100617d3
-SHA256: c6a6007b1aaf9980283ef47cfa66647cca44ebb2bc7cd6d59f84fac7c28e0899
-SHA512: 46083097355ea1b733ae217376ed06bf35aa24d9f9dc9020ed40e1c94b05d1f8e2294792d33ab1d2295df3ca1d8afba01559be38185ced64be031123a8be1b16
+Filename: pool/beta/libqt6waylandclient6_6.8.2-4+wildos4_amd64.deb
+Size: 274500
+MD5sum: aaf7ed367d18e1a47563621c479c0175
+SHA1: f15d8f45f7994729a395240d44062350c0f83654
+SHA256: 3e5d2b3522a2dde2d5c9e75de77590d55e356f77937289b372a13364ab0d8c38
+SHA512: 4d1df599c890c44421ca1532e5948e1f6daf87853b35097c2088ef2533bf540db85ac4eea74ef245d62af5754bf6f22e4b72213e93af3642e09ff8718dea9ca0
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland Client library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -4841,7 +4870,7 @@ Description: Qt 6 Wayland Client library
 
 Package: libqt6waylandcompositor6
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -4850,12 +4879,12 @@ Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 2368
 Provides: qt6-waylandcompositor-private-abi (= 6.8.2)
 Depends: libc6 (>= 2.14), libopengl0, libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6opengl6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.8.2+dfsg~), libqt6quick6 (>= 6.8.2+dfsg~), libstdc++6 (>= 12), libwayland-server0 (>= 1.9.91), libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
-Filename: pool/beta/libqt6waylandcompositor6_6.8.2-4+wildos3_amd64.deb
-Size: 432360
-MD5sum: 2d1667a4537ea57ce6203f4d60b58923
-SHA1: 7d5eb35514f0ba713ac7be8df22a4ed15b28daf0
-SHA256: b3a591852143528f54754e549abae3dd6d736852b2d0ad35585876c64d61038b
-SHA512: 14ac7ced0ad1976f1c115b21b1fcec1329e36b5923dd826457c6b9ca6cba17e3fcdb06c4ab92f45d8cf2dabada948a1c7f0ee148269aab9f263e7c156c943f9c
+Filename: pool/beta/libqt6waylandcompositor6_6.8.2-4+wildos4_amd64.deb
+Size: 432380
+MD5sum: 13206f05b436f651cccee298adba067e
+SHA1: e8f37a0593bd94592f3b2a9d019a7586fe45cf99
+SHA256: b42a0501ca3cf76c2a7f71e90298bcdfe395b0fe7307b2ce69d545f502e666f0
+SHA512: 069052f06d4aaa7e2a9cc1baa25d58be86acd8dc99a2c11f2fcde0b2935130066035fc9ee064dc50a416a9bf5b645944c1a45229aff873207d49de28216934c1
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland Compositor library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -4867,7 +4896,7 @@ Description: Qt 6 Wayland Compositor library
 
 Package: libqt6waylandcompositoriviapplication6
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -4875,12 +4904,12 @@ Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 65
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.8.2+dfsg~), libqt6waylandcompositor6 (>= 6.6.0), libstdc++6 (>= 5)
-Filename: pool/beta/libqt6waylandcompositoriviapplication6_6.8.2-4+wildos3_amd64.deb
-Size: 15840
-MD5sum: 7385924bf3f95ad4b2afa8fd6d60df22
-SHA1: 0056797e0cd54177d60c3a99e91358d3aace90f5
-SHA256: aac539957671e5601a287c58c65eb3fe0b829caa7197e3293c69bb301164990b
-SHA512: 06634c147a95aefaf776d0c811a8092eb69b2530d8ed362c5fea628ee61d7b0b61ab088532c6da372f86a096fc4e6c3a0853b8df8372a76d829199577ac84622
+Filename: pool/beta/libqt6waylandcompositoriviapplication6_6.8.2-4+wildos4_amd64.deb
+Size: 15848
+MD5sum: 4a09bc70ac2efd9a376124b13bf85757
+SHA1: 661a7cae889d74aed94ceee2202cc94aa053d986
+SHA256: 0dcb59d1b62c2b82a91b58efbae7aabcb46aa9c07a94086ee2bdd41a732384fd
+SHA512: 1e261ce1685e802c00ae2075ec7c2ee407dcd98720c1498b7d7a36c578946c639cbf4b700e4b4bfc0ca430dc6de0c4ad8770014e46485c8168d8437a728c5ba5
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland Compositor Ivi Application library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -4892,7 +4921,7 @@ Description: Qt 6 Wayland Compositor Ivi Application library
 
 Package: libqt6waylandcompositorpresentationtime6
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -4900,12 +4929,12 @@ Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 64
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.8.2+dfsg~), libqt6waylandcompositor6 (>= 6.6.0), libstdc++6 (>= 5), qt6-waylandcompositor-private-abi (= 6.8.2)
-Filename: pool/beta/libqt6waylandcompositorpresentationtime6_6.8.2-4+wildos3_amd64.deb
-Size: 14976
-MD5sum: b5df1adff53acaf7ec85159970927280
-SHA1: 2994e66e8dbb4f2904eeabc0dff95b4bc82195c6
-SHA256: 51ebc22d5ebf31eff0a18dfcb1a2162c92221cd7bb5d93f7708ed8a33c76ff36
-SHA512: fde7fb61cbd9a391ba98408845d79bd1b8ad0c8d2b39954ac5704a5f10e8948294062f717d92cff549c9a3e94cd6a04a8931d27027358c165c2ecdbde42184b2
+Filename: pool/beta/libqt6waylandcompositorpresentationtime6_6.8.2-4+wildos4_amd64.deb
+Size: 15008
+MD5sum: 691b0cd977974e977f683cc1c8a88ce9
+SHA1: 14a9b0fcde6868a53f7bbc5406f3b03af51c28f7
+SHA256: 5dc2e51f13fe9c75e98bbd77ba24a575108d145d126c6674ea88e624edf64f76
+SHA512: a4c1b3b948670887438a3754aca2934b0636798faeb3f40a42785f45270be1ecc3772206bb11a02b4f145984550c9f211fe83da98c44ff5e07ad1ad392d89ee7
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland Compositor Presentation Time library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -4917,7 +4946,7 @@ Description: Qt 6 Wayland Compositor Presentation Time library
 
 Package: libqt6waylandcompositorwlshell6
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -4925,12 +4954,12 @@ Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 64
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.8.2+dfsg~), libqt6waylandcompositor6 (>= 6.6.0), libstdc++6 (>= 5)
-Filename: pool/beta/libqt6waylandcompositorwlshell6_6.8.2-4+wildos3_amd64.deb
-Size: 15328
-MD5sum: 5e31c71ecaf982f4b066db96e6f41082
-SHA1: dadfffc769d4704c63a616e289a9bb370e0eae17
-SHA256: aba90389dc3234dce35b64284adb0d688bf228089898fbfafbb1489c7b2d6665
-SHA512: 721633b324e91abec3df473ab300de5be30f8c0f4ce32c1443d6098e375ac3b349c77b25dfccd198591cb5da9ce7751bff4a73751f92a4f3f0e576dc34687c0e
+Filename: pool/beta/libqt6waylandcompositorwlshell6_6.8.2-4+wildos4_amd64.deb
+Size: 15344
+MD5sum: 75e6ae757e480f6acbdbc2c67c2c631e
+SHA1: 74e7ac0f7ae46f4a426cc5a652a4b69a21bc55ac
+SHA256: 0280da46387009243f7ec8f679d1f3233c6f7d9a3dab95dc6813148b8f5060ba
+SHA512: 63b984d9814cc4e619fbbd2dcffe69a9549620cc0bd8ff7670b5d789b55b89c2bf89658dea1223dd1cf487423484a25ff64c38ea7586949022e57918e384ee00
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland Compositor WlShell library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -4942,7 +4971,7 @@ Description: Qt 6 Wayland Compositor WlShell library
 
 Package: libqt6waylandcompositorxdgshell6
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -4950,12 +4979,12 @@ Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 100
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.8.2+dfsg~), libqt6waylandcompositor6 (>= 6.6.0), libstdc++6 (>= 5)
-Filename: pool/beta/libqt6waylandcompositorxdgshell6_6.8.2-4+wildos3_amd64.deb
-Size: 20768
-MD5sum: 7678a54ff49c62ee6100a23faf9bf983
-SHA1: 79b2a6ef7508cb1faebf9e2e6c6dfca356882869
-SHA256: 4c04e299b25f1c8e15fbe7956342697a650def6c1b0e7d5398005815137b6159
-SHA512: aa94a4196b44f60b5a88cd9ae5970feda45f3a17fb328dfb1e69077c9d39568a0589d8c290f3ec0a615d03787aef627af4cad6128a319ccd2ac0f22eec404682
+Filename: pool/beta/libqt6waylandcompositorxdgshell6_6.8.2-4+wildos4_amd64.deb
+Size: 20776
+MD5sum: b8bdbd0cc5d8cf989961272437108dea
+SHA1: b4f5962dc134ef38acd367dbb3a1d19941931569
+SHA256: 4a318061ca8ec6487d965baeee2de0a89a74077eeaba7e7e3023fde51b37669f
+SHA512: 1f765e8a304ab299dbf19ded8064995155451af71b84e5733756ec7cea8f7b592939c2f870731cd1280f5bdfa29bdb8f26eda4993f157c510e7b586d41bed746
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland Compositor XdgShell library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -4992,20 +5021,20 @@ Description: Qt 6 widgets module
 
 Package: libqt6wlshellintegration6
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 213
-Depends: libqt6waylandclient6 (= 6.8.2-4+wildos3), libc6 (>= 2.4), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libstdc++6 (>= 5), libwayland-client0 (>= 1.20.0), qt6-base-private-abi (= 6.8.2), qt6-waylandclient-private-abi (= 6.8.2)
-Filename: pool/beta/libqt6wlshellintegration6_6.8.2-4+wildos3_amd64.deb
-Size: 39604
-MD5sum: d047790b7e1e48bf51b2ad6efcf46e26
-SHA1: f34e6c0a2f4db21d3d9025b076f45335c82f294a
-SHA256: 2fd01ea3c7ef5abc667dba8cad5b2be3fabd2548a5e7183af4d95234d29d8304
-SHA512: e26468ec9543f1d784b4ef9cf93eda20b79a796e1fdd18d9d488f24185cb0e3d2b95313b55ba480ff1ec1ffc002cffcd4998f6f13f32d959b3d55fe6bc528626
+Depends: libqt6waylandclient6 (= 6.8.2-4+wildos4), libc6 (>= 2.4), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libstdc++6 (>= 5), libwayland-client0 (>= 1.20.0), qt6-base-private-abi (= 6.8.2), qt6-waylandclient-private-abi (= 6.8.2)
+Filename: pool/beta/libqt6wlshellintegration6_6.8.2-4+wildos4_amd64.deb
+Size: 39824
+MD5sum: 7ecb16eec3f55b3c4ab13e80993c7003
+SHA1: f43fa0b806fb948d52d47145fa0af07cae691f34
+SHA256: 7813dc611fe0a341ac1cc1375de41dbb282e801a79d1d94e0708c06dc7668b49
+SHA512: d2829164458b34101402ca57988909e2fe5ea6314d42e0d0f55b0801e8552bfb6c5a2a0d5c60769158112877fafa248914a056c5e50ee6af969500e0855001e8
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland ShellIntegration library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -7718,7 +7747,7 @@ Description: Qt 6 Quick Test QML module
 
 Package: qml6-module-qtwayland-client-texturesharing
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -7726,12 +7755,12 @@ Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 91
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6opengl6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.8.2+dfsg~), libqt6quick6 (>= 6.8.2+dfsg~), libqt6waylandclient6 (>= 6.6.0), libstdc++6 (>= 5), libwayland-client0 (>= 1.20.0), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2), qt6-waylandclient-private-abi (= 6.8.2)
-Filename: pool/beta/qml6-module-qtwayland-client-texturesharing_6.8.2-4+wildos3_amd64.deb
-Size: 25076
-MD5sum: d8226f1f47bebe2ffee602e80c1108b5
-SHA1: e5eca18cbacc461ca1654f843e747a38994f75c5
-SHA256: 9dfce7aac45e52bfef816b81392dbaefc6d4103924c6e7e49dbc7c5b9e377f05
-SHA512: 2184f07afb36afcb0374680d4af00121e258c61406d820ed6142a3d767a66b73d8cacf2b939d51e400b5814c56ff36c593523cb0b4ff958199e1a7c1b0a4e238
+Filename: pool/beta/qml6-module-qtwayland-client-texturesharing_6.8.2-4+wildos4_amd64.deb
+Size: 25008
+MD5sum: df0afa56a78235312c1f2ad6b80f6d31
+SHA1: 4f01aee64dfe73d19999349c9e079502f25439a3
+SHA256: 8c611e6ac5558ff8a055e9989888e2f27a829e33797603727852a133fc2e150a
+SHA512: 12ad716e201784e9933721f54c4a4b3073d42fe57d0a8b014ccecc03def3db98e4f04e8620b6bc29140aa64c4c7cdc03bedf5a05948b4d2a3840cc82a6704630
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland Shared Texture Provider QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -7742,7 +7771,7 @@ Description: Qt 6 Wayland Shared Texture Provider QML module
 
 Package: qml6-module-qtwayland-compositor
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -7750,12 +7779,12 @@ Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 449
 Depends: qml6-module-qtquick, libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.8.2+dfsg~), libqt6quick6 (>= 6.8.2+dfsg~), libqt6waylandcompositor6 (>= 6.6.0), libqt6waylandcompositoriviapplication6 (>= 6.8.2), libqt6waylandcompositorpresentationtime6 (>= 6.8.2), libqt6waylandcompositorwlshell6 (>= 6.8.2), libqt6waylandcompositorxdgshell6 (>= 6.8.2), libstdc++6 (>= 12), libwayland-server0 (>= 1.8.0), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2), qt6-waylandcompositor-private-abi (= 6.8.2)
-Filename: pool/beta/qml6-module-qtwayland-compositor_6.8.2-4+wildos3_amd64.deb
-Size: 69632
-MD5sum: 7573d6f158bea6aa852877856ab47952
-SHA1: 8e1ea33a411ed14b5e704c29adfd6baf87927002
-SHA256: 4d20af74a491a00964837ad6a2298a74f1f900ce6e562dd980efc3d2ef55cb9b
-SHA512: baabb71303b0e6143f48ddd9a1c54609f3f470f5b93fc4dfce08f42a0484e6f8bcdecae864a2275ac43f246053acf7bf7ff9d7fa488584e2c75908e89a9fb626
+Filename: pool/beta/qml6-module-qtwayland-compositor_6.8.2-4+wildos4_amd64.deb
+Size: 69568
+MD5sum: 55486710451229a8f3623958e1501971
+SHA1: 1e45ac14de0f6f80ae0cacf0c3b8585a58cd3115
+SHA256: 6ca7e2eadd1cc9cfd32ad6371458118a07daa66f1088b125444bd5db176e8dd3
+SHA512: 90cbb1942807c13d42cd299a679a51a941ea23c3a19e2c9a77d1a44aa4cbd2952c38d7c4af0c9ff344737ad3086e4fcc357b55a7da24cba7662a0ebb82b529d0
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland Compositor QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -8364,7 +8393,7 @@ Description: Kvantum style engine (transitional package)
 
 Package: qt6-wayland-dev-tools
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: foreign
 Priority: optional
 Section: devel
@@ -8372,12 +8401,12 @@ Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 94
 Depends: libc6 (>= 2.34), libqt6core6t64 (>= 6.8.2+dfsg~), libstdc++6 (>= 12)
-Filename: pool/beta/qt6-wayland-dev-tools_6.8.2-4+wildos3_amd64.deb
-Size: 29964
-MD5sum: 858fcc4dc4668f8237f0cf0d22265bb9
-SHA1: e8cf3d4d03d1b29424ce3a3ca603f65f3b2d4f54
-SHA256: d157fc7c69cda5dd2800323161aa3b318968064637200ba69f27e7283da0b48a
-SHA512: 677cf0c2a8ce1aadd73ba100c2e108cd817340c8f93b7d516eed6ad15e2ec54beb8158fe84ff87da953134043dcfcdd4c6a1c2773c9cb034d9af62b1b369766a
+Filename: pool/beta/qt6-wayland-dev-tools_6.8.2-4+wildos4_amd64.deb
+Size: 29984
+MD5sum: 7cc64e101566c9ad7fcb03e3fbc1d8f0
+SHA1: 4a72eb96e32df3dfc7bd189105223a7515901c1f
+SHA256: 406b670972587a39be3163d4f2eb0e23d2be33dc7304e226bb63dabee1efd9cf
+SHA512: 040fcf35637027aa67545279010e35ab364d4a155d4a21bdc21546d8d36b275729feac030f0679a56731d1900f23f9da523db0c302bbf0816ec6ddfed3147370
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland developer tools
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -8390,20 +8419,20 @@ Description: Qt 6 Wayland developer tools
 
 Package: qt6-wayland-dev
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1568
-Depends: libqt6waylandclient6 (= 6.8.2-4+wildos3), libqt6waylandcompositor6 (= 6.8.2-4+wildos3), libqt6waylandcompositoriviapplication6 (= 6.8.2-4+wildos3), libqt6waylandcompositorpresentationtime6 (= 6.8.2-4+wildos3), libqt6waylandcompositorwlshell6 (= 6.8.2-4+wildos3), libqt6waylandcompositorxdgshell6 (= 6.8.2-4+wildos3), libqt6wlshellintegration6 (= 6.8.2-4+wildos3), libwayland-dev, qml6-module-qtwayland-client-texturesharing (= 6.8.2-4+wildos3), qml6-module-qtwayland-compositor (= 6.8.2-4+wildos3), qt6-wayland-dev-tools (= 6.8.2-4+wildos3)
-Filename: pool/beta/qt6-wayland-dev_6.8.2-4+wildos3_amd64.deb
-Size: 84352
-MD5sum: 35f7e94e418b7695071d0f12fce9c5a8
-SHA1: 054aa97b16d82f365f220dc63156ec3175f71d70
-SHA256: bcab04851fe910b16dd71b5ec8178e3f13db840a3941aed64a631342b43cee09
-SHA512: 3037186ae75de9f6db6f11b309f6c91e30c84bf11c442524b3f869fd0cd9c3d520b4637922599246466f1e02dc121621bce58f5c5bc2c4765b608457cfe594cf
+Depends: libqt6waylandclient6 (= 6.8.2-4+wildos4), libqt6waylandcompositor6 (= 6.8.2-4+wildos4), libqt6waylandcompositoriviapplication6 (= 6.8.2-4+wildos4), libqt6waylandcompositorpresentationtime6 (= 6.8.2-4+wildos4), libqt6waylandcompositorwlshell6 (= 6.8.2-4+wildos4), libqt6waylandcompositorxdgshell6 (= 6.8.2-4+wildos4), libqt6wlshellintegration6 (= 6.8.2-4+wildos4), libwayland-dev, qml6-module-qtwayland-client-texturesharing (= 6.8.2-4+wildos4), qml6-module-qtwayland-compositor (= 6.8.2-4+wildos4), qt6-wayland-dev-tools (= 6.8.2-4+wildos4)
+Filename: pool/beta/qt6-wayland-dev_6.8.2-4+wildos4_amd64.deb
+Size: 84328
+MD5sum: 818727583d02da2d84f81bbb1f73baaf
+SHA1: b926403a8d3ac220e2283c635c7a45e9df50f176
+SHA256: 960ef1f460caae7d5e34eabe6390b7200f0f4ce676f5775e9a9ac4470ac7c5f9
+SHA512: a3c2f1a103b29d6c0d9d478aca05fa5c0973f1b45a2c0770c1dca2871339374c7bb3c757310b21976cfaf5c0b9e357bcc7a1ceb8a32ba0ca56a019c99b937d22
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland - development files
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -8416,7 +8445,7 @@ Description: Qt 6 Wayland - development files
 
 Package: qt6-wayland-doc-html
 Architecture: all
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: foreign
 Priority: optional
 Section: doc
@@ -8424,12 +8453,12 @@ Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 2878
 Depends: qt6-base-doc-html
-Filename: pool/beta/qt6-wayland-doc-html_6.8.2-4+wildos3_all.deb
-Size: 649124
-MD5sum: 38bededbdacbf2e6f416c8b2f696fb75
-SHA1: bc7c693a751f938f20036fa807b07887d261b1c2
-SHA256: 05651f541559d78a86daaf0d0a7a9e57edcc08fdce46df26b80462758d17b376
-SHA512: 959e167f5c85a085de2118389990e2a6ff5ebc8a5b63ec53c8c030b6a0226c3c99c2c3c1c2ee8e31ee327248a1948e8aa99ad34f98c9acabea5f0e27203b206d
+Filename: pool/beta/qt6-wayland-doc-html_6.8.2-4+wildos4_all.deb
+Size: 649024
+MD5sum: 8aaf8d0ca0bc867cc95b7eacebd803f1
+SHA1: eb7d62465b318f6983b5137c9893b295cf89806d
+SHA256: a64abfaf86694b668d4260f1aff07e5db8a13e4f328233a96a22d01eac23f5ac
+SHA512: ee2f78d3d01cc69ea5ec8a84ab07307bf1cf4fcff485a1d5522318644003bc88e9723ed76330648db238de2a4a196eaad7f1e30dcd2c66b25906a24f16edad25
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 wayland HTML documentation
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -8439,7 +8468,7 @@ Description: Qt 6 wayland HTML documentation
 
 Package: qt6-wayland-doc
 Architecture: all
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: foreign
 Priority: optional
 Section: doc
@@ -8447,12 +8476,12 @@ Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1266
 Depends: qt6-base-doc
-Filename: pool/beta/qt6-wayland-doc_6.8.2-4+wildos3_all.deb
-Size: 942880
-MD5sum: e83884f64b1f2c631c607b846236da8c
-SHA1: 121c436fc5a633f20cf30003722e6f167d80a044
-SHA256: 4ec0ac5eb5f050cf77609f9262b2177880e4c413865a1c0151127878e1f6abab
-SHA512: 1cadc499c8763780232ce3e5ab54a302119b935b1f65dca5ba3ad1441038f3ccd55f859e29bcfe5a2a863b58f93735ffcf4da543742616fcd274b17e5b9ea37d
+Filename: pool/beta/qt6-wayland-doc_6.8.2-4+wildos4_all.deb
+Size: 942848
+MD5sum: 4b5e8a9661cf0ec991e2da2a1d8e791a
+SHA1: 17f21d869891329953ac8b7f2a3c811d9b55875a
+SHA256: 0538703cb46e9454f981b8f8a688cce1caca75b6715d8ae2ee821c176697e74e
+SHA512: 1a84458e2372497a559ffc37cfea7b03c8e86d77908cea83b28e29ef8eb147055ff2e36ea90c55e70cc31bf2b3dbd3fd0e23840843184fc9e2eaf392afe3bc95
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 wayland documentation
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -8462,7 +8491,7 @@ Description: Qt 6 wayland documentation
 
 Package: qt6-wayland-examples
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: same
 Priority: optional
 Section: misc
@@ -8470,12 +8499,12 @@ Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 554
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6opengl6 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.8.2+dfsg~), libqt6waylandclient6 (>= 6.6.0), libqt6waylandcompositor6 (>= 6.8.2), libstdc++6 (>= 5), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.8.0), qt6-base-private-abi (= 6.8.2), qt6-waylandclient-private-abi (= 6.8.2)
-Filename: pool/beta/qt6-wayland-examples_6.8.2-4+wildos3_amd64.deb
-Size: 113896
-MD5sum: efc9b379c3f2f420e835ceaea65194fe
-SHA1: 41851e0fc370152817c4064bac594d4f5a0300f3
-SHA256: 25a2e555c81fcc11b44bf711f2775c60254f25d32cac017b5efc7ba0ef32cf4f
-SHA512: 0ca7afc0a758ccfb7d98ebb061976f07c97c2c1d7b2cfc03cffd6d54f546ff6c0748d625dec51a1dc0abcb16b0c3e1f9537033fa113601f4ca3cc2eb3666c666
+Filename: pool/beta/qt6-wayland-examples_6.8.2-4+wildos4_amd64.deb
+Size: 113780
+MD5sum: 5fb95dd509a9b682e1d99b5dce05b48a
+SHA1: a71c56255183c220ec04118ab22d359125113e42
+SHA256: 081e9becca7119bc70e23c5f24b1d6b9c13754db361e6423c1e1cb0a3cb0f2c5
+SHA512: 148910e9d29f15936872a9d6291e512a3962581e8aae4c89de8bd15575f3923832e88fab0a7fb620a84eda3afa0ea25325da5f222b050811c6b13b78253bbced
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 wayland examples
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -8485,22 +8514,22 @@ Description: Qt 6 wayland examples
 
 Package: qt6-wayland-private-dev
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: qt6-wayland
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 2204
-Depends: qt6-wayland-dev (= 6.8.2-4+wildos3)
+Depends: qt6-wayland-dev (= 6.8.2-4+wildos4)
 Breaks: qt6-wayland-dev (<< 6.4.2-4)
 Replaces: qt6-wayland-dev (<< 6.4.2-4)
-Filename: pool/beta/qt6-wayland-private-dev_6.8.2-4+wildos3_amd64.deb
-Size: 189004
-MD5sum: e069543eae8d8d40ad87325eec39a350
-SHA1: 785507f4bd6d3fe8359cd3ca5ee9afa839c24068
-SHA256: 0971bf9a457742d46a1307ad8314d5d1cd2fe024415c3b06d873f908591defc6
-SHA512: c7f1ae335496f974736f74c2fc89e4bb56a5cdc42e31cd5039ddc3cd9ebd61be66cfc9c379a9ebf4d0de748819186cda4a79f9709bad2bdcc755aee9b66a730b
+Filename: pool/beta/qt6-wayland-private-dev_6.8.2-4+wildos4_amd64.deb
+Size: 188948
+MD5sum: d7059bb1659f5b7363e74b3c56826aee
+SHA1: 81e3168fe945d4bfd7133115a7ff2cb5c8024f0d
+SHA256: 6a90f5b18fe656633f230eb4e999469d3464b68dccf540ad0dd1257d7908027e
+SHA512: 591e6ec958379f9c7c9f0b974045b526ff5e26026959dc5769b4a622679847128c934bd0781e6c23191dbe2ce4869551a461ce8be939fac1295a424e702d862c
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland - private development files
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -8515,7 +8544,7 @@ Description: Qt 6 Wayland - private development files
 
 Package: qt6-wayland
 Architecture: amd64
-Version: 6.8.2-4+wildos3
+Version: 6.8.2-4+wildos4
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -8524,12 +8553,12 @@ Installed-Size: 1023
 Depends: libc6 (>= 2.34), libegl1, libopengl0, libqt6core6t64 (>= 6.8.2+dfsg~), libqt6dbus6 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6opengl6 (>= 6.8.2+dfsg~), libqt6svg6 (>= 6.8.2~), libqt6waylandclient6 (>= 6.6.0), libqt6waylandcompositor6 (>= 6.6.0), libqt6wlshellintegration6 (>= 6.6.0), libstdc++6 (>= 12), libwayland-client0 (>= 1.20.0), libwayland-egl1 (>= 1.15.0), libwayland-server0 (>= 1.8.0), qt6-base-private-abi (= 6.8.2), qt6-waylandclient-private-abi (= 6.8.2), qt6-waylandcompositor-private-abi (= 6.8.2)
 Breaks: libqt6waylandeglclienthwintegration6, libqt6waylandeglcompositorhwintegration6
 Replaces: libqt6waylandeglclienthwintegration6, libqt6waylandeglcompositorhwintegration6
-Filename: pool/beta/qt6-wayland_6.8.2-4+wildos3_amd64.deb
-Size: 178608
-MD5sum: 133200af4682f7713521a5ad691232df
-SHA1: 6bb1a34ef6c6c6ec2e23cf5f3558b4dffe432255
-SHA256: 81ca9736af48aabdf418fd7191a22fb4dfb09ccbf6b3a5297aa8c60983d71d61
-SHA512: 7fa5a3de88ae192eb9e2072582f8f1ca68c008d823ac5a3f731d2e227ad675b63d3be7cff9e3d7275cd436ca18a1c0791dc647e897c1be2211e88f15c80b5fee
+Filename: pool/beta/qt6-wayland_6.8.2-4+wildos4_amd64.deb
+Size: 178724
+MD5sum: aa08914e9bf100acb2b6ee1d59333d02
+SHA1: 4a5ab2de5fc10e54014661d2d87c6be87f109c74
+SHA256: c9dc94c028075c92bc7e6e5dced4087aa17f610edd8bb1c095066d41f256df4c
+SHA512: a86f384cb67a6fddb553e68881219808cc028e7ae407646daff95ad64b39ec2a33906ab041d3506b7965b8b635c9592e15834e5c19a7bd9383359f73a045c53f
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland platform plugin
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -9068,18 +9097,18 @@ Description: Driver for the speaker amplifiers in Lenovo Legion Pro 7 laptops
 
 Package: wildos-backup
 Architecture: amd64
-Version: 0.1.29+r2589
+Version: 0.1.30+r2758
 Priority: optional
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 3372
+Installed-Size: 3384
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6dbusaddons6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), init-system-helpers (>= 1.52), restic, udisks2, pkexec, wildos-ui (>= 0.1.134), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, qt6-svg-plugins
-Filename: pool/beta/wildos-backup_0.1.29+r2589_amd64.deb
-Size: 630964
-MD5sum: 825ce0899b5ece8417eb655800cde3dd
-SHA1: 5047281170d39615046b872fc8512ee0586b4289
-SHA256: 53b5a257ae425aa024eedf845811ca69d2dd05fc722db96d3549a948a6ee8fc8
-SHA512: 604e8ba20de88e43747342ac0d129ac707630379f5e8c58219adb829ffc6543286c020243180ff0826a82c930614acdd47f138b311f9a74888eeb30bc629a6a8
+Filename: pool/beta/wildos-backup_0.1.30+r2758_amd64.deb
+Size: 632244
+MD5sum: ec4d404308e9d9057d694b8c59fdd5e6
+SHA1: 96a22054728c20338aeeb0b1992af3d6ae65e07d
+SHA256: bdb76722d742c4f444e48e903d345c10f1dd47f72c03580116e69a1e6eaa6686
+SHA512: 4c89578ee6d8e93ff3a547bd73eaa536a4628983e2020ddc8b1b513290d6f9d807e569b17a3aff503a82e4ae4655e1039d73c8a67b528c33d3fcbcc72772af34
 Description: Wild OS Backup
  Backup keeps encrypted copies of your files on your own external drive,
  with restic. Every day at a time you choose it backs up your home
@@ -9112,20 +9141,20 @@ Description: Wild OS base system
 
 Package: wildos-branding
 Architecture: all
-Version: 0.1.389+r2746
+Version: 0.1.390+r2758
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 95425
+Installed-Size: 95426
 Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.142), wildos-shell (>= 0.1.159), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.32), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth (>= 24.004.60-5+wildos2~), plymouth-label, console-setup, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
 Conflicts: plasma-welcome
-Filename: pool/beta/wildos-branding_0.1.389+r2746_all.deb
-Size: 41541508
-MD5sum: 20967f80c81d44c4cd084cd6180d09a4
-SHA1: fe956552098f4a79bb14b09a844f2a5f2bca80a1
-SHA256: 86a0d196e6c472f7e07d17ae97dba4d49d337914cf0bfb7db3181ad1b886a47b
-SHA512: 84cd68f8a65c27c5aa7663d98d3b9fdec7cf7e63fb0f034199f46f06adb4708f5cebddff76d35e8fbaf7d32e108ae7c9a91aa495b34c3adb98ba4c7bc9b722e4
+Filename: pool/beta/wildos-branding_0.1.390+r2758_all.deb
+Size: 41541752
+MD5sum: 857ece7cdea74b1830f00c73939570c3
+SHA1: d1de96ffd91c5a08838dc7108401a62015464319
+SHA256: 2883047acd663bf8c57ff2b7f58ba3bda01a2243ce22c65eb2d6785b47c0674a
+SHA512: b671e7d87b27c7e851260e09dfa34a8244d7eb02f1a1571567c09626391ad846627d98747d1459688a894d2a35fac80eaf34f7e8707e02c6914d6b0105bbd0a6
 Description: Wild OS look and feel
  The Wild OS desktop as drawn in the Wild OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -9372,19 +9401,19 @@ Description: Compares a program with known malware before it first opens
 
 Package: wildos-files
 Architecture: amd64
-Version: 0.1.119+r2653
+Version: 0.1.120+r2758
 Priority: optional
 Section: utils
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 11314
 Depends: kio6, libarchive13t64 (>= 3.4.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6archive6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.3.0), libkf6i18n6 (>= 6.0.0), libkf6kiocore6 (>= 6.6.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6purpose-bin, libkf6purpose6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libseccomp2 (>= 1.0.1), libstdc++6 (>= 14), bubblewrap, cifs-utils, dbus-daemon, dosfstools, e2fsprogs, exfatprogs, fuse3, fonts-jetbrains-mono, kio-admin, kio-audiocd, libimage-exiftool-perl, ntfs-3g, openssl, python3, python3-mutagen, qml6-module-qtcore, qml6-module-qtmultimedia, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-pdf, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, qt6-image-formats-plugins, qt6-svg-plugins, qpdf, rclone (>= 1.62), udisks2, wildos-ui (>= 0.1.109)
 Recommends: wildos-recovery (>= 0.1.18), wildos-backup (>= 0.1.15), kio-extras, xdg-utils, wildos-branding, osslsigncode
-Filename: pool/beta/wildos-files_0.1.119+r2653_amd64.deb
-Size: 2323252
-MD5sum: bf9e36e4d3252e5a0c63fb7228368d62
-SHA1: 103ba2ccae05c473993f6fefe339102806796c13
-SHA256: 74dabb6e20e43f93e7ff5808ed9e12cf149264c219b8e4864267adf4a343c049
-SHA512: f5ba51203ef7be2c1abc99e164c8d10817e8a8227d550bf5b6a3188f93b31a0e42cef2d500b1090785c18d5af2791019cd25f5bfab8247ef7bc9d58e609d643c
+Filename: pool/beta/wildos-files_0.1.120+r2758_amd64.deb
+Size: 2323432
+MD5sum: c0df733f0dbe1e98b84d9187bb6b516a
+SHA1: de7d860b38c9e0649ea2c9ca951ba986529d2788
+SHA256: 69ccee9ee709a54afb8859c70a006d5888ada5abb7393fe9242ed3dc01d0bf09
+SHA512: 52541f3189ddc989b087c3507763cac4a917d2dc1bc15ff655b23f9ee347271d26f46cfeb911e4b188809e904b7fe6888fd4194a4315dd0eb022b614029cf57c
 Description: Wild OS Files, the file manager
  Files is the Wild OS file manager, laid out like File Explorer on
  Windows 11: tabs in the title bar, a breadcrumb address bar, a command
@@ -9421,7 +9450,7 @@ Description: Fluent icon theme, yellow, for Wild OS
 
 Package: wildos-fonts
 Architecture: all
-Version: 0.1.389+r2746
+Version: 0.1.390+r2758
 Multi-Arch: foreign
 Priority: optional
 Section: x11
@@ -9429,12 +9458,12 @@ Source: wildos-branding
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 311
 Depends: fontconfig
-Filename: pool/beta/wildos-fonts_0.1.389+r2746_all.deb
-Size: 131756
-MD5sum: 0b9fa7e60a2acc264e804cace9c5cc15
-SHA1: a0f69f14c3e516e73a0018982f5ed18642728949
-SHA256: e63f39b712c441fb2ccb024a6048350fb29ada7f2b2a39332bb4f1bb93482b70
-SHA512: 37feb122d742640b638713dca675379a6ef5d39fa22399ff2480d9271d973c3e5549a29be10e89d85f0fccbd5b880baf9394e913e7240d2cd7630333f85bfa5e
+Filename: pool/beta/wildos-fonts_0.1.390+r2758_all.deb
+Size: 131728
+MD5sum: 8646b8de7c62891b238e1c34e2fb80a9
+SHA1: df6308f26ecbeabec68e2989bdd3f5bc4154a655
+SHA256: 18da8c2ce7a90ff1d938f0a2e18874eb544eb68feba75aa7a83a32fce398f0a8
+SHA512: 13157324a1594741ad9a7c59ebe116eb7c0d12e3b465ffe8182637baa372ad77c6905c917f4dac70d0b97e1a1f991fef2088b4bf242dfc74cfb450612629d344
 Description: Albert Sans, the Wild OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Wild OS app, the
@@ -9462,7 +9491,7 @@ Description: Wild OS Games
 
 Package: wildos-help
 Architecture: amd64
-Version: 0.1.17+r2746
+Version: 0.1.18+r2758
 Priority: optional
 Section: utils
 Maintainer: Wild OS Developers <dev@wildos.io>
@@ -9470,12 +9499,12 @@ Installed-Size: 43860
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libonnxruntime1.21 (>= 1.21.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libseccomp2 (>= 0.0.0~20120605), libstdc++6 (>= 13.1), default-dbus-session-bus | dbus-session-bus, wildos-ui (>= 0.1.134), qt6-svg-plugins, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window
 Breaks: wildos-report (<< 0.1.47)
 Replaces: wildos-report (<< 0.1.47)
-Filename: pool/beta/wildos-help_0.1.17+r2746_amd64.deb
-Size: 27438132
-MD5sum: de0a22e94e70d5adccd5ad080dfea5fb
-SHA1: b1494a0627061551616dcc421b62fe4c04d45fb6
-SHA256: 390f1b73a5e1bddc5924f44f7399e426d55c3de7f8bf2c5d6ec037b84c116d19
-SHA512: bc81f3d68ec68a92d936349dc0fcd6890e556c4cbbb436f9c4a48578c96a3c29e053a410a2179f978e57055641d25c866818095e24d0768bae7437abbe9cc652
+Filename: pool/beta/wildos-help_0.1.18+r2758_amd64.deb
+Size: 27435544
+MD5sum: 18fbd170c70dec106f965140dcf67fd4
+SHA1: 0d93326d8ac46515e4fbb72eb26e020003f1abd1
+SHA256: 4f05035bb14f18ffd2e322d0e9d59049551ce6d42ff7ae101ed4ed4b98dd7e6a
+SHA512: 95800781e9d288afec3e4cb3b0028af765cba5ec749abf9b1d835eb3afcde21ad5c7c8600b1c27c8f049ca1ee5eab8e176a5eb67fee1206e7b4c898bf19d1dc8
 Description: Wild OS Help, and search that understands questions
  Help has every guide on this PC, and works without internet.
  The guides from help.wildos.io, in every language they are translated to,
@@ -9534,18 +9563,18 @@ Description: Wild OS installer
 
 Package: wildos-installs
 Architecture: amd64
-Version: 0.1.3+r2178
+Version: 0.1.4+r2758
 Priority: optional
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 691
 Depends: libappstreamqt3 (>= 1.0.5), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpackagekitqt6-1 (>= 1.1.1), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libstdc++6 (>= 5), dbus-daemon | dbus, systemd, coreutils
-Filename: pool/beta/wildos-installs_0.1.3+r2178_amd64.deb
-Size: 179740
-MD5sum: 8e9bf89a4ca2213fcbcb4961482e4c0d
-SHA1: fb969bde077e522e55811938e497abcf98505673
-SHA256: f25686cebcd9d47b5a78c401bcd3f49406f5f0ec9595b0be3f126d14edc26bb3
-SHA512: 30293fe75840add06fbd14d85a5adfb847e5af865dc81b10da80538f2cc38cc141b95510d085e49bf40b337d5e2bc8b3e2f2f4609599e0d97228fad6738d9eac
+Filename: pool/beta/wildos-installs_0.1.4+r2758_amd64.deb
+Size: 179656
+MD5sum: 6bb207ade2f5cd28b1938e56c78a1884
+SHA1: b141f4e3bcad41e5f1a002ab3c2ebb44558c8195
+SHA256: 9c88b9ee82e1d5c531bb6292ce409f134bd2ea2688a4b4567a01b888e2a3c717
+SHA512: 0fa17e4cd267f957befb19ea1777520c27a522f2582288bea0f6bea97cd04c8459e9f38e2e886b1d5de26fb5b580f3bb2d8813d1beae46b388808c90d0a8accb
 Description: Install progress for Wild OS
  A small root service that sees every install on the PC and tells the
  desktop how far it has got: PackageKit (the Store and Settings), apt and
@@ -10094,18 +10123,18 @@ Description: Wild OS window client for Windows mode
 
 Package: wildos-recovery
 Architecture: amd64
-Version: 0.1.28+r2563
+Version: 0.1.29+r2758
 Priority: optional
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 1420
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), python3, rsync, btrfs-progs, e2fsprogs, dosfstools, cryptsetup-bin, dracut, grub-common, sqv | gpgv, pkexec, libnotify-bin, systemd, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
-Filename: pool/beta/wildos-recovery_0.1.28+r2563_amd64.deb
-Size: 265656
-MD5sum: 78f74b297612b0b5c2977c61feeec984
-SHA1: 7534bb142f6e863b211b5049bdab538125657678
-SHA256: 67e25fe9452c049c4cc8a1a30ef6c31573e26ee2ac91b581d63263c7874ac1aa
-SHA512: 43b654378f4b0ac599533e94bb3a44b4c27986618b02c7e127e2d80130a77297dae7f318e2d09f546b458c12f7e5133dddbf84f909fe85bb6eac3803e045f7f3
+Filename: pool/beta/wildos-recovery_0.1.29+r2758_amd64.deb
+Size: 266132
+MD5sum: cd045332ed8b54affe0e573b5c3239bd
+SHA1: 9c23a795821c3f1c5efb629fea60248cd0324cc0
+SHA256: 117eeb260fce8d81d7dfb1b8b066d269906db24dab2dfa3fccc5dbf86117e6e4
+SHA512: 329c0cee60af144999f7157226bf1d443accf758c81b9692c53acebc18aed6c790b21eb2cc12d728e715542f69143f7500981c21bac5236e9016daeeecbb5e1f
 Description: Wild OS restore points and start-up recovery
  Restore points before every update and driver install, going back to one
  from Settings or at start-up, start-up recovery after two failed starts or
@@ -10147,19 +10176,19 @@ Description: Wild OS Remote
 
 Package: wildos-report
 Architecture: amd64
-Version: 0.1.48+r2672
+Version: 0.1.49+r2758
 Priority: optional
 Section: utils
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 2648
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6archive6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), init-system-helpers (>= 1.52), wildos-ui (>= 0.1.134), wildos-help, ffmpeg, systemd-coredump, pkexec, polkitd, util-linux, pciutils, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, xdg-utils
 Recommends: wildos-capture (>= 0.1.23)
-Filename: pool/beta/wildos-report_0.1.48+r2672_amd64.deb
-Size: 579716
-MD5sum: dc6b0b653123477aa8bab735033c11bc
-SHA1: 89db7c997cd71b83f40a9b2b9c38c3d4deed44af
-SHA256: 5351206ea7831822b519ef7314821abdda01efda47e2ed22acdf7304ed59a1dc
-SHA512: 49693441ce96bfb3420a7eafb891c4bb2c3bf11f27dbb1c1d0cf0ea74bf55035b357ed3a1195da0c118a4e106d112cbcb24265e5e5ba6a0fb4ef6a9fcf8df1ad
+Filename: pool/beta/wildos-report_0.1.49+r2758_amd64.deb
+Size: 579472
+MD5sum: f27d76282ea0914f45ee49480a3225f6
+SHA1: 8a27e6bb71ddf15899f4cd9c24ef7537159dad3b
+SHA256: 1dfe16f22c94e3297a80ff9eec9f73e4734f46e4c4030de3c90cb8f1b52521a3
+SHA512: 2bc70e95f59f96e6d9555c431bc1f140e27e077e2da80ebde6e5ea51c458994dc08a7c792e7b802971b9b8fd18bcc685876deba39e1e3f8c1bdbe265e0cff91b
 Description: Wild OS Report a problem
  Report a problem writes up what went wrong in Wild OS: what happened,
  when, whether it happens again and a screenshot, with the Wild OS
@@ -10242,7 +10271,7 @@ Description: Wild OS helpers in one process
 
 Package: wildos-settings
 Architecture: amd64
-Version: 0.1.402+r2746
+Version: 0.1.403+r2758
 Priority: optional
 Protected: yes
 Section: admin
@@ -10250,12 +10279,12 @@ Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 61370
 Depends: libc6 (>= 2.38), libcups2t64 (>= 2.0.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6archive6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilsquick6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6screen8 (>= 4:6.1.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkscreen-bin, libpackagekitqt6-1 (>= 1.1.1), libpolkit-qt6-1-1 (>= 0.200.0), libpwquality1 (>= 1.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libsdl2-2.0-0 (>= 2.24.0), libstdc++6 (>= 11), libudev1 (>= 196), init-system-helpers (>= 1.52), wildos-helpers (>= 0.1.0), pamu2fcfg, wildos-base (>= 0.1.10), wildos-overlays (>= 0.1.27), wildos-speech (>= 0.1.2), wildos-fluent-icons (>= 0.1.3), wildos-proton (>= 0.1.9), wildos-desktop (>= 0.1.51), mokutil, nftables, iproute2, python3, python3-gi, gir1.2-flatpak-1.0, python3-apt, network-manager, network-manager-openvpn, dnsmasq-base, iw, systemd-resolved, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtqml-workerscript, qml6-module-qtcore, qml6-module-org-kde-kirigami, qml6-module-org-kde-kcmutils, qml6-module-org-kde-desktop, qml6-module-org-kde-bluezqt, qml6-module-org-kde-prison, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-kitemmodels, plasma-nm, plasma-pa, plasma-workspace, plasma-desktop, ddcutil, wildos-branding (>= 0.1.282), gamemode, wildos-ui (>= 0.1.142), wildos-shell (>= 0.1.122), kio6, packagekit, pkexec, unattended-upgrades, cups-client, xkb-data, locales, accountsservice, passwd, fontconfig, sonnet6-plugins, hunspell-en-gb | hunspell-dictionary, pipewire-bin, libpipewire-0.3-modules, libglib2.0-bin, cracklib-runtime
 Recommends: steam-devices, systemsettings, bolt, flatpak, cups, cups-filters, system-config-printer-udev, curl, libnotify-bin, xdg-desktop-portal, baloo6, kactivitymanagerd
-Filename: pool/beta/wildos-settings_0.1.402+r2746_amd64.deb
-Size: 9025144
-MD5sum: fda604d152c33e435694d6bd001db9e8
-SHA1: b65205d6029e34142ee70e6ff400b4237802d71c
-SHA256: 85f879a06afbdd158cfd4a4e19e15f4e0d34bd2a29eb45810a82d0b7476e8bc0
-SHA512: c36fff356c976779d4863baf3bb7fefd4c043325b64dc60a34a24c92a81d8f45248a06c0de63b215107165c937193dda81d227b06ed7e4978e6918365dda5859
+Filename: pool/beta/wildos-settings_0.1.403+r2758_amd64.deb
+Size: 9026028
+MD5sum: 5d7080eebe0428a4c819f32bfc9cd02f
+SHA1: 4bdcd73e764dd792de2aaef42b5593fab264e179
+SHA256: a39738f0654c6da78c758789bef0e2842a8920c3b754102d8a92f439ac5fadba
+SHA512: 55f88d4450dc5beb7513b556f9ced70cd59d3f38ee8f6b5c2704378481f596a336a97872602acd85bb8b62eb1fe51f67d59e03aeb535dba2c8af955f5ace3aa3
 Description: Wild OS Settings
  The Settings app of Wild OS, laid out and worded the way Windows 11
  Settings is: system, devices, network, personalisation, apps, Windows apps,
@@ -10605,18 +10634,18 @@ Description: Wild OS Terminal
 
 Package: wildos-ui
 Architecture: amd64
-Version: 0.1.142+r2730
+Version: 0.1.143+r2758
 Priority: optional
 Section: libs
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 9449
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2), libkf6crash6, qml6-module-qtquick, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, wildos-fonts
-Filename: pool/beta/wildos-ui_0.1.142+r2730_amd64.deb
-Size: 1641348
-MD5sum: d2e289241e06cfb88656ede6a8e4acd5
-SHA1: a615c1112b7b47b230e959bca1eece36ac30aa54
-SHA256: ef3b313eb7c08d376d8724fd1ebb80a09d852e62cc0b521f59563e65cb7995a4
-SHA512: 8af7defc19c33e698c058928a2c1bc3750cfed56d59e53eeded19a18cd67f187ecf0e04265b4c4f24f6fa33d3ad6ed4e08f87813610436b0363baf9bf12f331c
+Filename: pool/beta/wildos-ui_0.1.143+r2758_amd64.deb
+Size: 1641188
+MD5sum: 312abc2ab9aac0766b3ebc1c6211b9fe
+SHA1: 3a56fa8e6e9f7ded28b0a4b5ac64408bf01e63d0
+SHA256: 298246495079f2f68604ddcfd1984c00e6762ec25d7c4c1ac49f86742d89a70c
+SHA512: a44aa5ee40bd4dcea25ccc96f10c6f11a4fad8deb2f94e230a4b4888395b1de7b4b3b4e3814a54d7a753d3067331590b75ead2332c5f483fe2c431c2c4258b80
 Description: Wild OS controls, the shared QML module WildOS.UI
  The buttons, switches, check boxes, fields, drop-downs, menus, tabs,
  title bars, rows, cards, dialogs and icons every Wild OS app, panel
@@ -10700,19 +10729,19 @@ Description: Wild OS Voice
 
 Package: wildos-welcome
 Architecture: amd64
-Version: 0.1.21+r2589
+Version: 0.1.22+r2758
 Priority: optional
 Section: misc
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 3078
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libhivex0 (>= 1.2.2+git20100712), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6jobwidgets6 (>= 6.0.0), libpackagekitqt6-1 (>= 1.1.1), libpwquality1 (>= 1.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6sql6 (>= 6.1.2), libstdc++6 (>= 11), qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qt6-svg-plugins, wildos-ui (>= 0.1.108), packagekit, udisks2, util-linux, pkexec, wildos-fonts, libqt6sql6-sqlite, cracklib-runtime
 Recommends: wildos-appbridge, ntfs-3g, flatpak, brave-browser, wildos-winmode
-Filename: pool/beta/wildos-welcome_0.1.21+r2589_amd64.deb
-Size: 606880
-MD5sum: 6a32957b068354a2413dbc15013bc9f3
-SHA1: 03248b7bbaeb6bf45854b052bf5f7bdfaa119e9b
-SHA256: 45721d7fe6a3affa9db2e456bc802651ae39b23c69d60c46c7a22d6f8a695580
-SHA512: 553ae8e8ba4284e4d7b3f6da8c41adbd6609a82c7c84052a55e5613c420ddeb25b073e00e9c7b0b0a38a14d02ece3d52bf5172e08750da955253fa82722c5b89
+Filename: pool/beta/wildos-welcome_0.1.22+r2758_amd64.deb
+Size: 607000
+MD5sum: 9ec4826d231db6b4308332595b740866
+SHA1: 21810e68cc489bd12411f5d16c36efc3a03ab73c
+SHA256: 08c053df4df15f8aef1c41f195511fe037e734f9d9060675e3235bc25cab487c
+SHA512: 9e5c035620fb947b431c88a85030179b3bdcb93fd7b4c8fe54a91f4a89969773e3974469b2a5e59f78b13e3a2220f1f20fc51be73cc2f011a3c34c2cde9853b6
 Description: Wild OS first run
  The seven first run steps. In the first boot setup session (wildos-setup)
  it sets the region and language, joins Wi-Fi and makes the account, then
