@@ -2,6 +2,44 @@
  "version": 1,
  "builds": [
   {
+   "build": 2810,
+   "commit": "9c00a96c2d32cca97c4e8c9fabc1e7de388ee514",
+   "date": "2027-01-01T15:55:39Z",
+   "items": [
+    {
+     "category": "improved",
+     "text": "Game controllers lights up each button as you press it (#932)",
+     "packages": [
+      "wildos-settings"
+     ],
+     "settings": "gamecontrollers"
+    },
+    {
+     "category": "improved",
+     "text": "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write",
+     "packages": [
+      "wildos-branding",
+      "wildos-messages"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Pictures you take out of a note go to the bin (#945)",
+     "packages": [
+      "wildos-notes"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "WhatsApp and Telegram messages that came in without a pop-up now have one",
+     "packages": [
+      "wildos-messages",
+      "wildos-messages-telegram"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2802,
    "commit": "b73bb8a8de01f001f84e9236062f9b0f772fd9d9",
    "date": "2027-01-01T15:38:06Z",
@@ -1742,40 +1780,6 @@
      "text": "The Now playing widget's progress bar keeps moving with animations off (#786)",
      "packages": [
       "wildos-edgewidgets"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2466,
-   "commit": "162e90232e8dcff6fb519e514d4a64d3ea4e72d4",
-   "date": "2026-12-30T13:06:25Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Open the disk without a password is weaker than a password or PIN, and off unless you turn it on (D708)",
-     "packages": [
-      "wildos-base",
-      "wildos-branding",
-      "wildos-protect"
-     ],
-     "settings": "advancedprotection",
-     "setting": "Open the disk without a password"
-    },
-    {
-     "category": "new",
-     "text": "Open the disk without a password, an option in Settings, Advanced protection, for PCs with a TPM chip (D708)",
-     "packages": [
-      "wildos-settings"
-     ],
-     "settings": "advancedprotection",
-     "setting": "Open the disk without a password"
-    },
-    {
-     "category": "improved",
-     "text": "Right-click This computer in Files' sidebar to map a network drive",
-     "packages": [
-      "wildos-files"
      ]
     }
    ]

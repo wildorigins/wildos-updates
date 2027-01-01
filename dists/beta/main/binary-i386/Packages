@@ -1591,20 +1591,20 @@ Description: Wild OS base system
 
 Package: wildos-branding
 Architecture: all
-Version: 0.1.393+r2794
+Version: 0.1.394+r2810
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 95740
+Installed-Size: 95742
 Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.145), wildos-shell (>= 0.1.161), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.32), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth (>= 24.004.60-5+wildos2~), plymouth-label, console-setup, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
 Conflicts: plasma-welcome
-Filename: pool/beta/wildos-branding_0.1.393+r2794_all.deb
-Size: 41582680
-MD5sum: 9a0ad103a8e5b4496cd596ee021cd6ba
-SHA1: c28d7c7c246696a38a70fce5688a33a69744608a
-SHA256: 834b9d23f91f5fd7070360e78529941bdd69a457a485bb45204a8f8df16f9d30
-SHA512: de79cc35785055599434d7c804157f986ebfe7408070389c91e1956ef1a915f45fff6eacad8070dadfe3f45e85a5fb3a44ca198cdc17340779a6afa264f7ba4b
+Filename: pool/beta/wildos-branding_0.1.394+r2810_all.deb
+Size: 41582476
+MD5sum: 2cb8d8f3b95a606127ec3e9f0ba56ff8
+SHA1: 73aeee73518f0255c5c728ac9f52dcdd9422c297
+SHA256: 03c0af864abb322123b0ffcfe75018971a72080f3cc3fa4eab23c3b6f267e0f2
+SHA512: 0868f0cece65fd06523f3ae71c6eb0510c0a470edb957d0786ac3a221e1649b6d0abc4b70778e09571d0a2475f667a56d45e51172d5285187964305646258adc
 Description: Wild OS look and feel
  The Wild OS desktop as drawn in the Wild OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -1680,7 +1680,7 @@ Description: Fluent icon theme, yellow, for Wild OS
 
 Package: wildos-fonts
 Architecture: all
-Version: 0.1.393+r2794
+Version: 0.1.394+r2810
 Multi-Arch: foreign
 Priority: optional
 Section: x11
@@ -1688,12 +1688,12 @@ Source: wildos-branding
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 311
 Depends: fontconfig
-Filename: pool/beta/wildos-fonts_0.1.393+r2794_all.deb
-Size: 131948
-MD5sum: 4421a5a1f4c36515b267811fa935a11f
-SHA1: 99c5ba443ef4c20cf72efd7bc2ff2c6a6b27d6f1
-SHA256: d51a473dff52f8412debb1b7b27f90ab7a02666ccaf8d82c7f6d617a6fde0540
-SHA512: eef239908468f1e9dcfef224dd5a69dd5ec255d8ccc92db5512bcec3b40ce38e242e1ae1e5b13d455c2c087f822bb5b536b5e6d3f7f68600a81c01b0e6ba14f2
+Filename: pool/beta/wildos-fonts_0.1.394+r2810_all.deb
+Size: 131976
+MD5sum: 8977c4cbd5f3d711db6c7739b7ef30b4
+SHA1: 0efd03b4c5c13806d8adad11a3c27c31f4a87e96
+SHA256: ce90a48a84556c34aff75849e0e7b8524ec4831a411e4a46c68f8093f7bb1f5d
+SHA512: 3159095243caccfc895b7496508aa04459945c949743bc465f8787caef6eb141d64ce20454bf2a552a3455fadd6dcd309f94bffa26e82e7aaa4b9e7c92c95d4a
 Description: Albert Sans, the Wild OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Wild OS app, the
