@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "خيار «تعيين محرك أقراص الشبكة» في تطبيق الملفات يعرض أجهزة الكمبيوتر وأجهزة NAS الموجودة على شبكتك والمجلدات التي تشاركها، فلا حاجة إلى كتابة أي عنوان (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "تُغلق القوائم عند نقرة ثانية سريعة، ولم تعد الظلال تتوهج مع درجات الألوان الفاتحة (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "تستقر القوائم دون قفزة أخيرة، وتظهر كلماتها مستقيمة عند 125% و150% (#851)",
+  "Messages can fill in sign-in codes for you": "يمكن لتطبيق الرسائل ملء رموز تسجيل الدخول نيابةً عنك",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "يحافظ تطبيق الرسائل على موضعك أثناء قراءة الرسائل السابقة، ويكبر مربع الرد في الإشعارات كلما كتبت",
   "Messages: read and answer your Telegram and Signal chats on this PC": "الرسائل: اقرأ محادثاتك في Telegram وSignal وردّ عليها على هذا الكمبيوتر",
   "Music no longer writes its empty folder note over the songs you played last": "لم يعد تطبيق الموسيقى يكتب ملاحظة المجلد الفارغ فوق الأغاني التي شغّلتها مؤخرًا",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "عاد مفتاح DNS المشفّر واختيار مزوّده يعملان على الشبكات التي لم يكن لهما أثر فيها",
   "The PDF app is now Reader, for books, comics and PDFs": "تطبيق PDF أصبح الآن القارئ، للكتب والقصص المصورة وملفات PDF",
   "The Start and Task view icons are sharp at 125% and other sizes": "أيقونتا ابدأ وعرض المهام واضحتان عند 125% والأحجام الأخرى",
-  "The Store's Wild OS page shows our apps with real pictures": "صفحة Wild OS في المتجر تعرض تطبيقاتنا بصور حقيقية",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "ضبط مكبرات الصوت في Surface Laptop 3 يعطي نغمات متوسطة منخفضة أغنى بدلًا من صوت أعلى (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "تحسب صفحة التحديثات الحزم الموجودة في إصدار Wild OS، فيتطابق مجموع القائمة مع الرقم في الأعلى (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "مفتاح Windows مع السهم الأيسر أو الأيمن ينقل النافذة المرتبة من الضغطة الأولى",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "في مظهر «شفاف»، يصبح نص الشريط العلوي داكنًا على الخلفيات الفاتحة، وتعمل أزراره حتى حافة الشاشة",
   "You can paste your password when Wild OS asks for it before a change": "يمكن لصق كلمة المرور عندما يطلبها Wild OS قبل إجراء تغيير",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "تعمل بصمة إصبعك من جديد بعد تنبيه الكمبيوتر من السكون أو الإسبات (#849)",
+  "Your phone's texts can be on your other PCs too": "يمكن أن تظهر رسائل هاتفك على أجهزتك الأخرى أيضًا",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "يُحتفظ برمز PIN لبدء التشغيل عند فتح القرص بدون كلمة مرور، ويعمل مجددًا عند إيقاف ذلك (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "تُفتح ملفات ZIP ومقاطع الفيديو والموسيقى في الصندوق الآمن بدلًا من أن تُغلق فورًا (#854)"
  },

@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "«Підключити мережевий диск» у Файлах показує комп'ютери та пристрої NAS у вашій мережі й папки, до яких вони надали доступ, тож вводити адресу не потрібно (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Меню закриваються від швидкого другого клацання, а тіні більше не світяться за світлих відтінків (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Меню зупиняються без останнього стрибка, а текст у них рівний за 125% і 150% (#851)",
+  "Messages can fill in sign-in codes for you": "Повідомлення можуть вводити коди входу за вас",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Повідомлення зберігають ваше місце, поки ви читаєте давніші, а поле відповіді у сповіщенні росте, коли ви пишете",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Повідомлення: читайте чати Telegram і Signal та відповідайте на них на цьому комп’ютері",
   "Music no longer writes its empty folder note over the songs you played last": "Музика більше не виводить повідомлення про порожню папку поверх пісень, які ви слухали останніми",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "Перемикач шифрованого DNS і вибір постачальника знову працюють у мережах, де вони нічого не робили",
   "The PDF app is now Reader, for books, comics and PDFs": "Програма для PDF тепер називається Читалка: книжки, комікси та PDF",
   "The Start and Task view icons are sharp at 125% and other sizes": "Значки «Пуск» і «Подання завдань» чіткі при 125% та інших розмірах",
-  "The Store's Wild OS page shows our apps with real pictures": "Сторінка Wild OS у Крамниці показує наші застосунки зі справжніми знімками",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Налаштування динаміків Surface Laptop 3 дає насиченіші нижні середні частоти, а не більшу гучність (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "Сторінка «Оновлення» рахує пакети у збірці Wild OS, тож список сходиться з числом угорі (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Клавіша Windows зі стрілкою вліво або вправо переміщує впорядковане вікно з першого натискання",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "За прозорого вигляду текст верхньої панелі темнішає на світлих шпалерах, а її кнопки працюють до самого краю екрана",
   "You can paste your password when Wild OS asks for it before a change": "Пароль можна вставити, коли Wild OS запитує його перед зміною",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Відбиток пальця знову працює після виходу комп'ютера зі сну або глибокого сну (#849)",
+  "Your phone's texts can be on your other PCs too": "Повідомлення телефону можуть бути й на інших ваших комп'ютерах",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Ваш PIN-код запуску зберігається, коли ви відкриваєте диск без пароля, і знову діє, коли ви це вимикаєте (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP-файли, відео та музика відкриваються в безпечному контейнері, а не закриваються одразу (#854)"
  },

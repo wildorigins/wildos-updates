@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "ফাইল অ্যাপের \"নেটওয়ার্ক ড্রাইভ ম্যাপ করুন\" আপনার নেটওয়ার্কের কম্পিউটার ও NAS বক্স এবং সেগুলোর শেয়ার করা ফোল্ডার দেখায়, তাই কোনো ঠিকানা টাইপ করতে হয় না (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "দ্রুত দ্বিতীয় ক্লিকে মেনু বন্ধ হয়, আর হালকা রঙের আভায় ছায়া আর জ্বলজ্বল করে না (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "মেনু শেষে আর লাফ দেয় না, আর 125% ও 150%-এ লেখা সোজা থাকে (#851)",
+  "Messages can fill in sign-in codes for you": "বার্তা অ্যাপ আপনার হয়ে সাইন-ইন কোড বসাতে পারে",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "পুরোনো বার্তা পড়ার সময় মেসেজ আপনার জায়গা ধরে রাখে, আর পপ-আপের উত্তর বাক্স লেখার সঙ্গে সঙ্গে বড় হয়",
   "Messages: read and answer your Telegram and Signal chats on this PC": "বার্তা: এই পিসিতে আপনার Telegram ও Signal চ্যাট পড়ুন ও উত্তর দিন",
   "Music no longer writes its empty folder note over the songs you played last": "সংগীত অ্যাপ আর আপনার সম্প্রতি চালানো গানের উপরে ফাঁকা ফোল্ডারের বার্তা লেখে না",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "যেসব নেটওয়ার্কে এনক্রিপ্ট করা DNS-এর সুইচ ও প্রদানকারী কাজ করছিল না, সেখানে আবার কাজ করে",
   "The PDF app is now Reader, for books, comics and PDFs": "PDF অ্যাপ এখন রিডার, বই, কমিক ও PDF-এর জন্য",
   "The Start and Task view icons are sharp at 125% and other sizes": "শুরু ও টাস্ক ভিউ আইকন 125% ও অন্য আকারে স্পষ্ট",
-  "The Store's Wild OS page shows our apps with real pictures": "স্টোরের Wild OS পাতায় আমাদের অ্যাপগুলো আসল ছবিসহ দেখানো হয়",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Surface Laptop 3-এর স্পিকার টিউনিং এখন বেশি ভলিউমের বদলে আরও ভরাট লো মিড দেয় (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "আপডেট পাতা Wild OS বিল্ডের প্যাকেজগুলো গোনে, তাই তালিকার যোগফল উপরের সংখ্যার সঙ্গে মেলে (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Windows কী-এর সঙ্গে বাম বা ডান তীর প্রথম চাপেই সাজানো উইন্ডো সরায়",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "স্বচ্ছ রূপে হালকা ওয়ালপেপারে টপ বারের লেখা গাঢ় হয়, আর এর বোতাম পর্দার একদম কিনারা পর্যন্ত কাজ করে",
   "You can paste your password when Wild OS asks for it before a change": "কোনো পরিবর্তনের আগে Wild OS পাসওয়ার্ড চাইলে তা পেস্ট করা যায়",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "পিসি স্লিপ বা হাইবারনেট থেকে জাগার পর আপনার আঙুলের ছাপ আবার কাজ করে (#849)",
+  "Your phone's texts can be on your other PCs too": "আপনার ফোনের বার্তা আপনার অন্য পিসিতেও থাকতে পারে",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "পাসওয়ার্ড ছাড়া ডিস্ক খুললেও আপনার স্টার্ট-আপ পিন রাখা থাকে, আর সেটি বন্ধ করলে আবার কাজ করে (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP ফাইল, ভিডিও ও সংগীত সঙ্গে সঙ্গে বন্ধ না হয়ে সেফ বক্সে খোলে (#854)"
  },

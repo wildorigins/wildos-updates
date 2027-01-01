@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "파일의 네트워크 드라이브 연결에 네트워크에 있는 컴퓨터와 NAS 장치, 그리고 공유 폴더가 표시되어 주소를 입력할 필요가 없습니다 (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "메뉴가 빠른 두 번째 클릭에 닫히고, 밝은 색조에서 그림자가 더 이상 빛나지 않습니다 (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "메뉴가 마지막에 튀지 않고 멈추며, 125%와 150%에서도 글자가 가지런합니다 (#851)",
+  "Messages can fill in sign-in codes for you": "메시지가 로그인 코드를 대신 입력할 수 있습니다",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "메시지는 지난 대화를 읽는 동안 위치를 유지하고, 팝업의 답장 상자는 입력하는 만큼 커집니다",
   "Messages: read and answer your Telegram and Signal chats on this PC": "메시지: 이 PC에서 Telegram과 Signal 채팅을 읽고 답장할 수 있습니다",
   "Music no longer writes its empty folder note over the songs you played last": "음악 앱이 빈 폴더 안내를 최근에 재생한 노래 위에 겹쳐 쓰지 않습니다",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "암호화된 DNS 스위치와 제공업체가 작동하지 않던 네트워크에서 다시 작동합니다",
   "The PDF app is now Reader, for books, comics and PDFs": "PDF 앱이 책, 만화, PDF를 위한 ‘리더’가 되었습니다",
   "The Start and Task view icons are sharp at 125% and other sizes": "시작 및 작업 보기 아이콘이 125% 및 다른 크기에서도 선명합니다",
-  "The Store's Wild OS page shows our apps with real pictures": "스토어의 Wild OS 페이지에서 실제 화면 사진과 함께 저희 앱을 보여 줍니다",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Surface Laptop 3 스피커 조정이 음량을 키우는 대신 중저음을 더 풍부하게 해 줍니다 (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "업데이트 페이지가 Wild OS 빌드에 든 패키지를 세므로 목록의 합계가 맨 위의 숫자와 맞습니다 (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Windows 키와 왼쪽 또는 오른쪽 화살표를 처음 누를 때 바로 정렬된 창이 이동합니다",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "투명 모양에서 밝은 배경 화면이면 상단 표시줄의 글자가 어두워지고, 버튼이 화면 가장자리까지 작동합니다",
   "You can paste your password when Wild OS asks for it before a change": "변경 전에 Wild OS가 비밀번호를 요청하면 붙여넣을 수 있습니다",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "PC가 절전이나 최대 절전 모드에서 깨어난 뒤에도 지문이 다시 작동합니다 (#849)",
+  "Your phone's texts can be on your other PCs too": "휴대폰 메시지를 내 다른 PC에서도 볼 수 있습니다",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "암호 없이 디스크를 열어도 시작 PIN이 그대로 유지되며, 이 기능을 끄면 다시 작동합니다 (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP 파일, 동영상, 음악이 바로 닫히지 않고 안전 상자에서 열립니다 (#854)"
  },

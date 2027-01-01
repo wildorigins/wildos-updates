@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "Tilknyt netværksdrev i Filer viser computerne og NAS-boksene på dit netværk og de mapper, de deler, så du ikke skal skrive en adresse (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Menuer lukker ved et hurtigt andet klik, og skygger lyser ikke længere op med lyse farvetoner (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Menuer falder på plads uden et sidste hop, og teksten står lige ved 125% og 150% (#851)",
+  "Messages can fill in sign-in codes for you": "Beskeder kan udfylde logonkoder for dig",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Beskeder holder din plads, mens du læser tilbage, og svarfeltet i pop op vokser, mens du skriver",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Beskeder: læs og besvar dine Telegram- og Signal-chats på denne pc",
   "Music no longer writes its empty folder note over the songs you played last": "Musik skriver ikke længere sin besked om en tom mappe hen over de sange, du sidst har spillet",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "Kontakten til krypteret DNS og valget af udbyder virker igen på netværk, hvor de intet gjorde",
   "The PDF app is now Reader, for books, comics and PDFs": "PDF-appen hedder nu Læser, til bøger, tegneserier og PDF'er",
   "The Start and Task view icons are sharp at 125% and other sizes": "Ikonerne for Start og Opgavevisning er skarpe ved 125 % og andre størrelser",
-  "The Store's Wild OS page shows our apps with real pictures": "Wild OS-siden i Butik viser vores apps med rigtige billeder",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Højttalerindstillingen til Surface Laptop 3 giver en fyldigere dyb mellemtone i stedet for mere lydstyrke (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "Siden Opdateringer tæller pakkerne i et Wild OS-build, så listen passer med tallet øverst (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Windows-tasten med venstre eller højre pil flytter et arrangeret vindue ved første tryk",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Med det klare udseende bliver teksten på topbjælken mørk på lyse baggrunde, og knapperne virker helt ud til skærmkanten",
   "You can paste your password when Wild OS asks for it before a change": "Adgangskoden kan sættes ind, når Wild OS beder om den før en ændring",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Dit fingeraftryk virker igen, når pc'en vågner fra slumre eller dvale (#849)",
+  "Your phone's texts can be on your other PCs too": "Telefonens beskeder kan også være på dine andre pc'er",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Din PIN-kode til opstart beholdes, når du åbner disken uden adgangskode, og virker igen, når du slår det fra (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP-filer, videoer og musik åbner i den sikre boks i stedet for at lukke med det samme (#854)"
  },

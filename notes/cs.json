@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "Připojit síťovou jednotku v Souborech zobrazí počítače a zařízení NAS ve vaší síti i složky, které sdílejí, takže není třeba psát žádnou adresu (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Nabídky se zavřou rychlým druhým kliknutím a stíny už při světlých odstínech nezáří (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Nabídky se usadí bez posledního poskočení a jejich text je při 125% a 150% rovný (#851)",
+  "Messages can fill in sign-in codes for you": "Zprávy za vás mohou vyplnit přihlašovací kódy",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Zprávy drží vaše místo, když čtete starší zprávy, a pole pro odpověď v oznámení roste, jak píšete",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Zprávy: čtěte své chaty z Telegramu a Signalu a odpovídejte na ně na tomto počítači",
   "Music no longer writes its empty folder note over the songs you played last": "Hudba už nepíše poznámku o prázdné složce přes naposledy přehrané skladby",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "Přepínač šifrovaného DNS a výběr poskytovatele opět fungují v sítích, kde nic nedělaly",
   "The PDF app is now Reader, for books, comics and PDFs": "Aplikace na PDF je teď Čtečka, na knihy, komiksy a PDF",
   "The Start and Task view icons are sharp at 125% and other sizes": "Ikony Start a Zobrazení úloh jsou ostré při 125 % i jiných velikostech",
-  "The Store's Wild OS page shows our apps with real pictures": "Stránka Wild OS v Obchodě ukazuje naše aplikace se skutečnými obrázky",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Ladění reproduktorů Surface Laptop 3 dává plnější nižší středy místo vyšší hlasitosti (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "Stránka Aktualizace počítá balíčky v sestavení Wild OS, takže součet seznamu odpovídá číslu nahoře (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Klávesa Windows s šipkou doleva nebo doprava přesune uspořádané okno hned na první stisk",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Při průhledném vzhledu text horní lišty na světlých tapetách ztmavne a její tlačítka fungují až k okraji obrazovky",
   "You can paste your password when Wild OS asks for it before a change": "Heslo lze vložit, když si ho Wild OS vyžádá před změnou",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Otisk prstu zase funguje poté, co se počítač probudí ze spánku nebo hibernace (#849)",
+  "Your phone's texts can be on your other PCs too": "Zprávy z telefonu můžete mít i na svých dalších počítačích",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Váš PIN pro spuštění zůstane při odemykání disku bez hesla zachován a po vypnutí této volby znovu funguje (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "Soubory ZIP, videa a hudba se v izolovaném prostoru otevřou a hned se nezavřou (#854)"
  },

@@ -1616,7 +1616,7 @@ Description: Wild OS look and feel
 
 Package: wildos-desktop
 Architecture: all
-Version: 0.1.98+r2835
+Version: 0.1.99+r2858
 Priority: optional
 Section: metapackages
 Maintainer: Wild OS Developers <dev@wildos.io>
@@ -1624,12 +1624,12 @@ Installed-Size: 368
 Depends: init-system-helpers (>= 1.52), wildos-base, wildos-branding, wildos-shell, wildos-ui, wildos-desktop-view, wildos-system-dialogs (>= 0.1.42), libpam-u2f, wildos-settings (>= 0.1.54), wildos-protect, wildos-edgewidgets, wildos-link (>= 0.1.1), wildos-files (>= 0.1.13), wildos-store, wildos-welcome, wildos-appbridge, wildos-winmode, wildos-launch, wildos-lighting, wildos-setup (>= 0.1.15), wildos-portal, wildos-taskmanager, wildos-recovery, wildos-startup, wildos-report, wildos-overlays (>= 0.1.3), wildos-speech, wildos-installs, kde-plasma-desktop, plasma-workspace, kwin-wayland, sddm, sddm-theme-breeze, kde-config-sddm, xdg-desktop-portal-kde, plasma-nm, plasma-pa, bluedevil, powerdevil, kscreen, systemsettings, kinfocenter, kde-config-gtk-style, breeze-gtk-theme, pipewire-audio, pipewire-pulse, libcanberra-pulse, wireplumber, fonts-noto-core, fonts-noto-color-emoji, usbguard-notifier, libfuse2t64, python3, python3-dbus, python3-gi, geoclue-2.0, xdg-user-dirs, fastfetch, libqca-qt6-plugins, fprintd, libpam-fprintd, wildos-validity-data
 Recommends: maliit-keyboard, orca, speech-dispatcher-espeak-ng, wildos-mail, wildos-write, wildos-tables, wildos-slides, wildos-remote, wildos-pdf, wildos-capture, wildos-notes, wildos-messages, wildos-music, wildos-videos, wildos-archive, wildos-voice, wildos-camera, wildos-pictures, wildos-backup, wildos-terminal, dolphin, kwrite, kde-spectacle, kcalc, kpat, plasma-systemmonitor, wildos-disks, ffmpegthumbs, kwalletmanager, kde-config-flatpak, flatpak, brave-browser, keepassxc, print-manager, cups, system-config-printer-udev
 Conflicts: desktop-base, konqueror, kup-backup, lxqt-notificationd, sddm-theme-debian-breeze, xwaylandvideobridge
-Filename: pool/beta/wildos-desktop_0.1.98+r2835_all.deb
-Size: 76616
-MD5sum: 86b45d7cd16f96a91856fba1055e639b
-SHA1: cb3c583e6a831a12c5cc5f8ec34efadd81c67b70
-SHA256: c5041660d13633ccd7ff9a6c3a3fbe998b4d1795e8c36b561ed0acebf1cc40ef
-SHA512: ec31a734c853d24d6d7592a60429357dfffeb11cf3c9d4c37b050f4aa729c08159e5b16536426a50f0d3320c921c772a2d175e0258eda297611c0fc423e2d4cd
+Filename: pool/beta/wildos-desktop_0.1.99+r2858_all.deb
+Size: 76696
+MD5sum: 539c0397c8f5f48f083cea1213ffe77b
+SHA1: 40b3d61052d7e463ef49c520bf8a621559e2f505
+SHA256: 5864cf0b32eab0932715cba33ab09b64678e25d95b31fe9cbcb19f8750794ea3
+SHA512: 23bddda1a084214878dfcba595fde1beaf2fff58f86db5579c3aadd5f61edd995ace692d7b67292a2773364ab807396dc6d8aabcbd564f898b770f85d7bed1a7
 Description: Wild OS desktop
  KDE Plasma 6 on Wayland with the Wild OS default application set: file
  manager, terminal, document and image viewers, the Wild OS Store with Flathub,

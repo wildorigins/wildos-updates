@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "फ़ाइलें ऐप में \"नेटवर्क ड्राइव मैप करें\" आपके नेटवर्क के कंप्यूटर और NAS बॉक्स और उनके साझा किए गए फ़ोल्डर दिखाता है, इसलिए कोई पता टाइप नहीं करना पड़ता (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "जल्दी से दूसरी बार क्लिक करने पर मेनू बंद हो जाते हैं, और हल्के टिंट के साथ छाया अब चमकती नहीं (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "मेनू आखिर में उछले बिना रुकते हैं, और 125% व 150% पर उनके शब्द सीधे रहते हैं (#851)",
+  "Messages can fill in sign-in codes for you": "संदेश आपके लिए साइन-इन कोड भर सकता है",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "पुराने संदेश पढ़ते समय Messages आपकी जगह बनाए रखता है, और पॉप-अप का जवाब बॉक्स लिखने के साथ बढ़ता है",
   "Messages: read and answer your Telegram and Signal chats on this PC": "संदेश: इस पीसी पर अपनी Telegram और Signal चैट पढ़ें और जवाब दें",
   "Music no longer writes its empty folder note over the songs you played last": "संगीत अब खाली फ़ोल्डर की सूचना आपके पिछले चलाए गए गानों के ऊपर नहीं लिखता",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "एन्क्रिप्टेड DNS का स्विच और उसका प्रदाता उन नेटवर्क पर फिर काम करते हैं जहाँ उनका कोई असर नहीं था",
   "The PDF app is now Reader, for books, comics and PDFs": "PDF ऐप अब रीडर है, किताबों, कॉमिक और PDF के लिए",
   "The Start and Task view icons are sharp at 125% and other sizes": "प्रारंभ और कार्य दृश्य आइकन 125% और दूसरे आकारों पर साफ़ दिखते हैं",
-  "The Store's Wild OS page shows our apps with real pictures": "स्टोर का Wild OS पेज हमारे ऐप असली तस्वीरों के साथ दिखाता है",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Surface Laptop 3 की स्पीकर ट्यूनिंग अब ज़्यादा वॉल्यूम के बजाय ज़्यादा भरे हुए लो मिड देती है (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "अपडेट पेज Wild OS बिल्ड के पैकेज गिनता है, इसलिए सूची का जोड़ ऊपर दी गई संख्या से मेल खाता है (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Windows कुंजी के साथ बायाँ या दायाँ तीर पहली बार दबाने पर ही व्यवस्थित विंडो को खिसकाता है",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "पारदर्शी रूप में हल्के वॉलपेपर पर शीर्ष बार का टेक्स्ट गहरा हो जाता है, और इसके बटन स्क्रीन के किनारे तक काम करते हैं",
   "You can paste your password when Wild OS asks for it before a change": "किसी बदलाव से पहले Wild OS पासवर्ड माँगे तो उसे पेस्ट किया जा सकता है",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "पीसी के स्लीप या हाइबरनेट से जागने के बाद आपका फ़िंगरप्रिंट फिर से काम करता है (#849)",
+  "Your phone's texts can be on your other PCs too": "आपके फ़ोन के संदेश आपके दूसरे PC पर भी हो सकते हैं",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "बिना पासवर्ड के डिस्क खोलने पर भी आपका स्टार्टअप PIN बना रहता है, और उसे बंद करने पर फिर से काम करता है (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP फ़ाइलें, वीडियो और संगीत तुरंत बंद होने के बजाय सुरक्षित बॉक्स में खुलते हैं (#854)"
  },

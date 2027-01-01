@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "Η «Αντιστοίχιση δικτυακής μονάδας δίσκου» στα Αρχεία δείχνει τους υπολογιστές και τις συσκευές NAS του δικτύου σας και τους φακέλους που μοιράζονται, οπότε δεν χρειάζεται να πληκτρολογήσετε διεύθυνση (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Τα μενού κλείνουν με ένα γρήγορο δεύτερο κλικ και οι σκιές δεν λάμπουν πια με ανοιχτές αποχρώσεις (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Τα μενού σταματούν χωρίς τελευταίο πήδημα και το κείμενό τους είναι ίσιο στο 125% και στο 150% (#851)",
+  "Messages can fill in sign-in codes for you": "Τα Μηνύματα μπορούν να συμπληρώνουν κωδικούς σύνδεσης για εσάς",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Τα Μηνύματα κρατούν τη θέση σας όσο διαβάζετε παλαιότερα, και το πλαίσιο απάντησης στις ειδοποιήσεις μεγαλώνει καθώς γράφετε",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Μηνύματα: διαβάστε και απαντήστε στις συνομιλίες σας στο Telegram και το Signal σε αυτόν τον υπολογιστή",
   "Music no longer writes its empty folder note over the songs you played last": "Η Μουσική δεν γράφει πια τη σημείωση για άδειο φάκελο πάνω από τα τραγούδια που παίξατε τελευταία",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "Ο διακόπτης κρυπτογραφημένου DNS και ο πάροχός του λειτουργούν ξανά σε δίκτυα όπου δεν έκαναν τίποτα",
   "The PDF app is now Reader, for books, comics and PDFs": "Η εφαρμογή PDF είναι πλέον ο Αναγνώστης, για βιβλία, κόμικς και PDF",
   "The Start and Task view icons are sharp at 125% and other sizes": "Τα εικονίδια Έναρξη και Προβολή εργασιών είναι καθαρά στο 125% και σε άλλα μεγέθη",
-  "The Store's Wild OS page shows our apps with real pictures": "Η σελίδα Wild OS στο Κατάστημα δείχνει τις εφαρμογές μας με πραγματικές εικόνες",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Η ρύθμιση των ηχείων του Surface Laptop 3 δίνει πιο γεμάτες χαμηλομεσαίες συχνότητες αντί για μεγαλύτερη ένταση (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "Η σελίδα Ενημερώσεις μετρά τα πακέτα σε μια έκδοση του Wild OS, ώστε το σύνολο της λίστας να συμφωνεί με τον αριθμό στην κορυφή (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Το πλήκτρο Windows με αριστερό ή δεξί βέλος μετακινεί ένα τακτοποιημένο παράθυρο με το πρώτο πάτημα",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Με τη διαφανή εμφάνιση, το κείμενο της επάνω γραμμής σκουραίνει σε ανοιχτόχρωμες ταπετσαρίες και τα κουμπιά της λειτουργούν έως την άκρη της οθόνης",
   "You can paste your password when Wild OS asks for it before a change": "Ο κωδικός μπορεί να επικολληθεί όταν τον ζητά το Wild OS πριν από μια αλλαγή",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Το δακτυλικό σας αποτύπωμα λειτουργεί ξανά όταν ο υπολογιστής ξυπνά από αναστολή λειτουργίας ή αδρανοποίηση (#849)",
+  "Your phone's texts can be on your other PCs too": "Τα μηνύματα του τηλεφώνου σας μπορούν να είναι και στους άλλους υπολογιστές σας",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Το PIN εκκίνησης διατηρείται όταν ανοίγετε τον δίσκο χωρίς κωδικό πρόσβασης και λειτουργεί ξανά όταν απενεργοποιήσετε αυτή την επιλογή (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "Τα αρχεία ZIP, τα βίντεο και η μουσική ανοίγουν στο ασφαλές κουτί αντί να κλείνουν αμέσως (#854)"
  },

@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "「檔案」中的「連線網路磁碟機」會列出網路上的電腦和 NAS 裝置，以及它們共用的資料夾，不必輸入位址 (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "快速再按一下即可關閉選單，使用淺色調時陰影也不再發光 (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "選單停下時不再跳動，文字在 125% 和 150% 縮放下保持平直 (#851)",
+  "Messages can fill in sign-in codes for you": "「訊息」可以替你填寫登入驗證碼",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "回看以前的訊息時，「訊息」會保持您的位置；彈出通知中的回覆框會隨輸入變大",
   "Messages: read and answer your Telegram and Signal chats on this PC": "訊息：在這台電腦上閱讀和回覆您的 Telegram 與 Signal 聊天",
   "Music no longer writes its empty folder note over the songs you played last": "「音樂」不再把空資料夾提示顯示在你上次播放的歌曲上面",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "在先前沒有作用的網路上，加密 DNS 開關及其提供者恢復正常",
   "The PDF app is now Reader, for books, comics and PDFs": "PDF 應用程式現在是「閱讀器」，可看書籍、漫畫和 PDF",
   "The Start and Task view icons are sharp at 125% and other sizes": "「開始」與「工作檢視」圖示在 125% 和其他大小下清晰顯示",
-  "The Store's Wild OS page shows our apps with real pictures": "市集的 Wild OS 頁面以真實截圖展示我們的應用程式",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Surface Laptop 3 的喇叭調校讓中低音更飽滿，而不是提高音量 (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "「更新」頁面會計算 Wild OS 組建中的套件，因此清單合計與頂端的數字一致 (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Windows 鍵加左右方向鍵，第一次按下就能移動已排列的視窗",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "使用透明外觀時，頂部列的文字在淺色桌布上會變深，按鈕一直到螢幕邊緣都能點按",
   "You can paste your password when Wild OS asks for it before a change": "Wild OS 在變更前要求輸入密碼時，可以貼上密碼",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "電腦從睡眠或休眠中喚醒後，你的指紋可以再次使用 (#849)",
+  "Your phone's texts can be on your other PCs too": "手機上的訊息也可以顯示在你的其他電腦上",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "使用不用密碼解鎖磁碟時，您的開機 PIN 會保留，關閉該選項後即可再次使用 (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP 檔案、影片和音樂可以在安全沙箱中開啟，不再立即關閉 (#854)"
  },

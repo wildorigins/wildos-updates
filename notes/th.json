@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "แมปไดรฟ์เครือข่ายในแอปไฟล์แสดงคอมพิวเตอร์และอุปกรณ์ NAS ในเครือข่ายของคุณ พร้อมโฟลเดอร์ที่แชร์ไว้ จึงไม่ต้องพิมพ์ที่อยู่ (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "เมนูปิดเมื่อคลิกซ้ำอย่างรวดเร็ว และเงาไม่เรืองแสงอีกต่อไปเมื่อใช้โทนสีอ่อน (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "เมนูหยุดนิ่งโดยไม่กระโดดในตอนท้าย และตัวหนังสือเรียงตรงที่ 125% และ 150% (#851)",
+  "Messages can fill in sign-in codes for you": "ข้อความกรอกรหัสลงชื่อเข้าใช้ให้คุณได้",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "ข้อความจะคงตำแหน่งของคุณไว้ขณะอ่านย้อนหลัง และช่องตอบในป๊อปอัปจะขยายตามที่คุณพิมพ์",
   "Messages: read and answer your Telegram and Signal chats on this PC": "ข้อความ: อ่านและตอบแชต Telegram และ Signal ของคุณบนพีซีเครื่องนี้",
   "Music no longer writes its empty folder note over the songs you played last": "แอปเพลงไม่แสดงข้อความโฟลเดอร์ว่างทับเพลงที่คุณเล่นล่าสุดอีกต่อไป",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "สวิตช์ DNS ที่เข้ารหัสและผู้ให้บริการกลับมาใช้งานได้บนเครือข่ายที่เคยไม่มีผล",
   "The PDF app is now Reader, for books, comics and PDFs": "แอป PDF เปลี่ยนเป็นตัวอ่านแล้ว สำหรับหนังสือ การ์ตูน และ PDF",
   "The Start and Task view icons are sharp at 125% and other sizes": "ไอคอนเริ่มและมุมมองงานคมชัดที่ 125% และขนาดอื่น",
-  "The Store's Wild OS page shows our apps with real pictures": "หน้า Wild OS ใน Store แสดงแอปของเราพร้อมภาพจริง",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "การปรับแต่งลำโพงของ Surface Laptop 3 ให้เสียงกลางต่ำที่อิ่มขึ้น แทนที่จะเพิ่มความดัง (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "หน้าการอัปเดตนับแพ็กเกจในบิลด์ของ Wild OS ยอดรวมของรายการจึงตรงกับตัวเลขด้านบน (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "ปุ่ม Windows กับลูกศรซ้ายหรือขวาย้ายหน้าต่างที่จัดเรียงไว้ได้ตั้งแต่กดครั้งแรก",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "ในรูปแบบโปร่งใส ข้อความบนแถบด้านบนจะเป็นสีเข้มบนวอลเปเปอร์สีอ่อน และปุ่มใช้งานได้จนถึงขอบหน้าจอ",
   "You can paste your password when Wild OS asks for it before a change": "วางรหัสผ่านได้เมื่อ Wild OS ถามก่อนทำการเปลี่ยนแปลง",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "ลายนิ้วมือของคุณใช้งานได้อีกครั้งหลังจากพีซีตื่นจากโหมดสลีปหรือไฮเบอร์เนต (#849)",
+  "Your phone's texts can be on your other PCs too": "ข้อความในโทรศัพท์ของคุณอยู่บนพีซีเครื่องอื่นของคุณได้ด้วย",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "PIN เริ่มเครื่องของคุณจะยังถูกเก็บไว้เมื่อคุณเปิดดิสก์โดยไม่ต้องใช้รหัสผ่าน และใช้ได้อีกครั้งเมื่อคุณปิดตัวเลือกนั้น (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ไฟล์ ZIP วิดีโอ และเพลงเปิดในกล่องปลอดภัยได้ ไม่ปิดตัวลงทันทีอีกต่อไป (#854)"
  },

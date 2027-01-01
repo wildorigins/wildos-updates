@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "Mapiraj mrežni pogon u Datotekama prikazuje računala i NAS uređaje na vašoj mreži te mape koje dijele, pa ne morate upisivati adresu (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Izbornici se zatvaraju na brzi drugi klik, a sjene više ne svijetle uz svijetle nijanse (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Izbornici se smire bez zadnjeg skoka, a tekst im je ravan na 125% i 150% (#851)",
+  "Messages can fill in sign-in codes for you": "Poruke mogu upisati kodove za prijavu umjesto vas",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Poruke čuvaju vaše mjesto dok čitate starije, a polje za odgovor u obavijesti raste dok pišete",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Poruke: čitajte svoje razgovore iz Telegrama i Signala i odgovarajte na njih na ovom računalu",
   "Music no longer writes its empty folder note over the songs you played last": "Glazba više ne ispisuje napomenu o praznoj mapi preko pjesama koje ste zadnje slušali",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "Prekidač za šifrirani DNS i odabir pružatelja ponovno rade na mrežama na kojima nisu imali učinka",
   "The PDF app is now Reader, for books, comics and PDFs": "PDF aplikacija sada je Čitač, za knjige, stripove i PDF",
   "The Start and Task view icons are sharp at 125% and other sizes": "Ikone Start i Prikaz zadataka oštre su na 125% i drugim veličinama",
-  "The Store's Wild OS page shows our apps with real pictures": "Stranica Wild OS u Trgovini prikazuje naše aplikacije sa stvarnim slikama",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Ugađanje zvučnika za Surface Laptop 3 daje punije niske srednje tonove umjesto veće glasnoće (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "Stranica Ažuriranja broji pakete u izdanju sustava Wild OS, pa se zbroj popisa slaže s brojem na vrhu (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Tipka Windows sa strelicom lijevo ili desno pomiče raspoređeni prozor na prvi pritisak",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Uz prozirni izgled tekst gornje trake potamni na svijetlim pozadinama, a gumbi rade sve do ruba zaslona",
   "You can paste your password when Wild OS asks for it before a change": "Lozinka se može zalijepiti kad je Wild OS zatraži prije promjene",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Vaš otisak prsta opet radi nakon što se računalo probudi iz mirovanja ili hibernacije (#849)",
+  "Your phone's texts can be on your other PCs too": "Poruke s telefona mogu biti i na vašim drugim računalima",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Vaš PIN za pokretanje ostaje sačuvan kada disk otvarate bez zaporke i ponovno radi kada to isključite (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP datoteke, videozapisi i glazba otvaraju se u sigurnoj kutiji umjesto da se odmah zatvore (#854)"
  },

@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "Dosyalar'daki Ağ sürücüsüne bağlan, ağınızdaki bilgisayarları ve NAS cihazlarını, paylaştıkları klasörlerle birlikte listeler, böylece adres yazmanız gerekmez (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Menüler hızlı bir ikinci tıklamayla kapanıyor, gölgeler de açık renk tonlarında artık parlamıyor (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Menüler son bir sıçrama olmadan yerine oturuyor ve yazıları 125% ve 150% ölçekte düz duruyor (#851)",
+  "Messages can fill in sign-in codes for you": "Mesajlar, oturum açma kodlarını sizin yerinize doldurabilir",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Mesajlar geriye doğru okurken yerinizi korur, bildirimdeki yanıt kutusu da siz yazdıkça büyür",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Mesajlar: Telegram ve Signal sohbetlerinizi bu bilgisayarda okuyun ve yanıtlayın",
   "Music no longer writes its empty folder note over the songs you played last": "Müzik, boş klasör notunu artık son çaldığınız şarkıların üzerine yazmıyor",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "Şifreli DNS anahtarı ve sağlayıcısı, etkisiz kaldığı ağlarda yeniden çalışıyor",
   "The PDF app is now Reader, for books, comics and PDFs": "PDF uygulamasının adı artık Okuyucu; kitaplar, çizgi romanlar ve PDF'ler için",
   "The Start and Task view icons are sharp at 125% and other sizes": "Başlat ve Görev görünümü simgeleri %125 ve diğer boyutlarda net",
-  "The Store's Wild OS page shows our apps with real pictures": "Mağaza'daki Wild OS sayfası uygulamalarımızı gerçek görüntülerle gösterir",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Surface Laptop 3 hoparlör ayarı, sesi yükseltmek yerine alt orta tonları daha dolgun hale getiriyor (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "Güncelleştirmeler sayfası bir Wild OS derlemesindeki paketleri sayıyor, böylece listenin toplamı üstteki sayıyı tutuyor (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Windows tuşu ile sol veya sağ ok, düzenlenmiş pencereyi ilk basışta taşır",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Saydam görünümde üst çubuğun metni açık duvar kâğıtlarında koyulaşır, düğmeleri de ekranın kenarına kadar çalışır",
   "You can paste your password when Wild OS asks for it before a change": "Wild OS bir değişiklikten önce parola istediğinde parola yapıştırılabilir",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Bilgisayar uykudan veya hazırda bekletmeden uyandıktan sonra parmak iziniz yeniden çalışıyor (#849)",
+  "Your phone's texts can be on your other PCs too": "Telefonunuzun mesajları diğer bilgisayarlarınızda da olabilir",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Diski parolasız açtığınızda başlangıç PIN'iniz saklanır ve bunu kapattığınızda yeniden çalışır (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP dosyaları, videolar ve müzikler hemen kapanmak yerine güvenli kutuda açılıyor (#854)"
  },

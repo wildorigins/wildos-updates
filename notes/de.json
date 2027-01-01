@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "Netzlaufwerk verbinden in Dateien zeigt die Computer und NAS-Geräte in Ihrem Netzwerk und die Ordner, die sie freigeben, sodass Sie keine Adresse eingeben müssen (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Menüs schließen sich bei einem schnellen zweiten Klick, und Schatten leuchten bei hellen Farbtönen nicht mehr (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Menüs kommen ohne letzten Ruck zur Ruhe, und ihre Schrift steht bei 125% und 150% gerade (#851)",
+  "Messages can fill in sign-in codes for you": "Nachrichten kann Anmeldecodes für Sie eintragen",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Nachrichten behält die Stelle beim Zurücklesen, und das Antwortfeld in Pop-ups wächst beim Schreiben mit",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Nachrichten: Telegram- und Signal-Chats auf diesem PC lesen und beantworten",
   "Music no longer writes its empty folder note over the songs you played last": "Musik schreibt den Hinweis auf einen leeren Ordner nicht mehr über die zuletzt gespielten Titel",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "Der Schalter für verschlüsseltes DNS und die Anbieterauswahl funktionieren wieder in Netzwerken, in denen sie nichts bewirkten",
   "The PDF app is now Reader, for books, comics and PDFs": "Die PDF-App heißt jetzt Leser, für Bücher, Comics und PDFs",
   "The Start and Task view icons are sharp at 125% and other sizes": "Die Symbole für Start und Aufgabenansicht sind bei 125 % und anderen Größen scharf",
-  "The Store's Wild OS page shows our apps with real pictures": "Die Seite Wild OS im Store zeigt unsere Apps mit echten Bildern",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Die Lautsprecherabstimmung für das Surface Laptop 3 bringt vollere tiefe Mitten statt mehr Lautstärke (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "Die Seite Updates zählt die Pakete in einem Wild OS Build, sodass die Liste zusammen die Zahl oben ergibt (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Die Windows-Taste mit Pfeil links oder rechts verschiebt ein angeordnetes Fenster beim ersten Drücken",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Beim Aussehen „Klar“ wird der Text der oberen Leiste auf hellen Hintergrundbildern dunkel, und ihre Tasten reagieren bis zum Bildschirmrand",
   "You can paste your password when Wild OS asks for it before a change": "Das Passwort lässt sich einfügen, wenn Wild OS vor einer Änderung danach fragt",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Ihr Fingerabdruck funktioniert wieder, nachdem der PC aus dem Energiesparmodus oder Ruhezustand aufgewacht ist (#849)",
+  "Your phone's texts can be on your other PCs too": "Die Nachrichten Ihres Telefons gibt es jetzt auch auf Ihren anderen PCs",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Ihre Start-PIN bleibt erhalten, wenn Sie die Festplatte ohne Kennwort öffnen, und funktioniert wieder, wenn Sie das ausschalten (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP-Dateien, Videos und Musik öffnen sich in der Sicherheitsbox, statt sich sofort wieder zu schließen (#854)"
  },

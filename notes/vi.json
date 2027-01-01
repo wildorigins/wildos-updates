@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "Ánh xạ ổ đĩa mạng trong Tệp liệt kê các máy tính và thiết bị NAS trên mạng của bạn cùng các thư mục mà chúng chia sẻ, nên không cần nhập địa chỉ nào (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Menu đóng lại khi nhấp nhanh lần thứ hai, và bóng không còn phát sáng với tông màu nhạt (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Menu dừng lại không còn giật lần cuối, và chữ thẳng hàng ở 125% và 150% (#851)",
+  "Messages can fill in sign-in codes for you": "Tin nhắn có thể điền mã đăng nhập cho bạn",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Tin nhắn giữ nguyên vị trí khi bạn đọc lại tin cũ, và ô trả lời trong thông báo lớn dần khi bạn viết",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Tin nhắn: đọc và trả lời các cuộc trò chuyện Telegram và Signal của bạn trên PC này",
   "Music no longer writes its empty folder note over the songs you played last": "Nhạc không còn ghi thông báo thư mục trống đè lên những bài bạn nghe gần nhất",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "Công tắc DNS mã hóa và nhà cung cấp hoạt động trở lại trên những mạng mà trước đó chúng không có tác dụng",
   "The PDF app is now Reader, for books, comics and PDFs": "Ứng dụng PDF giờ là Trình đọc, dành cho sách, truyện tranh và PDF",
   "The Start and Task view icons are sharp at 125% and other sizes": "Biểu tượng Bắt đầu và Chế độ xem tác vụ sắc nét ở 125% và các cỡ khác",
-  "The Store's Wild OS page shows our apps with real pictures": "Trang Wild OS trong Cửa hàng giới thiệu các ứng dụng của chúng tôi bằng hình ảnh thật",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Tinh chỉnh loa cho Surface Laptop 3 cho âm trung trầm đầy đặn hơn thay vì tăng âm lượng (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "Trang Bản cập nhật đếm số gói trong một bản dựng Wild OS, nên danh sách khớp với con số ở trên cùng (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Phím Windows cùng mũi tên trái hoặc phải di chuyển cửa sổ đã sắp xếp ngay lần nhấn đầu tiên",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Với giao diện trong suốt, chữ trên thanh trên cùng chuyển sang màu tối trên hình nền sáng, và các nút hoạt động đến tận mép màn hình",
   "You can paste your password when Wild OS asks for it before a change": "Có thể dán mật khẩu khi Wild OS hỏi trước một thay đổi",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Dấu vân tay của bạn hoạt động trở lại sau khi PC thức dậy từ chế độ ngủ hoặc ngủ đông (#849)",
+  "Your phone's texts can be on your other PCs too": "Tin nhắn trên điện thoại cũng có thể có trên các PC khác của bạn",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Mã PIN khởi động của bạn được giữ lại khi bạn mở ổ đĩa không cần mật khẩu, và có tác dụng trở lại khi bạn tắt tùy chọn đó (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "Tệp ZIP, video và nhạc mở được trong hộp an toàn thay vì đóng lại ngay (#854)"
  },

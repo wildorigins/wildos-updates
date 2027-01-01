@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "Rakenduse Failid käsk Vastenda võrgudraiv näitab sinu võrgu arvuteid ja NAS-seadmeid ning nende jagatud kaustu, nii et aadressi pole vaja sisestada (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Menüüd sulguvad kiire teise klõpsuga ja varjud ei helenda enam heledate toonide puhul (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Menüüd jäävad paigale ilma viimase hüppeta ja nende tekst on 125% ja 150% juures sirge (#851)",
+  "Messages can fill in sign-in codes for you": "Sõnumid võib sisselogimiskoodid sinu eest täita",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Sõnumid hoiab su koha, kui loed vanemaid sõnumeid, ja hüpikteate vastuseväli kasvab kirjutades",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Sõnumid: loe oma Telegrami ja Signali vestlusi ning vasta neile selles arvutis",
   "Music no longer writes its empty folder note over the songs you played last": "Muusika ei kirjuta enam tühja kausta märkust viimati kuulatud lugude peale",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "Krüpteeritud DNS-i lüliti ja pakkuja valik töötavad taas võrkudes, kus neist polnud kasu",
   "The PDF app is now Reader, for books, comics and PDFs": "PDF-i rakendus on nüüd Lugeja, raamatute, koomiksite ja PDF-ide jaoks",
   "The Start and Task view icons are sharp at 125% and other sizes": "Stardi ja tegumivaate ikoonid on 125% ja muude suuruste juures teravad",
-  "The Store's Wild OS page shows our apps with real pictures": "Poe Wild OS-i leht näitab meie rakendusi päris piltidega",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Surface Laptop 3 kõlarite häälestus annab suurema helitugevuse asemel täidlasemad madalad kesksagedused (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "Värskenduste leht loeb kokku Wild OS-i järgus olevad paketid, nii et loendi summa klapib ülal oleva arvuga (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Windowsi klahv koos vasak- või paremnoolega liigutab korrastatud akna juba esimese vajutusega",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Läbipaistva välimuse korral muutub ülariba tekst heledal taustal tumedaks ja nupud töötavad ekraani servani",
   "You can paste your password when Wild OS asks for it before a change": "Parooli saab kleepida, kui Wild OS seda enne muudatust küsib",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Teie sõrmejälg töötab jälle, kui arvuti ärkab unerežiimist või talveunerežiimist (#849)",
+  "Your phone's texts can be on your other PCs too": "Telefoni sõnumid võivad olla ka sinu teistes arvutites",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Sinu käivitus-PIN jääb alles, kui avad ketta ilma paroolita, ja töötab taas, kui selle välja lülitad (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP-failid, videod ja muusika avanevad turvakastis, selle asemel et kohe sulguda (#854)"
  },

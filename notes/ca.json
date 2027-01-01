@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "Connecta una unitat de xarxa, a Fitxers, mostra els ordinadors i els dispositius NAS de la teva xarxa i les carpetes que comparteixen, així que no cal escriure cap adreça (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Els menús es tanquen amb un segon clic ràpid, i les ombres ja no brillen amb els tons clars (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Els menús s'aturen sense un últim salt i el text queda recte al 125% i al 150% (#851)",
+  "Messages can fill in sign-in codes for you": "Missatges pot omplir els codis d'inici de sessió per tu",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Missatges manté el lloc on ets mentre llegeixes enrere, i el quadre de resposta dels avisos creix mentre escrius",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Missatges: llegeix i respon els teus xats de Telegram i Signal en aquest PC",
   "Music no longer writes its empty folder note over the songs you played last": "Música ja no escriu l'avís de carpeta buida damunt de les últimes cançons que heu escoltat",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "L'interruptor de DNS xifrat i el seu proveïdor tornen a funcionar a les xarxes on no feien res",
   "The PDF app is now Reader, for books, comics and PDFs": "L'aplicació de PDF ara és Lector, per a llibres, còmics i PDF",
   "The Start and Task view icons are sharp at 125% and other sizes": "Les icones d'Inici i de la vista de tasques es veuen nítides al 125% i en altres mides",
-  "The Store's Wild OS page shows our apps with real pictures": "La pàgina Wild OS de la Botiga mostra les nostres aplicacions amb imatges reals",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "L'ajust dels altaveus del Surface Laptop 3 dona uns mitjos greus més plens en lloc de més volum (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "La pàgina Actualitzacions compta els paquets d'una compilació de Wild OS, de manera que la llista suma el mateix número que hi ha a dalt (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "La tecla Windows amb la fletxa esquerra o dreta mou una finestra organitzada a la primera pulsació",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Amb l'aspecte transparent, el text de la barra superior es torna fosc sobre fons clars i els botons funcionen fins a la vora de la pantalla",
   "You can paste your password when Wild OS asks for it before a change": "La contrasenya es pot enganxar quan Wild OS la demana abans d'un canvi",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "L'empremta digital torna a funcionar quan el PC es desperta de la suspensió o la hibernació (#849)",
+  "Your phone's texts can be on your other PCs too": "Els missatges del telèfon també poden ser als teus altres PC",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "El PIN d'inici es conserva quan obriu el disc sense contrasenya, i torna a funcionar quan desactiveu aquesta opció (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "Els fitxers ZIP, els vídeos i la música s'obren a la caixa segura en lloc de tancar-se de seguida (#854)"
  },

@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "A Fájlok Hálózati meghajtó csatlakoztatása ablaka felsorolja a hálózaton lévő számítógépeket és NAS-eszközöket, valamint a megosztott mappáikat, így nem kell címet beírni (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "A menük egy gyors második kattintásra bezáródnak, és az árnyékok már nem világítanak világos színárnyalatoknál (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "A menük utolsó ugrás nélkül állnak meg, és a szövegük egyenes 125% és 150% mellett (#851)",
+  "Messages can fill in sign-in codes for you": "Az Üzenetek beírhatja Ön helyett a bejelentkezési kódokat",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Az Üzenetek megtartja a helyét visszaolvasás közben, és az értesítés válaszmezője írás közben nő",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Üzenetek: olvassa el és válaszolja meg Telegram- és Signal-csevegéseit ezen a gépen",
   "Music no longer writes its empty folder note over the songs you played last": "A Zene már nem írja az üres mappáról szóló megjegyzést a legutóbb lejátszott számok fölé",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "A Titkosított DNS kapcsolója és szolgáltatója újra működik azokon a hálózatokon, ahol hatástalan volt",
   "The PDF app is now Reader, for books, comics and PDFs": "A PDF-alkalmazás neve mostantól Olvasó, könyvekhez, képregényekhez és PDF-ekhez",
   "The Start and Task view icons are sharp at 125% and other sizes": "A Start és a Feladatnézet ikonja 125%-on és más méretekben is éles",
-  "The Store's Wild OS page shows our apps with real pictures": "Az Áruház Wild OS oldala valódi képekkel mutatja be az alkalmazásainkat",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "A Surface Laptop 3 hangszóróinak hangolása nagyobb hangerő helyett teltebb alsó középhangokat ad (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "A Frissítések oldal megszámolja a Wild OS buildben lévő csomagokat, így a lista összege megegyezik a felül látható számmal (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "A Windows billentyű a bal vagy jobb nyíllal már az első lenyomásra áthelyezi az elrendezett ablakot",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Az átlátszó megjelenésnél a felső sáv szövege világos háttérképen sötétre vált, gombjai pedig a képernyő széléig működnek",
   "You can paste your password when Wild OS asks for it before a change": "A jelszó beilleszthető, amikor a Wild OS egy módosítás előtt kéri",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Az ujjlenyomata újra működik, miután a gép felébred alvó állapotból vagy hibernálásból (#849)",
+  "Your phone's texts can be on your other PCs too": "A telefonja üzenetei a többi számítógépén is ott lehetnek",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Az indítási PIN-kódja megmarad, amikor jelszó nélkül nyitja meg a lemezt, és újra működik, ha ezt kikapcsolja (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "A ZIP-fájlok, a videók és a zenék megnyílnak a biztonságos dobozban, és nem záródnak be azonnal (#854)"
  },

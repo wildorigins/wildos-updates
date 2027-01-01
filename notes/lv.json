@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "Lietotnes Faili iespēja Kartēt tīkla disku parāda jūsu tīkla datorus un NAS ierīces, kā arī to koplietotās mapes, tāpēc adrese nav jāraksta (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Izvēlnes aizveras ar ātru otro klikšķi, un ēnas vairs nespīd ar gaišiem toņiem (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Izvēlnes apstājas bez pēdējā lēciena, un to teksts pie 125% un 150% ir taisns (#851)",
+  "Messages can fill in sign-in codes for you": "Ziņojumi var ierakstīt pierakstīšanās kodus jūsu vietā",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Ziņas saglabā jūsu vietu, kamēr lasāt vecākas ziņas, un atbildes lauks paziņojumā aug rakstot",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Ziņojumi: lasiet savas Telegram un Signal sarunas un atbildiet uz tām šajā datorā",
   "Music no longer writes its empty folder note over the songs you played last": "Mūzika vairs neraksta piezīmi par tukšu mapi pāri pēdējām atskaņotajām dziesmām",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "Šifrētā DNS slēdzis un pakalpojuma sniedzēja izvēle atkal darbojas tīklos, kuros tie neko nedarīja",
   "The PDF app is now Reader, for books, comics and PDFs": "PDF lietotne tagad ir Lasītājs, grāmatām, komiksiem un PDF",
   "The Start and Task view icons are sharp at 125% and other sizes": "Sākuma un uzdevumu skata ikonas ir asas 125% un citos izmēros",
-  "The Store's Wild OS page shows our apps with real pictures": "Veikala Wild OS lapa rāda mūsu lietotnes ar īstiem attēliem",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Surface Laptop 3 skaļruņu noskaņojums dod pilnīgākus zemos vidējos toņus, nevis lielāku skaļumu (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "Lapa Atjauninājumi saskaita pakotnes Wild OS būvējumā, tāpēc saraksta summa sakrīt ar skaitli augšpusē (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Windows taustiņš ar kreiso vai labo bultiņu pārvieto sakārtotu logu ar pirmo nospiedienu",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Ar caurspīdīgo izskatu augšējās joslas teksts uz gaišām tapetēm kļūst tumšs, un pogas darbojas līdz ekrāna malai",
   "You can paste your password when Wild OS asks for it before a change": "Paroli var ielīmēt, kad Wild OS to prasa pirms izmaiņām",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Jūsu pirksta nospiedums atkal darbojas pēc tam, kad dators pamostas no miega režīma vai hibernācijas (#849)",
+  "Your phone's texts can be on your other PCs too": "Tālruņa ziņas var būt arī jūsu pārējos datoros",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Jūsu startēšanas PIN tiek saglabāts, kad atverat disku bez paroles, un atkal darbojas, kad to izslēdzat (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP faili, video un mūzika atveras drošajā kastē, nevis uzreiz aizveras (#854)"
  },

@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "फायली अ‍ॅपमधील \"नेटवर्क ड्राइव्ह मॅप करा\" तुमच्या नेटवर्कवरील संगणक आणि NAS बॉक्स व त्यांनी शेअर केलेली फोल्डर दाखवते, त्यामुळे कोणताही पत्ता टाइप करावा लागत नाही (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "पटकन दुसऱ्यांदा क्लिक केल्यावर मेनू बंद होतात, आणि फिकट रंगछटा असताना सावल्या आता चमकत नाहीत (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "मेनू शेवटी न उडी मारता थांबतात, आणि 125% व 150% वर शब्द सरळ दिसतात (#851)",
+  "Messages can fill in sign-in codes for you": "संदेश तुमच्यासाठी साइन-इन कोड भरू शकतो",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "जुने संदेश वाचताना Messages तुमची जागा जपते, आणि पॉप-अपमधील उत्तराचा चौकट लिहिताना मोठा होतो",
   "Messages: read and answer your Telegram and Signal chats on this PC": "संदेश: या पीसीवर तुमचे Telegram आणि Signal चॅट वाचा आणि उत्तर द्या",
   "Music no longer writes its empty folder note over the songs you played last": "संगीत अॅप आता तुम्ही शेवटी वाजवलेल्या गाण्यांवर रिकाम्या फोल्डरची सूचना दाखवत नाही",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "एन्क्रिप्टेड DNS चा स्विच आणि प्रदाता ज्या नेटवर्कवर काम करत नव्हते तेथे पुन्हा काम करतात",
   "The PDF app is now Reader, for books, comics and PDFs": "PDF ॲप आता वाचक आहे, पुस्तके, कॉमिक्स आणि PDF साठी",
   "The Start and Task view icons are sharp at 125% and other sizes": "प्रारंभ आणि कार्य दृश्य आयकॉन 125% आणि इतर आकारांत स्पष्ट दिसतात",
-  "The Store's Wild OS page shows our apps with real pictures": "स्टोअरमधील Wild OS पान आमची ॲप्स खऱ्या चित्रांसह दाखवते",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Surface Laptop 3 च्या स्पीकर ट्यूनिंगमुळे आवाज वाढण्याऐवजी खालचे मध्यम स्वर अधिक भरदार होतात (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "अपडेट्स पेज Wild OS बिल्डमधील पॅकेजेस मोजते, त्यामुळे यादीची बेरीज वर दिलेल्या संख्येशी जुळते (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Windows की सोबत डावा किंवा उजवा बाण पहिल्याच दाबात मांडलेली विंडो हलवतो",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "क्लिअर रूपात फिकट वॉलपेपरवर शीर्ष बारचा मजकूर गडद होतो आणि त्याची बटणे स्क्रीनच्या कडेपर्यंत चालतात",
   "You can paste your password when Wild OS asks for it before a change": "बदलापूर्वी Wild OS पासवर्ड विचारते तेव्हा तो पेस्ट करता येतो",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "पीसी स्लीप किंवा हायबरनेटमधून जागा झाल्यावर तुमचे फिंगरप्रिंट पुन्हा काम करते (#849)",
+  "Your phone's texts can be on your other PCs too": "तुमच्या फोनचे संदेश तुमच्या इतर पीसीवरही असू शकतात",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "पासवर्डशिवाय डिस्क उघडताना तुमचा स्टार्टअप पिन जपून ठेवला जातो, आणि ते बंद केल्यावर तो पुन्हा काम करतो (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP फायली, व्हिडिओ आणि संगीत लगेच बंद न होता सेफ बॉक्समध्ये उघडतात (#854)"
  },

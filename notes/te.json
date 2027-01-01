@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "ఫైళ్లు యాప్‌లోని \"నెట్‌వర్క్ డ్రైవ్‌ను మ్యాప్ చేయి\" మీ నెట్‌వర్క్‌లోని కంప్యూటర్‌లను, NAS పరికరాలను, అవి షేర్ చేసే ఫోల్డర్‌లను చూపుతుంది, కాబట్టి ఏ చిరునామా టైప్ చేయనవసరం లేదు (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "వెంటనే రెండోసారి క్లిక్ చేస్తే మెనూలు మూసుకుంటాయి, లేత రంగు ఛాయలతో నీడలు ఇకపై మెరవవు (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "మెనూలు చివరి కుదుపు లేకుండా ఆగుతాయి, 125% మరియు 150% వద్ద పదాలు నిటారుగా ఉంటాయి (#851)",
+  "Messages can fill in sign-in codes for you": "సందేశాలు మీ కోసం సైన్-ఇన్ కోడ్‌లను నింపగలదు",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "పాత సందేశాలు చదువుతున్నప్పుడు Messages మీ స్థానాన్ని ఉంచుతుంది, పాప్-అప్‌లోని జవాబు పెట్టె రాసేకొద్దీ పెరుగుతుంది",
   "Messages: read and answer your Telegram and Signal chats on this PC": "సందేశాలు: ఈ PCలో మీ Telegram, Signal చాట్‌లను చదివి, సమాధానం ఇవ్వండి",
   "Music no longer writes its empty folder note over the songs you played last": "మీరు చివరిగా ప్లే చేసిన పాటలపై సంగీతం యాప్ ఇకపై ఖాళీ ఫోల్డర్ సందేశాన్ని రాయదు",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "ఎన్‌క్రిప్టెడ్ DNS స్విచ్, దాని ప్రొవైడర్ పని చేయని నెట్‌వర్క్‌లలో మళ్లీ పని చేస్తాయి",
   "The PDF app is now Reader, for books, comics and PDFs": "PDF యాప్ ఇప్పుడు రీడర్, పుస్తకాలు, కామిక్‌లు, PDFల కోసం",
   "The Start and Task view icons are sharp at 125% and other sizes": "ప్రారంభం మరియు టాస్క్ వ్యూ చిహ్నాలు 125% మరియు ఇతర పరిమాణాల్లో స్పష్టంగా ఉంటాయి",
-  "The Store's Wild OS page shows our apps with real pictures": "స్టోర్‌లోని Wild OS పేజీ మా యాప్‌లను నిజమైన చిత్రాలతో చూపిస్తుంది",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Surface Laptop 3 స్పీకర్ ట్యూనింగ్ శబ్దాన్ని పెంచకుండా, దిగువ మధ్య స్వరాలను మరింత నిండుగా వినిపిస్తుంది (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "నవీకరణలు పేజీ Wild OS బిల్డ్‌లోని ప్యాకేజీలను లెక్కిస్తుంది, కాబట్టి జాబితా మొత్తం పైన ఉన్న సంఖ్యతో సరిపోతుంది (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Windows కీతో ఎడమ లేదా కుడి బాణం మొదటి నొక్కుతోనే అమర్చిన విండోను కదిలిస్తుంది",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "పారదర్శక రూపంలో, లేత వాల్‌పేపర్‌లపై టాప్ బార్ వచనం ముదురుగా మారుతుంది, దాని బటన్‌లు స్క్రీన్ అంచు వరకు పనిచేస్తాయి",
   "You can paste your password when Wild OS asks for it before a change": "మార్పుకు ముందు Wild OS పాస్‌వర్డ్ అడిగినప్పుడు దాన్ని పేస్ట్ చేయవచ్చు",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "PC నిద్ర లేదా హైబర్నేట్ నుండి మేల్కొన్న తర్వాత మీ వేలిముద్ర మళ్లీ పనిచేస్తుంది (#849)",
+  "Your phone's texts can be on your other PCs too": "మీ ఫోన్ సందేశాలు మీ ఇతర PCలలో కూడా ఉండవచ్చు",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "పాస్‌వర్డ్ లేకుండా డిస్క్‌ను తెరిచినప్పుడు కూడా మీ ప్రారంభ పిన్ అలాగే ఉంటుంది, దాన్ని ఆఫ్ చేస్తే మళ్లీ పని చేస్తుంది (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP ఫైళ్లు, వీడియోలు, సంగీతం వెంటనే మూసుకుపోకుండా సేఫ్ బాక్స్‌లో తెరుచుకుంటాయి (#854)"
  },

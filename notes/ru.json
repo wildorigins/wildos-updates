@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "«Подключить сетевой диск» в Файлах показывает компьютеры и устройства NAS в вашей сети и папки, к которым они открыли доступ, так что вводить адрес не нужно (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Меню закрываются при быстром втором щелчке, а тени больше не светятся при светлых оттенках (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Меню останавливаются без последнего скачка, а текст в них ровный при 125% и 150% (#851)",
+  "Messages can fill in sign-in codes for you": "Сообщения могут вводить коды входа за вас",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Сообщения сохраняют ваше место при чтении старой переписки, а поле ответа в уведомлении растёт по мере ввода",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Сообщения: читайте чаты Telegram и Signal и отвечайте на них на этом компьютере",
   "Music no longer writes its empty folder note over the songs you played last": "Музыка больше не выводит сообщение о пустой папке поверх песен, которые вы слушали последними",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "Переключатель шифрованного DNS и выбор провайдера снова работают в сетях, где они ни на что не влияли",
   "The PDF app is now Reader, for books, comics and PDFs": "Приложение для PDF теперь называется Читалка: книги, комиксы и PDF",
   "The Start and Task view icons are sharp at 125% and other sizes": "Значки «Пуск» и «Представление задач» чёткие при 125% и других размерах",
-  "The Store's Wild OS page shows our apps with real pictures": "Страница Wild OS в Магазине показывает наши приложения с настоящими снимками",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Настройка динамиков Surface Laptop 3 даёт более насыщенную нижнюю середину, а не большую громкость (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "Страница «Обновления» считает пакеты в сборке Wild OS, поэтому список сходится с числом вверху (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Клавиша Windows со стрелкой влево или вправо перемещает упорядоченное окно с первого нажатия",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "При прозрачном виде текст верхней панели темнеет на светлых обоях, а её кнопки работают до самого края экрана",
   "You can paste your password when Wild OS asks for it before a change": "Пароль можно вставить, когда Wild OS запрашивает его перед изменением",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Отпечаток пальца снова работает после выхода компьютера из сна или гибернации (#849)",
+  "Your phone's texts can be on your other PCs too": "Сообщения телефона могут быть и на других ваших компьютерах",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Ваш ПИН-код запуска сохраняется, когда вы открываете диск без пароля, и снова действует, когда вы это выключаете (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP-файлы, видео и музыка открываются в песочнице, а не закрываются сразу (#854)"
  },

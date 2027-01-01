@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "Netwerkverbinding maken in Bestanden toont de computers en NAS-apparaten in je netwerk en de mappen die ze delen, dus je hoeft geen adres te typen (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Menu's sluiten bij een snelle tweede klik, en schaduwen gloeien niet meer bij lichte tinten (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Menu's komen tot rust zonder laatste sprong en de tekst staat recht bij 125% en 150% (#851)",
+  "Messages can fill in sign-in codes for you": "Berichten kan aanmeldcodes voor je invullen",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Berichten houdt je plek vast terwijl je terugleest, en het antwoordvak in pop-ups groeit mee terwijl je typt",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Berichten: lees en beantwoord je Telegram- en Signal-chats op deze pc",
   "Music no longer writes its empty folder note over the songs you played last": "Muziek zet de melding over een lege map niet meer over de nummers heen die je het laatst hebt afgespeeld",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "De schakelaar voor versleutelde DNS en de provider werken weer op netwerken waar ze niets deden",
   "The PDF app is now Reader, for books, comics and PDFs": "De PDF-app heet nu Lezer, voor boeken, strips en PDF's",
   "The Start and Task view icons are sharp at 125% and other sizes": "De pictogrammen van Start en Taakweergave zijn scherp op 125% en andere formaten",
-  "The Store's Wild OS page shows our apps with real pictures": "De pagina Wild OS in de Store toont onze apps met echte afbeeldingen",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "De luidsprekerafstelling voor de Surface Laptop 3 geeft vollere lage middentonen in plaats van meer volume (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "De pagina Updates telt de pakketten in een Wild OS-build, zodat de lijst klopt met het getal bovenaan (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "De Windows-toets met pijl links of rechts verplaatst een geschikt venster bij de eerste druk",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Bij het transparante uiterlijk wordt de tekst op de bovenbalk donker op lichte achtergronden, en werken de knoppen tot aan de schermrand",
   "You can paste your password when Wild OS asks for it before a change": "Het wachtwoord kan worden geplakt wanneer Wild OS erom vraagt vóór een wijziging",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Je vingerafdruk werkt weer nadat de pc uit de slaapstand of sluimerstand komt (#849)",
+  "Your phone's texts can be on your other PCs too": "De berichten van je telefoon kunnen ook op je andere pc's staan",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Je opstartpincode blijft bewaard als je de schijf zonder wachtwoord opent, en werkt weer als je dat uitschakelt (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "ZIP-bestanden, video's en muziek openen in de veilige box in plaats van meteen weer te sluiten (#854)"
  },

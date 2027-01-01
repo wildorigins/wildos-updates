@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "Ipinapakita ng I-map ang network drive sa Files ang mga computer at NAS box sa network mo at ang mga folder na ibinabahagi nila, kaya walang address na kailangang i-type (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Nagsasara ang mga menu sa mabilis na pangalawang click, at hindi na nagliliwanag ang mga anino sa mapupusyaw na tint (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Humihinto ang mga menu nang walang huling talon, at tuwid ang mga salita sa 125% at 150% (#851)",
+  "Messages can fill in sign-in codes for you": "Kayang ilagay ng Mga Mensahe ang mga sign-in code para sa iyo",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Pinananatili ng Messages ang puwesto mo habang binabasa ang mga nauna, at lumalaki ang kahon ng sagot sa pop-up habang nagsusulat ka",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Mga Mensahe: basahin at sagutin ang mga chat mo sa Telegram at Signal sa PC na ito",
   "Music no longer writes its empty folder note over the songs you played last": "Hindi na isinusulat ng Musika ang paalala nito sa walang lamang folder sa ibabaw ng mga kantang huli mong pinatugtog",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "Gumagana na ulit ang switch ng Encrypted DNS at ang provider nito sa mga network kung saan wala itong nagagawa",
   "The PDF app is now Reader, for books, comics and PDFs": "Reader na ngayon ang PDF app, para sa mga aklat, komiks at PDF",
   "The Start and Task view icons are sharp at 125% and other sizes": "Malinaw na ang mga icon ng Start at Task view sa 125% at iba pang laki",
-  "The Store's Wild OS page shows our apps with real pictures": "Ipinapakita ng pahinang Wild OS sa Store ang mga app namin na may totoong larawan",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Mas buong low mids ang ibinibigay ng speaker tuning ng Surface Laptop 3 sa halip na mas malakas na volume (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "Binibilang ng pahinang Mga Update ang mga package sa isang Wild OS build, kaya tugma ang kabuuan ng listahan sa numero sa itaas (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Inililipat ng Windows key na may Left o Right ang nakaayos na window sa unang pindot",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Sa hitsurang Clear, dumidilim ang teksto sa top bar sa mapusyaw na wallpaper, at gumagana ang mga button nito hanggang sa gilid ng screen",
   "You can paste your password when Wild OS asks for it before a change": "Puwedeng i-paste ang password kapag hinihingi ito ng Wild OS bago ang isang pagbabago",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Gumagana na ulit ang fingerprint mo pagkagising ng PC mula sa sleep o hibernation (#849)",
+  "Your phone's texts can be on your other PCs too": "Maaari ding nasa iba mong PC ang mga text ng telepono mo",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "Mananatili ang PIN mo sa start-up kapag binubuksan mo ang disk nang walang password, at gagana ulit ito kapag in-off mo iyon (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "Bumubukas sa safe box ang mga ZIP file, video at musika sa halip na magsara agad (#854)"
  },

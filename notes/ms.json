@@ -70,6 +70,7 @@
   "Map network drive in Files lists the computers and NAS boxes on your network and the folders they share, so there is no address to type (D828)": "Petakan pemacu rangkaian dalam Fail menyenaraikan komputer dan peranti NAS pada rangkaian anda serta folder yang dikongsi, jadi tiada alamat yang perlu ditaip (D828)",
   "Menus close on a quick second click, and shadows no longer glow with light tints (#897, #922)": "Menu ditutup dengan klik kedua yang pantas, dan bayang tidak lagi bercahaya dengan rona cerah (#897, #922)",
   "Menus settle without a last jump, and their words sit straight at 125% and 150% (#851)": "Menu berhenti tanpa lompatan terakhir, dan tulisannya lurus pada 125% dan 150% (#851)",
+  "Messages can fill in sign-in codes for you": "Mesej boleh mengisi kod daftar masuk untuk anda",
   "Messages keeps your place while you read back, and the reply box in pop-ups grows as you write": "Mesej mengekalkan tempat anda semasa membaca ke belakang, dan kotak balasan dalam pop timbul membesar semasa anda menulis",
   "Messages: read and answer your Telegram and Signal chats on this PC": "Mesej: baca dan balas sembang Telegram dan Signal anda pada PC ini",
   "Music no longer writes its empty folder note over the songs you played last": "Muzik tidak lagi memaparkan nota folder kosong di atas lagu yang terakhir anda mainkan",
@@ -129,7 +130,6 @@
   "The Encrypted DNS switch and its provider work again on networks where they did nothing": "Suis DNS disulitkan dan penyedianya berfungsi semula pada rangkaian yang sebelum ini tiada kesan",
   "The PDF app is now Reader, for books, comics and PDFs": "Aplikasi PDF kini ialah Pembaca, untuk buku, komik dan PDF",
   "The Start and Task view icons are sharp at 125% and other sizes": "Ikon Mula dan Paparan tugas tajam pada 125% dan saiz lain",
-  "The Store's Wild OS page shows our apps with real pictures": "Halaman Wild OS di Gedung menunjukkan aplikasi kami dengan gambar sebenar",
   "The Surface Laptop 3 speaker tuning gives fuller low mids instead of more volume (#676)": "Penalaan pembesar suara Surface Laptop 3 memberikan nada tengah rendah yang lebih penuh, bukannya bunyi yang lebih kuat (#676)",
   "The Updates page counts the packages in a Wild OS build, so the list adds up to the number at the top (#862)": "Halaman Kemas kini mengira pakej dalam binaan Wild OS, jadi jumlah senarai sepadan dengan nombor di bahagian atas (#862)",
   "The Windows key with Left or Right moves an arranged window on the first press": "Kekunci Windows dengan anak panah kiri atau kanan mengalihkan tetingkap tersusun pada tekanan pertama",
@@ -187,6 +187,7 @@
   "With the Clear look, text on the top bar turns dark on light wallpapers, and its buttons work right up to the edge of the screen": "Dengan rupa Lutsinar, teks bar atas menjadi gelap pada kertas dinding cerah, dan butangnya berfungsi hingga ke tepi skrin",
   "You can paste your password when Wild OS asks for it before a change": "Kata laluan boleh ditampal apabila Wild OS memintanya sebelum perubahan",
   "Your fingerprint works again after the PC wakes from sleep or hibernation (#849)": "Cap jari anda berfungsi semula selepas PC bangun daripada tidur atau hibernasi (#849)",
+  "Your phone's texts can be on your other PCs too": "Mesej telefon anda juga boleh berada di PC anda yang lain",
   "Your start-up PIN is kept when you open the disk without a password, and works again when you turn that off (#865)": "PIN permulaan anda disimpan apabila anda membuka cakera tanpa kata laluan, dan berfungsi semula apabila anda mematikannya (#865)",
   "ZIP files, videos and music open in the safe box instead of closing straight away (#854)": "Fail ZIP, video dan muzik dibuka dalam kotak selamat dan tidak lagi terus tertutup (#854)"
  },
