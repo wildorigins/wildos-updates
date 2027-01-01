@@ -2,6 +2,80 @@
  "version": 1,
  "builds": [
   {
+   "build": 2791,
+   "commit": "1f9329bcb9beea7e0a195d3b98d76f4d14355eff",
+   "date": "2027-01-01T14:54:49Z",
+   "items": [
+    {
+     "category": "new",
+     "text": "Copy the one-time passcode in an email straight from its notification",
+     "packages": [
+      "wildos-mail"
+     ]
+    },
+    {
+     "category": "new",
+     "text": "Block ads and trackers in every app with AdGuard, in Settings, Advanced protection, Encrypted DNS",
+     "packages": [
+      "wildos-settings"
+     ],
+     "settings": "advancedprotection"
+    },
+    {
+     "category": "fixed",
+     "text": "Windows apps no longer vanish from Start after you close them (#944)",
+     "packages": [
+      "wildos-winmode"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Widgets and the taskbar underglow fade in place as the overview opens (#908)",
+     "packages": [
+      "kwin"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Taskbar icons sit exactly in the middle of their buttons (#912)",
+     "packages": [
+      "wildos-branding"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "Settings Home keeps its cards a sensible height in a tall window (#907)",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "The Encrypted DNS switch and its provider work again on networks where they did nothing",
+     "packages": [
+      "wildos-settings"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "No thin gap under a window's title bar at 125% and 175% (#905)",
+     "packages": [
+      "wildos-branding",
+      "wildos-shell"
+     ]
+    },
+    {
+     "category": "fixed",
+     "text": "App icons beside the clock are sharp at every scale (#901)",
+     "packages": [
+      "wildos-branding",
+      "wildos-shell",
+      "wildos-ui"
+     ]
+    }
+   ]
+  },
+  {
    "build": 2777,
    "commit": "8781821227e3c8beb9e76c58a2d6581a8bd42a2c",
    "date": "2027-01-01T14:04:26Z",
@@ -1723,110 +1797,6 @@
      "text": "Vulkan apps and games start again on NVIDIA cards that use the 580 driver, such as the GTX 10 series (#779)",
      "packages": [
       "wildos-settings"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2454,
-   "commit": "45c25db249b5f38d269b81714df55920a4a41b74",
-   "date": "2026-12-30T10:08:12Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Terminal: Open in Files in the right-click menu opens the folder you are in (#704)",
-     "packages": [
-      "wildos-terminal"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Files: Paste saves a copied picture into the folder as a picture file (#756)",
-     "packages": [
-      "wildos-files"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Store: Add to desktop sits next to Open once an app is installed (#566)",
-     "packages": [
-      "wildos-store"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Capture: Ctrl+C while choosing an area copies it and closes (#729)",
-     "packages": [
-      "wildos-capture"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Capture: Black out tool for hiding things, and a thick pen and black ink (#730)",
-     "packages": [
-      "wildos-capture"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Windows desktop: a Full screen button, and a setting to always open it full screen (#577)",
-     "packages": [
-      "wildos-rdp",
-      "wildos-settings",
-      "wildos-winmode"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Advanced protection: a switch to restart at the first fault in the system, off unless you turn it on",
-     "packages": [
-      "wildos-base",
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Stop charging a laptop's battery at 60, 70, 80 or 90% in Settings, System, Power and battery (#751)",
-     "packages": [
-      "wildos-settings",
-      "wildos-system-dialogs"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Choose how to right-click by pressing the touchpad: the bottom right corner, or two fingers anywhere (#632)",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Change the server, keys, addresses and DNS of a saved VPN without removing it (#711)",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "new",
-     "text": "Dark taskbar with light app windows, or the other way round, with Custom in Settings, Personalisation (#758)",
-     "packages": [
-      "wildos-settings",
-      "wildos-ui"
-     ]
-    },
-    {
-     "category": "improved",
-     "text": "When Quad9 does not answer, Cloudflare looks names up instead, also encrypted",
-     "packages": [
-      "wildos-settings"
-     ]
-    },
-    {
-     "category": "fixed",
-     "text": "The start-up screen is no longer coarse and stretched on PCs whose firmware picks the wrong screen size",
-     "packages": [
-      "wildos-base",
-      "wildos-branding"
      ]
     }
    ]
