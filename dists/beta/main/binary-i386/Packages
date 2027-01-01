@@ -1591,20 +1591,20 @@ Description: Wild OS base system
 
 Package: wildos-branding
 Architecture: all
-Version: 0.1.399+r2829
+Version: 0.1.400+r2839
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 95749
+Installed-Size: 95751
 Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.147), wildos-shell (>= 0.1.161), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.32), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth (>= 24.004.60-5+wildos2~), plymouth-label, console-setup, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
 Conflicts: plasma-welcome
-Filename: pool/beta/wildos-branding_0.1.399+r2829_all.deb
-Size: 41584024
-MD5sum: e81aaf9ba445797ff99067ddf934fc69
-SHA1: 91d3b071e171998282d5984ea9c5c31aa32f1320
-SHA256: bd0770b65eb0aff1c5fd8d180baa6a7c25d511266cd4b1d69359d23629a08373
-SHA512: ad79ace2a301f7b2b6c13be64cb752dc1481e8942966ab9401622a586908c2aae4255ca9d337665597f90c887a537602e663e16e12f0569930bca5ff632909b4
+Filename: pool/beta/wildos-branding_0.1.400+r2839_all.deb
+Size: 41584592
+MD5sum: 9b95c43d0c0c231b1decee85d14622fa
+SHA1: d4518d9c67a279b463c349b976df6f3bf1d8dc34
+SHA256: 7f128e395131312718977465706d44da4bd84e6ed8d23ae9c67a177fdb68d25f
+SHA512: 2d603ec55fb4c3391c1b05b092d961c81d04c721a83d2e3c262bd54432b1da7a24d108cf6fd70aaf6cae072e75e842cbd5560391d14d53c4b7e0790827790a89
 Description: Wild OS look and feel
  The Wild OS desktop as drawn in the Wild OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -1680,7 +1680,7 @@ Description: Fluent icon theme, yellow, for Wild OS
 
 Package: wildos-fonts
 Architecture: all
-Version: 0.1.399+r2829
+Version: 0.1.400+r2839
 Multi-Arch: foreign
 Priority: optional
 Section: x11
@@ -1688,12 +1688,12 @@ Source: wildos-branding
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 312
 Depends: fontconfig
-Filename: pool/beta/wildos-fonts_0.1.399+r2829_all.deb
-Size: 132272
-MD5sum: 6f91a5676832fff59c90252fbd99ea7c
-SHA1: 8aa7fc97a7805721bd0ad9c3a053e714af53dcd5
-SHA256: 871302202b4d8ad35c99efcf7fd4e593f97ef366413f1365e9f58da977fd9fa6
-SHA512: 5a0590a06e16c6deea36c0f7a6687ceb1169041d15218c89efe3a9dd635f54fd8f418fcecc91321de461d9712f64305e9803bf0b8fe5acc192051a55eb9ecd62
+Filename: pool/beta/wildos-fonts_0.1.400+r2839_all.deb
+Size: 132300
+MD5sum: c20ccf44318c01f9b662638206f4409e
+SHA1: 79fbb23a776970c1c54ddaa8383b7e16cbafdab9
+SHA256: 243508f392e44a883e87e69f64512747f5766859c84097122e921dfdee1e4fa5
+SHA512: 2ac85be4ce0cc5b0fd9f4332463e21f52d4e90978b653daf09eb3d4a0a6f546ec664d4f574b48518a17f6dd58143e8f27a5997707ab9e32ac71c66a591abceb3
 Description: Albert Sans, the Wild OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Wild OS app, the
@@ -1841,26 +1841,26 @@ Description: Wild OS handler for Windows programs
 
 Package: wildos-slides
 Architecture: all
-Version: 0.1.37+r2438
+Version: 0.1.38+r2839
 Priority: optional
 Section: editors
 Source: wildos-office
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 64
 Depends: wildos-office (>= 0.1.6), libreoffice-impress
-Filename: pool/beta/wildos-slides_0.1.37+r2438_all.deb
-Size: 14708
-MD5sum: 2a258a736988dd4e056d4c07b007664c
-SHA1: b5f4d547c845dfb299df3db930b42eb3ea71fa80
-SHA256: a73a1619d9f2439a1a62fa4b0e1d2b508f5c2165ec53ecf94fe9ef9096e30981
-SHA512: cbab7d0af8ac3774fe70f0061b46ef9db2a8c2069efc62e9102ce188d797ff9ddb32b5f4d482c73eff64b3f715392133de4fed28fea8e74fc6aca24bede5999f
+Filename: pool/beta/wildos-slides_0.1.38+r2839_all.deb
+Size: 14776
+MD5sum: c93ec5698eda5aaa5203b18f0e90bbe6
+SHA1: 11a626390ec87c831e0e6f4a8adb0c4359d1a651
+SHA256: b55e7bf299cdee9f4ddcf5890566b84ca034aa9eb66a3b3029f94a0b07cfccce
+SHA512: 031c24a94c14f2af395dca64c4063412789f7d45f8d0c2e342bd0486e7db398e3374a1d9da1d41db3cc67be35c68cf25197394cef3a2174eafd0f64580c8170a
 Description: Wild OS Slides
  Presentations for Wild OS, part of Wild OS Office. PowerPoint files open
  with it and save back as .pptx.
 
 Package: wildos-tables
 Architecture: all
-Version: 0.1.37+r2438
+Version: 0.1.38+r2839
 Priority: optional
 Section: editors
 Source: wildos-office
@@ -1869,12 +1869,12 @@ Installed-Size: 32
 Depends: wildos-office (>= 0.1.6), libreoffice-calc
 Breaks: wildos-office (<< 0.1.4~)
 Replaces: wildos-office (<< 0.1.4~)
-Filename: pool/beta/wildos-tables_0.1.37+r2438_all.deb
-Size: 10728
-MD5sum: fb4022957dd06cb25ca454a766dc0909
-SHA1: 758a2783ceb3a85e516c4d6a7a7a2b943c730243
-SHA256: ed49f9b2aa908db1c729754724f53ca8991cd319b0921a516e5e018080db5cc7
-SHA512: 493b43a0112c6c7d19a64c4af7d074b0a2bc28b60a44fdcb1ed3e8b22fefb5a790d17fe7c6bf824e1358e31d5f0349a8bb24dd406f1fde41ac8da35c2bec93ec
+Filename: pool/beta/wildos-tables_0.1.38+r2839_all.deb
+Size: 10796
+MD5sum: 585d8bfdc2c021969a3856d1395e465f
+SHA1: 71871eb62dbdc6d64f5ce7117f0818847ea0684a
+SHA256: 583d6904083e91215c676fb3ae1675647be82244120c64936bfd8db5b885c78d
+SHA512: 847ffd5ee6510489793f2da7ff6ecae8b8043584daa86bc4d118fe1bce967d081a093be5df1b04fabe1806e5983579a05d19dfef11a5a2869fc18d1f53c91f7b
 Description: Wild OS Tables
  Spreadsheets for Wild OS, part of Wild OS Office. Excel files open with
  it and save back as .xlsx.
@@ -1926,7 +1926,7 @@ Description: Wild OS Windows mode, the virtual PC it runs on
 
 Package: wildos-write
 Architecture: all
-Version: 0.1.37+r2438
+Version: 0.1.38+r2839
 Priority: optional
 Section: editors
 Source: wildos-office
@@ -1935,12 +1935,12 @@ Installed-Size: 34
 Depends: wildos-office (>= 0.1.6), libreoffice-writer
 Breaks: wildos-office (<< 0.1.4~)
 Replaces: wildos-office (<< 0.1.4~)
-Filename: pool/beta/wildos-write_0.1.37+r2438_all.deb
-Size: 10892
-MD5sum: 829f2981603f5c37e257f338ec1ae269
-SHA1: bc16dcd280d81fb64988c3d15d8997b3786a6447
-SHA256: f29de8850283a7f445e71a6da85c4e664a7278c5ebfa2a1f8c56595bc3ca1732
-SHA512: bd29903e82015cf06cfb8e7d71e53c09674c532241cbfb0f3645d4662da9dd235dea9d462b5fa62170fcf0c3293960eadcb713230d250897f5bd7b3b9135607b
+Filename: pool/beta/wildos-write_0.1.38+r2839_all.deb
+Size: 10956
+MD5sum: ad59ecc4d3dc23b887a1d446369299a6
+SHA1: bbd778f28b00df515fc4c5a38da3c9092a4b8ddb
+SHA256: 0abbf68c8bb7a9fadb2f208d880afcb5ff042d4e8e96eafdb95baed9a249d9eb
+SHA512: 28a6c3d77a23716dc5fc84ec430f49f933f7853073b691f80cf4f2cba49e7727c1cda991ff5d0e72c5b024832cc5ca6877fd86350f5a6f0efe01715fa0b6eed3
 Description: Wild OS Write
  Documents for Wild OS, part of Wild OS Office. Word files open with it
  and save back as .docx.
