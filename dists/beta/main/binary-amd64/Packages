@@ -9141,20 +9141,20 @@ Description: Wild OS base system
 
 Package: wildos-branding
 Architecture: all
-Version: 0.1.397+r2822
+Version: 0.1.399+r2829
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 95748
-Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.146), wildos-shell (>= 0.1.161), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.32), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth (>= 24.004.60-5+wildos2~), plymouth-label, console-setup, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
+Installed-Size: 95749
+Depends: dconf-gsettings-backend | gsettings-backend, wildos-fonts, wildos-ui (>= 0.1.147), wildos-shell (>= 0.1.161), wildos-helpers (>= 0.1.0), wildos-overlays (>= 0.1.32), wildos-desktop-view, wildos-edgewidgets (>= 0.1.22), kbd, wildos-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth (>= 24.004.60-5+wildos2~), plymouth-label, console-setup, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
 Conflicts: plasma-welcome
-Filename: pool/beta/wildos-branding_0.1.397+r2822_all.deb
-Size: 41584352
-MD5sum: a2ccb2e176d13885d4be4cc6c0e90f6e
-SHA1: 427df9290a1b662989325094ed5f335ee708b391
-SHA256: 684af857a3c579ccb989089da0d23753346a8ed68c9c1068d14164ba92d62282
-SHA512: 97e4da65b2b67fc424d6f25351ed14fc7dd80c7f98d3fd6b1c127a6fa4acc2bdf8b50f4beff14a35de60dc64bc6c43a153e68cb7da0949cfb3842ed569b11de4
+Filename: pool/beta/wildos-branding_0.1.399+r2829_all.deb
+Size: 41584024
+MD5sum: e81aaf9ba445797ff99067ddf934fc69
+SHA1: 91d3b071e171998282d5984ea9c5c31aa32f1320
+SHA256: bd0770b65eb0aff1c5fd8d180baa6a7c25d511266cd4b1d69359d23629a08373
+SHA512: ad79ace2a301f7b2b6c13be64cb752dc1481e8942966ab9401622a586908c2aae4255ca9d337665597f90c887a537602e663e16e12f0569930bca5ff632909b4
 Description: Wild OS look and feel
  The Wild OS desktop as drawn in the Wild OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -9450,20 +9450,20 @@ Description: Fluent icon theme, yellow, for Wild OS
 
 Package: wildos-fonts
 Architecture: all
-Version: 0.1.397+r2822
+Version: 0.1.399+r2829
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Source: wildos-branding
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 311
+Installed-Size: 312
 Depends: fontconfig
-Filename: pool/beta/wildos-fonts_0.1.397+r2822_all.deb
-Size: 132096
-MD5sum: 5a849a7ba174545a1929880cdc55188d
-SHA1: cac1fb81d3e258a72b982703d0579af84a215683
-SHA256: 40cb98995a118f44842c2bf44d416daaf94022111eeeb04b32a0b4183acf4f21
-SHA512: 86433e0ed74b300c20e639820fee802063fe088a36260995a86f002c8e2b9090a15ffd4622030a453491cd2b8ca36f5d199f29288acedb278c19bc6eae183f23
+Filename: pool/beta/wildos-fonts_0.1.399+r2829_all.deb
+Size: 132272
+MD5sum: 6f91a5676832fff59c90252fbd99ea7c
+SHA1: 8aa7fc97a7805721bd0ad9c3a053e714af53dcd5
+SHA256: 871302202b4d8ad35c99efcf7fd4e593f97ef366413f1365e9f58da977fd9fa6
+SHA512: 5a0590a06e16c6deea36c0f7a6687ceb1169041d15218c89efe3a9dd635f54fd8f418fcecc91321de461d9712f64305e9803bf0b8fe5acc192051a55eb9ecd62
 Description: Albert Sans, the Wild OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Wild OS app, the
@@ -9492,20 +9492,20 @@ Description: Wild OS Games
 
 Package: wildos-help
 Architecture: amd64
-Version: 0.1.33+r2819
+Version: 0.1.35+r2829
 Priority: optional
 Section: utils
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 43847
+Installed-Size: 43849
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libonnxruntime1.21 (>= 1.21.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libseccomp2 (>= 0.0.0~20120605), libstdc++6 (>= 13.1), default-dbus-session-bus | dbus-session-bus, wildos-ui (>= 0.1.134), qt6-svg-plugins, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window
 Breaks: wildos-report (<< 0.1.47)
 Replaces: wildos-report (<< 0.1.47)
-Filename: pool/beta/wildos-help_0.1.33+r2819_amd64.deb
-Size: 27485680
-MD5sum: e5c1613e4be6bd7358f295101c4c3995
-SHA1: a82e37dae0d2d69f5edf18a0362b5c7fd8c5883a
-SHA256: 655818e26ce91e36a4ee3aa39bd7c72d47be217707fc6931c0bc999b323facfa
-SHA512: a08dd2e1847dbd48694beaa583f377ee7da650cdf31803f5b437c7f05b34e6ffdbbf53a79a5f896ba8059d36d23aa0d7fe64f57067084e76362b5fe066208f0e
+Filename: pool/beta/wildos-help_0.1.35+r2829_amd64.deb
+Size: 27484980
+MD5sum: 5274102c13e99ad214423a5c0a3e86b1
+SHA1: 252f8e3abeff8b70dd8cb50904c9ee5844880db2
+SHA256: 3cdff454132396e70e351de32631c95268a844550e3c80ccf7e896681db38150
+SHA512: 31add47b3f1b925048c5047472dd1f1d2242776a92dbd1b560520f6183987769699e231444b38da3bb02c7cf61ea864445925c7ff95465bb7fbe9c255b54106d
 Description: Wild OS Help, and search that understands questions
  Help has every guide on this PC, and works without internet.
  The guides from help.wildos.io, in every language they are translated to,
@@ -9834,18 +9834,18 @@ Description: Wild OS Music
 
 Package: wildos-notes
 Architecture: amd64
-Version: 0.1.27+r2810
+Version: 0.1.28+r2829
 Priority: optional
 Section: editors
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 1838
+Installed-Size: 1850
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2), wildos-ui (>= 0.1.109), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript
-Filename: pool/beta/wildos-notes_0.1.27+r2810_amd64.deb
-Size: 426808
-MD5sum: 3030dfb20b9bc252bc7022508c67d6e6
-SHA1: bbf93a47586fa834b05e754c0f95a741a8b3dc9b
-SHA256: 5a10853c5d2055c338e886628d8da06b3cf1aa324f18563ca741852a543de596
-SHA512: 90845a1d2f42274ea77b022bdaf2ea79f17eec522c920514c5193bfc0e85a427df08640caea1236c9a6d39171e62541800028419eb51450d5c6d419b573672c3
+Filename: pool/beta/wildos-notes_0.1.28+r2829_amd64.deb
+Size: 431148
+MD5sum: 629ff1af623d7c6a7055e35ce5440259
+SHA1: 0d71e5c856cba8fb62e0b95674d72917b1c6d7ed
+SHA256: 6203a55442c4877e6ae4bad5a1ac993a63117dc098f0a3055a93daa2e37ea790
+SHA512: 8fe89f303c624c4674e79685a695754fa0f3c58e6d361e2e7482c452ddb3d1d89e636854da935cf778e027e36e8755af17d27dcae1ffd3d0700587a1c2ac10b0
 Description: Wild OS Notes
  Notes keeps notes in notebooks, with checklists, headings, links,
  pictures and tables, pinned notes and # tags, and searches every title
@@ -10272,20 +10272,20 @@ Description: Wild OS helpers in one process
 
 Package: wildos-settings
 Architecture: amd64
-Version: 0.1.411+r2813
+Version: 0.1.412+r2829
 Priority: optional
 Protected: yes
 Section: admin
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 61523
-Depends: libc6 (>= 2.38), libcups2t64 (>= 2.0.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6archive6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilsquick6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6screen8 (>= 4:6.1.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkscreen-bin, libpackagekitqt6-1 (>= 1.1.1), libpolkit-qt6-1-1 (>= 0.200.0), libpwquality1 (>= 1.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libsdl2-2.0-0 (>= 2.24.0), libstdc++6 (>= 11), libudev1 (>= 196), init-system-helpers (>= 1.52), wildos-helpers (>= 0.1.0), pamu2fcfg, wildos-base (>= 0.1.10), wildos-overlays (>= 0.1.27), wildos-speech (>= 0.1.2), wildos-fluent-icons (>= 0.1.3), wildos-proton (>= 0.1.9), wildos-desktop (>= 0.1.51), mokutil, nftables, iproute2, python3, python3-gi, gir1.2-flatpak-1.0, python3-apt, network-manager, network-manager-openvpn, dnsmasq-base, iw, systemd-resolved, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtqml-workerscript, qml6-module-qtcore, qml6-module-org-kde-kirigami, qml6-module-org-kde-kcmutils, qml6-module-org-kde-desktop, qml6-module-org-kde-bluezqt, qml6-module-org-kde-prison, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-kitemmodels, plasma-nm, plasma-pa, plasma-workspace, plasma-desktop, ddcutil, wildos-branding (>= 0.1.282), gamemode, wildos-ui (>= 0.1.142), wildos-shell (>= 0.1.122), kio6, packagekit, pkexec, unattended-upgrades, cups-client, xkb-data, locales, accountsservice, passwd, fontconfig, sonnet6-plugins, hunspell-en-gb | hunspell-dictionary, pipewire-bin, libpipewire-0.3-modules, libglib2.0-bin, cracklib-runtime
+Depends: libc6 (>= 2.38), libcups2t64 (>= 2.0.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6archive6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilsquick6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6screen8 (>= 4:6.1.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkscreen-bin, libpackagekitqt6-1 (>= 1.1.1), libpolkit-qt6-1-1 (>= 0.200.0), libpwquality1 (>= 1.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libsdl2-2.0-0 (>= 2.24.0), libstdc++6 (>= 11), libudev1 (>= 196), init-system-helpers (>= 1.52), wildos-helpers (>= 0.1.0), pamu2fcfg, wildos-base (>= 0.1.10), wildos-overlays (>= 0.1.27), wildos-speech (>= 0.1.2), wildos-fluent-icons (>= 0.1.3), wildos-proton (>= 0.1.9), wildos-desktop (>= 0.1.51), mokutil, nftables, iproute2, python3, python3-gi, gir1.2-flatpak-1.0, python3-apt, network-manager, network-manager-openvpn, dnsmasq-base, iw, systemd-resolved, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtqml-workerscript, qml6-module-qtcore, qml6-module-org-kde-kirigami, qml6-module-org-kde-kcmutils, qml6-module-org-kde-desktop, qml6-module-org-kde-bluezqt, qml6-module-org-kde-prison, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-kitemmodels, plasma-nm, plasma-pa, plasma-workspace, plasma-desktop, ddcutil, wildos-branding (>= 0.1.282), gamemode, wildos-ui (>= 0.1.147), wildos-shell (>= 0.1.122), kio6, packagekit, pkexec, unattended-upgrades, cups-client, xkb-data, locales, accountsservice, passwd, fontconfig, sonnet6-plugins, hunspell-en-gb | hunspell-dictionary, pipewire-bin, libpipewire-0.3-modules, libglib2.0-bin, cracklib-runtime
 Recommends: steam-devices, systemsettings, bolt, flatpak, cups, cups-filters, system-config-printer-udev, curl, libnotify-bin, xdg-desktop-portal, baloo6, kactivitymanagerd
-Filename: pool/beta/wildos-settings_0.1.411+r2813_amd64.deb
-Size: 9054812
-MD5sum: 636142ae451dcdcab203cd217bddf7db
-SHA1: 3ca2082ff4bdaa31a84ee048d37be48beb5ee0ca
-SHA256: 7676269f63d7b9788abe7ac20ae720b21f5e52fa91f5e096eacd16efff49e1a7
-SHA512: e7aed85b4847f179717f67a89e2f01e1ef6736e7744403f6826f5dd34704b95592580a4940babbbeb9ffe4c8aeab88e845b2a2b1147b80e6f5c29e214cab4434
+Filename: pool/beta/wildos-settings_0.1.412+r2829_amd64.deb
+Size: 9051048
+MD5sum: 1129165dd4755a210599fb80f7e8ec9a
+SHA1: 6485aa0dac71191b035421338fbb30f4ef4efa00
+SHA256: ecf4deb3b2ea6df531a1b68578a2fffb37d266d68211fa8ec1456b9bb930a046
+SHA512: e59fe0064e72d189506641e68cd0bfd3667b726d3381126d4a25049e53ab3b29a9b1c8fab42c0ee81845c4570edc1e1163a5ca7d58b9cf5d2d2a4cb044a39258
 Description: Wild OS Settings
  The Settings app of Wild OS, laid out and worded the way Windows 11
  Settings is: system, devices, network, personalisation, apps, Windows apps,
@@ -10635,18 +10635,18 @@ Description: Wild OS Terminal
 
 Package: wildos-ui
 Architecture: amd64
-Version: 0.1.146+r2822
+Version: 0.1.147+r2829
 Priority: optional
 Section: libs
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 9449
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2), libkf6crash6, qml6-module-qtquick, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, wildos-fonts
-Filename: pool/beta/wildos-ui_0.1.146+r2822_amd64.deb
-Size: 1643408
-MD5sum: 99bff413c1ae2c0f8576cc13c3db8913
-SHA1: bb66fd2204673aa965e380e1ad24fe5361ae7159
-SHA256: abc738d76816e0166e9ba7e23afe6193d78814c4c3a459e0dc5d60c7e93d6e1a
-SHA512: 4f45240c268b0e28b7d12ec4d8bc07bcc2bf993565a8fd0c1ae87491ff6001af49878c559635b64893b496c96eb15513ca72e6aebfe4286d9a577390d6e3f86f
+Filename: pool/beta/wildos-ui_0.1.147+r2829_amd64.deb
+Size: 1643852
+MD5sum: 6b24108151fa4455df2a6846c870631f
+SHA1: 96f4e0a904c5f269031b3ea460afa3b8874ea1eb
+SHA256: 08322369164e6392e392385238dd36671f31bd646403d7412d919662b52cba8f
+SHA512: fa8273a64ef5f2f56212d00db339ece011277a0a1552fcdb379ad2ff8808bb17cace3439e77548bd62acb2ce5986331ff0f2c2dcfc3825e5b950e1a6cfa65bf4
 Description: Wild OS controls, the shared QML module WildOS.UI
  The buttons, switches, check boxes, fields, drop-downs, menus, tabs,
  title bars, rows, cards, dialogs and icons every Wild OS app, panel
