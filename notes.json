@@ -2,6 +2,12 @@
  "version": 1,
  "builds": [
   {
+   "build": 2796,
+   "commit": "e131fdbc119538e5c8373cc97625ddee1b956fbf",
+   "date": "2027-01-01T15:20:03Z",
+   "items": []
+  },
+  {
    "build": 2794,
    "commit": "04c622ef2ca6f6c7c3e055b91437c5ee1751dbd7",
    "date": "2027-01-01T15:05:35Z",
@@ -1761,37 +1767,6 @@
      "text": "Games opens through a red metal honeycomb that clears to show your library",
      "packages": [
       "wildos-games"
-     ]
-    }
-   ]
-  },
-  {
-   "build": 2460,
-   "commit": "aaa8cd83a01b0a6f5096affbab0ed1dfc5967f6c",
-   "date": "2026-12-30T11:51:26Z",
-   "items": [
-    {
-     "category": "new",
-     "text": "Two fingers on the touchpad scroll about as far in every app, with a switch in Settings, Touchpad",
-     "packages": [
-      "wildos-shell"
-     ],
-     "settings": "touchpad",
-     "setting": "Same scrolling speed in every app"
-    },
-    {
-     "category": "new",
-     "text": "What's new in Settings, Updates is shown in your language, with the English a click away",
-     "packages": [
-      "wildos-settings"
-     ],
-     "settings": "update"
-    },
-    {
-     "category": "improved",
-     "text": "Capture: Ctrl+C while choosing an area no longer plays a camera sound",
-     "packages": [
-      "wildos-capture"
      ]
     }
    ]

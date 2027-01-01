@@ -9492,20 +9492,20 @@ Description: Wild OS Games
 
 Package: wildos-help
 Architecture: amd64
-Version: 0.1.24+r2794
+Version: 0.1.25+r2796
 Priority: optional
 Section: utils
 Maintainer: Wild OS Developers <dev@wildos.io>
-Installed-Size: 43907
+Installed-Size: 43826
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libonnxruntime1.21 (>= 1.21.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libseccomp2 (>= 0.0.0~20120605), libstdc++6 (>= 13.1), default-dbus-session-bus | dbus-session-bus, wildos-ui (>= 0.1.134), qt6-svg-plugins, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window
 Breaks: wildos-report (<< 0.1.47)
 Replaces: wildos-report (<< 0.1.47)
-Filename: pool/beta/wildos-help_0.1.24+r2794_amd64.deb
-Size: 27481304
-MD5sum: be9a76e1b7a7ce67349c9683e4dab650
-SHA1: 1d0bdfd0bf2c9f6a71610b0db8d2706b94a7b723
-SHA256: 1efbbf4310bfeb0f1ef23ea4d9bcee3a65820148f783fc59ccdc189c51a69938
-SHA512: 8fdfc3966d05e57afb9f0c2a8f8fb3487e2faa0e02e3a144043fbe85ed6f553ec0033c9fc12073d33fc5cee7e8b31d394aa6581d90be158cae15f5ad549eead1
+Filename: pool/beta/wildos-help_0.1.25+r2796_amd64.deb
+Size: 27470872
+MD5sum: f30bccebc3d0498973fe022eda64efb2
+SHA1: 7955b7e669ad06bc105154e15c67088402d7f0f4
+SHA256: f033b1e14fd374f6dafd4d30a3cdbb100c105dbe3c26279d6cffa74c3d39bf2c
+SHA512: 20a900e1d177c1ac21cbb49a70b4d70d794e8840874dd8c13fe6a32b5dbe11320e827d654b792d11f5b4d8d1f2194b455788cd49c836952dda5bcdbf98888720
 Description: Wild OS Help, and search that understands questions
  Help has every guide on this PC, and works without internet.
  The guides from help.wildos.io, in every language they are translated to,
@@ -10348,18 +10348,18 @@ Description: Wild OS first boot setup
 
 Package: wildos-shell
 Architecture: amd64
-Version: 0.1.161+r2794
+Version: 0.1.162+r2796
 Priority: optional
 Section: x11
 Maintainer: Wild OS Developers <dev@wildos.io>
 Installed-Size: 5765
 Depends: kio6, libavcodec61 (>= 7:7.1.6), libavutil59 (>= 7:7.1.6), libc6 (>= 2.38), libepoxy0 (>= 1.0), libgcc-s1 (>= 3.0), libinput10 (>= 1.28.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6screendpms8 (>= 4:6.1.0), libkf6windowsystem6 (>= 6.0.0), libkwin6 (= 4:6.3.6-1+deb13u1+wildos4), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6multimedia6 (>= 6.8.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 11), libsystemd0, qt6-base-private-abi (= 6.8.2), plasma-workspace (>= 4:6.3), plasma-workspace (<< 4:6.4), kwin-data (>= 4:6.3), kwin-data (<< 4:6.4), qml6-module-qt5compat-graphicaleffects, qml6-module-qt-labs-folderlistmodel, qml6-module-qtqml-models, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtmultimedia, wildos-ui (>= 0.1.142), wildos-system-dialogs (>= 0.1.28)
-Filename: pool/beta/wildos-shell_0.1.161+r2794_amd64.deb
-Size: 1233372
-MD5sum: 6241a3d38a20c1bc06955acb28b0dc35
-SHA1: 36c1be54d4774aa678182219f354d62addea635a
-SHA256: 27953d8874092d31b5bb0d79fe0dc17b40f8086156c847c4766802defd6b0bbb
-SHA512: e420e8c9eaf982233d62dc4b5d2606c460f746844780148a8bd0a6b3ca378e9bc78056f068855babc55c0ee10051e8446cff60ccdd8b161373e65aa81ae29024
+Filename: pool/beta/wildos-shell_0.1.162+r2796_amd64.deb
+Size: 1233244
+MD5sum: 5c38923668348fffa6dc4cd8c7da357d
+SHA1: 4ec51901d1512a0c7c6b3defe05ad150f8f8bb74
+SHA256: 2ba5f9c50d51a18ef8898b1b6fedc7c7fad46010d488aab308922d918b08a30a
+SHA512: ed3b274f244ebf8e1b3011a7383d711952a1760a58ba5a2175d2be3e40c208cb8e4f2feca8aa4a7c89d6a76ab320f85d832424aacefcae289e5b342eec340bc1
 Description: Wild OS changes to Plasma and KWin
  Patched copies of a few Plasma and KWin files, where the Wild OS design
  cannot be reached by configuration:
